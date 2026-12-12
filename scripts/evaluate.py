@@ -42,7 +42,7 @@ def cached(name, fn):
 
 rep = {"model": a.model, "date": datetime.date.today().isoformat()}
 commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-dirty = bool(subprocess.run(["git", "status", "--porcelain", "-uno"], cwd=ROOT, capture_output=True, text=True).stdout.strip())
+dirty = bool(subprocess.run(["git", "status", "--porcelain", "-uno", "--", ".", ":(exclude)results"], cwd=ROOT, capture_output=True, text=True).stdout.strip())
 rep["commit"] = commit + ("-dirty" if dirty else "")
 hop = None
 if not a.no_clips:
