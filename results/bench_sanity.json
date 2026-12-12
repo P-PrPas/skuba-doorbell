@@ -1,0 +1,112 @@
+{
+ "val": {
+  "auroc_single_feature": {
+   "rms": 0.5343749038293857,
+   "peak": 0.45735522475713714,
+   "crest": 0.4414099766113066,
+   "st_max": 0.5558834617317892,
+   "st_range": 0.6161375573176862,
+   "frac_active": 0.4367437784023881,
+   "centroid": 0.5410831247499565,
+   "pre_norm_dbfs": 0.5967925176697475,
+   "src_active_s": 0.3386336775764974
+  },
+  "per_condition": {
+   "cheapmic": {
+    "rms": 0.525,
+    "st_max": 0.566,
+    "pre_norm_dbfs": 0.56
+   },
+   "clean": {
+    "rms": 0.608,
+    "st_max": 0.64,
+    "pre_norm_dbfs": 0.646
+   },
+   "reverb": {
+    "rms": 0.474,
+    "st_max": 0.5,
+    "pre_norm_dbfs": 0.673
+   },
+   "snr-5": {
+    "rms": 0.502,
+    "st_max": 0.503,
+    "pre_norm_dbfs": 0.71
+   },
+   "snr0": {
+    "rms": 0.525,
+    "st_max": 0.507,
+    "pre_norm_dbfs": 0.699
+   },
+   "snr10": {
+    "rms": 0.549,
+    "st_max": 0.568,
+    "pre_norm_dbfs": 0.691
+   },
+   "snr20": {
+    "rms": 0.541,
+    "st_max": 0.553,
+    "pre_norm_dbfs": 0.644
+   },
+   "snr5": {
+    "rms": 0.591,
+    "st_max": 0.594,
+    "pre_norm_dbfs": 0.683
+   }
+  }
+ },
+ "test": {
+  "auroc_single_feature": {
+   "rms": 0.5478638015143347,
+   "peak": 0.4045446295981007,
+   "crest": 0.3485540486696367,
+   "st_max": 0.5444523956471156,
+   "st_range": 0.5484876310027147,
+   "frac_active": 0.45720424038525204,
+   "centroid": 0.5350599266479384,
+   "pre_norm_dbfs": 0.6802310046063771,
+   "src_active_s": 0.39402046390771733
+  },
+  "per_condition": {
+   "cheapmic": {
+    "rms": 0.521,
+    "st_max": 0.528,
+    "pre_norm_dbfs": 0.672
+   },
+   "clean": {
+    "rms": 0.555,
+    "st_max": 0.539,
+    "pre_norm_dbfs": 0.739
+   },
+   "reverb": {
+    "rms": 0.557,
+    "st_max": 0.565,
+    "pre_norm_dbfs": 0.741
+   },
+   "snr-5": {
+    "rms": 0.526,
+    "st_max": 0.524,
+    "pre_norm_dbfs": 0.756
+   },
+   "snr0": {
+    "rms": 0.555,
+    "st_max": 0.547,
+    "pre_norm_dbfs": 0.779
+   },
+   "snr10": {
+    "rms": 0.591,
+    "st_max": 0.572,
+    "pre_norm_dbfs": 0.755
+   },
+   "snr20": {
+    "rms": 0.574,
+    "st_max": 0.551,
+    "pre_norm_dbfs": 0.727
+   },
+   "snr5": {
+    "rms": 0.537,
+    "st_max": 0.516,
+    "pre_norm_dbfs": 0.752
+   }
+  }
+ }
+}

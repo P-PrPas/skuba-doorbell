@@ -5,7 +5,7 @@ description = "SKUBA doorbell detection: training + evaluation"
 requires-python = ">=3.11,<3.13"
 dependencies = [
   "numpy", "scipy", "soundfile", "librosa", "pandas", "tqdm", "requests",
-  "pyyaml", "tabulate", "soxr", "huggingface_hub", "pyarrow",
+  "pyyaml", "tabulate", "soxr", "huggingface_hub", "pyarrow", "matplotlib",
 ]
 
 [build-system]

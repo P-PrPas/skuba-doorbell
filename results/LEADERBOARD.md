@@ -1,0 +1,8 @@
+# Leaderboard (SKUBA-DB-Bench v1)
+
+One row per experiment, newest last.
+
+| date | model | commit | stream recall@<=1FA/h (val-tuned) | test FA/h | median latency (s) | clip AUPRC (hard) | recall@1%FPR (hard) | recall@snr0 | recall synth-unseen |
+|--|--|--|--|--|--|--|--|--|--|
+| 2026-12-12 | random | 2590b2f-dirty | 0.000 | 0.33 | nan | 0.430 | 0.010 | 0.004 | 0.007 |
+| 2026-12-12 | band_energy | 2590b2f-dirty | 0.000 | 0.33 | nan | 0.543 | 0.021 | 0.015 | 0.025 |
