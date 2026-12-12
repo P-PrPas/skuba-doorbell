@@ -44,7 +44,7 @@ class Tagger:
     def _ensure(self):
         if not self._ready:
             self._load()
-            self.tidx = _target_idx(self.labels)
+            self.tidx = _target_idx(self.labels) if "Doorbell" in self.labels else [0, 1]
             self._ready = True
 
     # all-class probabilities per hop frame (sliding window ending at (i+1)*hop), shape [n, C]
@@ -236,9 +236,64 @@ class EfficientAT(Tagger):
             return torch.sigmoid(logits.float()).numpy()
 
 
+# ---------------------------------------------------------------------------------------------- CLAP zero-shot
+POS_PROMPTS = ["a doorbell ringing", "a ding-dong door chime", "a door bell chime", "an electronic doorbell melody"]
+NEG_PROMPTS = ["a phone ringing", "a smartphone ringtone", "an alarm clock beeping", "a fire alarm", "a smoke detector beeping",
+               "a microwave beeping", "a church bell", "wind chimes", "a bicycle bell", "a cowbell", "music playing", "a person singing",
+               "a person speaking", "people talking in a crowd", "knocking on a door", "a door slamming", "footsteps", "a car horn",
+               "a siren", "a dog barking", "a machine humming", "a fan running", "background noise", "silence", "typing on a keyboard",
+               "a glass clinking", "a xylophone", "a toy beeping", "a timer beeping"]
+
+
+class CLAP(Tagger):
+    """LAION-CLAP (HF `laion/clap-htsat-unfused`, HTSAT-tiny). Zero-shot: score = sum of softmax mass on POS_PROMPTS over
+    POS_PROMPTS+NEG_PROMPTS (logit scale from the model). The audio branch always sees 10 s at 48 kHz (shorter windows are repeat-padded
+    by the feature extractor), so cost is independent of win_s. raw() returns [n,2] = (P_pos_mass, P_pos_mass) to fit the API."""
+    sr = 16000
+
+    def __init__(self, win_s=10.0, hop_s=1.0, threads=None, batch=8):
+        super().__init__(threads)
+        self.win_s, self.hop_s, self.batch = win_s, hop_s, batch
+
+    def _load(self):
+        import torch
+        if self.threads:
+            torch.set_num_threads(self.threads)
+        from transformers import ClapModel, ClapProcessor
+        self.m = ClapModel.from_pretrained("laion/clap-htsat-unfused").eval()
+        self.proc = ClapProcessor.from_pretrained("laion/clap-htsat-unfused")
+        self.labels = ["pos", "pos2"]
+        prompts = POS_PROMPTS + NEG_PROMPTS
+        with torch.inference_mode():
+            t = self.proc.tokenizer(prompts, padding=True, return_tensors="pt")
+            te = self.m.get_text_features(**t)
+            te = te.pooler_output if hasattr(te, "pooler_output") else te
+            self.te = torch.nn.functional.normalize(te, dim=-1)
+        self.scale = float(self.m.logit_scale_a.exp())
+        self.npos = len(POS_PROMPTS)
+
+    def _target_idx_(self): return [0, 1]
+
+    def probs(self, wave, classes=None):
+        self._ensure()
+        return super().probs(wave, classes)
+
+    def predict(self, b):
+        import torch, torchaudio.functional as AF
+        with torch.inference_mode():
+            w48 = AF.resample(torch.from_numpy(b), 16000, 48000).numpy()
+            f = self.proc.feature_extractor(list(w48), sampling_rate=48000, return_tensors="pt")
+            ae = self.m.get_audio_features(**f)
+            ae = ae.pooler_output if hasattr(ae, "pooler_output") else ae
+            ae = torch.nn.functional.normalize(ae, dim=-1)
+            p = torch.softmax(self.scale * ae @ self.te.T, dim=-1)[:, : self.npos].sum(1, keepdim=True)
+            return p.repeat(1, 2).numpy()
+
+
 # ---------------------------------------------------------------------------------------------- factories
 def yamnet(): return YAMNet()
 def yamnet_h24(): return YAMNet(hop_s=0.24)
 def panns_cnn14(): return PANNsCnn14()
 def effat_mn10(): return EfficientAT("mn10_as")
 def effat_dymn10(): return EfficientAT("dymn10_as")
+def clap(): return CLAP()
