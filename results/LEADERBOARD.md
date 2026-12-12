@@ -13,3 +13,7 @@ One row per experiment, newest last.
 | 2026-12-12 | panns_cnn14 | 93911ba | 0.313 | 0.83 | 1.31 | 0.749 | 0.187 | 0.206 | 0.146 |
 | 2026-12-12 | panns_cnn14_db | 66b709d | 0.299 | 0.67 | 1.34 | 0.760 | 0.187 | 0.261 | 0.183 |
 | 2026-12-12 | panns_cnn14 (val_long tuning) | e7b115f | 0.321 | 1.00 | 1.10 | 0.749 | 0.187 | 0.206 | 0.146 |
+| 2026-12-12 | panns_cnn14 emb + mlp_1 (trainmix v1, val_long tuning) | 5dd6f25 | 0.246 | 1.33 | 1.39 | 0.749 | 0.153 | 0.132 | 0.083 |
+| 2026-12-12 | panns_cnn14 emb + lr_emb_2 (trainmix v1, val_long tuning) | 5dd6f25 | 0.254 | 1.00 | 1.71 | 0.760 | 0.178 | 0.184 | 0.148 |
+
+Note: rows after commit e7b115f tune post-processing on the 12 h `val_long` stream (new default; earlier rows used the 3 h `val` stream).
