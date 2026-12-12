@@ -1,6 +1,9 @@
 #!/usr/bin/env python
 """Evaluate a model on SKUBA-DB-Bench v1.
-usage: evaluate.py --model NAME [--factory pkg.mod:fn] [--reuse-scores] [--no-stream] [--no-clips]
+usage: evaluate.py --model NAME [--factory pkg.mod:fn | --head head.npz|orig] [--reuse-scores] [--no-stream] [--no-clips]
+       [--tune-stream val_long|val] [--label LEADERBOARD_NAME]
+--head: head on cached PANNs CNN14 features (data/cache/panns, see extract_panns_embeddings.py); 'orig' = original classifier.
+Post-processing (k, thr) is tuned on --tune-stream (default val_long, 12 h) and applied to the frozen test stream.
 Model = object with sr=16000, hop_s, scores(wave)->per-hop-frame probabilities. NAME in {random, band_energy} or --factory."""
 import argparse, importlib, json, subprocess, datetime, sys
 from pathlib import Path
@@ -17,6 +20,9 @@ ap.add_argument("--reuse-scores", action="store_true")
 ap.add_argument("--no-stream", action="store_true")
 ap.add_argument("--no-clips", action="store_true")
 ap.add_argument("--no-leaderboard", action="store_true")
+ap.add_argument("--head", default=None)
+ap.add_argument("--tune-stream", default=E.TUNE_STREAM_DEFAULT, choices=["val", "val_long"])
+ap.add_argument("--label", default=None, help="model name shown in LEADERBOARD.md (default: --model)")
 a = ap.parse_args()
 
 sd = ROOT / "results/scores" / a.model; sd.mkdir(parents=True, exist_ok=True)
@@ -33,6 +39,17 @@ def get_model():
             model = gm(a.model)
         assert model.sr == 16000
     return model
+
+class _CachedModel:  # hop of the cached-feature framing
+    sr, hop_s = 16000, 0.5
+
+if a.head:
+    from doorbell.heads import Head
+    _h = Head.load(a.head if a.head == "orig" else str(Path(a.head).resolve()))
+    for _n in ("val_clips", "test_clips", "val_stream", "val_long_stream", "test_stream"):
+        np.save(sd / f"{_n}.npy", _h.score_set(_n))
+    a.reuse_scores = True
+    model = _CachedModel()
 
 def cached(name, fn):
     p = sd / name
@@ -53,9 +70,9 @@ if not a.no_clips:
     rep["clip"] = E.clip_report(sv, mv, st, mt)
 if not a.no_stream:
     hop = get_model().hop_s
-    vs = cached("val_stream.npy", lambda: E.run_stream(get_model(), "val"))
+    vs = cached(f"{a.tune_stream}_stream.npy", lambda: E.run_stream(get_model(), a.tune_stream))
     ts = cached("test_stream.npy", lambda: E.run_stream(get_model(), "test"))
-    rep["stream"] = E.stream_report(hop, vs, ts)
+    rep["stream"] = E.stream_report(hop, vs, ts, a.tune_stream)
     E.plot_curve(rep["stream"], od / "recall_vs_fa.png", a.model)
     json.dump(dict(val=rep["stream"]["curve_val"], test=rep["stream"]["curve_test"]), open(od / "recall_vs_fa.json", "w"))
 json.dump(rep, open(od / "report.json", "w"), indent=1, default=float)
@@ -74,7 +91,8 @@ if "clip" in rep:
           "", "Worst negative classes (FPR): " + json.dumps(c["fpr_by_negative_class_top"]), ""]
 if "stream" in rep:
     s = rep["stream"]
-    L += ["## Stream", "", f"Val-chosen post-processing: {json.dumps(s['chosen_on_val'])}", "",
+    L += ["## Stream", "", f"Post-processing tuned on stream: **{s['tune_stream']}** ({s['val_hours']:.1f} h)", "",
+          f"Val-chosen post-processing: {json.dumps(s['chosen_on_val'])}", "",
           f"Test ({s['test_hours']:.1f} h, {s['test']['n_events']} events): recall {s['test']['recall']:.3f}, FA/h {s['test']['fa_per_h']:.2f} ({s['test']['fa']} FAs), "
           f"latency median {s['test']['lat_median']:.2f}s p90 {s['test']['lat_p90']:.2f}s", "",
           "Recall by SNR: " + json.dumps(s["recall_by_snr"]), "", "Recall by source: " + json.dumps(s["recall_by_source"]), "",
@@ -88,5 +106,5 @@ if not a.no_leaderboard and "clip" in rep and "stream" in rep:
     if not lb.exists():
         lb.write_text("# Leaderboard (SKUBA-DB-Bench v1)\n\nOne row per experiment, newest last.\n\n" + hdr)
     s, c = rep["stream"]["test"], rep["clip"]
-    lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.model} | {rep['commit']} | {s['recall']:.3f} | {s['fa_per_h']:.2f} | {s['lat_median']:.2f} | "
+    lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | {s['recall']:.3f} | {s['fa_per_h']:.2f} | {s['lat_median']:.2f} | "
                   f"{c['vs_hard']['auprc']:.3f} | {c['vs_hard']['recall_at_fpr1']:.3f} | {c['recall_snr0']:.3f} | {c['recall_synth_unseen']:.3f} |\n")

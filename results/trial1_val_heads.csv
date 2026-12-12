@@ -1,0 +1,4 @@
+family,name,feats,hidden,drop,in_drop,wd,hn_w,epochs,best_epoch,secs,auprc_hard,rec1_hard,auprc_all,rec1_all,rec_real@fpr1all,rec_synth@fpr1all
+lr_emb,lr_emb_0,emb,(),0.0,0.0,0.001,1.0,3,2,2,0.8277,0.125,0.7943,0.2236,0.4256,0.1388
+lr_emb,lr_emb_1,emb,(),0.0,0.0,0.01,1.0,3,2,2,0.8277,0.125,0.7943,0.2236,0.4256,0.1388
+lr_emb,lr_emb_2,emb,(),0.0,0.0,0.1,1.0,3,2,1,0.8277,0.125,0.7943,0.2236,0.4256,0.1388

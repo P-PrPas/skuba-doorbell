@@ -179,9 +179,13 @@ def curve(scores, ev, hop_s, hours, k):
     return pts
 
 
-def stream_report(model_hop, val_scores, test_scores):
+TUNE_STREAM_DEFAULT = "val_long"  # stream used to tune post-processing (k, thr); "val" = the original 3 h stream
+
+
+def stream_report(model_hop, val_scores, test_scores, tune_stream=TUNE_STREAM_DEFAULT):
+    """val_scores = scores on the `tune_stream` stream (val: 3 h, val_long: 12 h); test_scores on the frozen test stream."""
     hop = model_hop
-    ev_v, ev_t = load_events("val"), load_events("test")
+    ev_v, ev_t = load_events(tune_stream), load_events("test")
     h_v, h_t = len(val_scores) * hop / 3600, len(test_scores) * hop / 3600
     best = grid_search(val_scores, ev_v, hop, h_v)
     rt = evaluate_pp(test_scores, ev_t, hop, best["k"], best["thr"], h_t)
@@ -193,7 +197,7 @@ def stream_report(model_hop, val_scores, test_scores):
         m = (ev_t.snr_db >= lo) & (ev_t.snr_db < hi)
         by_snr[f"[{lo},{int(hi)})"] = dict(n=int(m.sum()), recall=float(ev_t.hit[m].mean()) if m.any() else None)
     ev_t["src"] = np.where(ev_t.source.str.startswith("synth"), "synthetic_unseen", "real")
-    rep = dict(chosen_on_val=rv, test=rt, test_hours=h_t, val_hours=h_v, recall_by_snr=by_snr,
+    rep = dict(tune_stream=tune_stream, chosen_on_val=rv, test=rt, test_hours=h_t, val_hours=h_v, recall_by_snr=by_snr,
                recall_by_source=ev_t.groupby("src").hit.mean().round(4).to_dict(),
                recall_by_condition=ev_t.groupby("condition").hit.mean().round(4).to_dict())
     rep["curve_test"] = curve(test_scores, ev_t, hop, h_t, best["k"])

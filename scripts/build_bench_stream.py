@@ -1,6 +1,6 @@
 #!/usr/bin/env python
-"""Phase 2D: continuous stream benchmark. usage: build_bench_stream.py {val|test}
-val 3 h / test 6 h, 600 s FLAC chunks + events.csv + distractors.csv + scenes.csv"""
+"""Phase 2D: continuous stream benchmark. usage: build_bench_stream.py {val|test|val_long}
+val 3 h / test 6 h / val_long 12 h (val pools, own seed; extra stream for post-processing tuning), 600 s FLAC chunks + events.csv + distractors.csv + scenes.csv"""
 import sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -12,14 +12,15 @@ from doorbell.audio_io import load_16k_mono, write_flac
 from doorbell.bgpool import BGPool, load_assignment
 
 SPLIT = sys.argv[1]
-HOURS = {"val": 3, "test": 6}[SPLIT]
-SEED = {"val": 4242, "test": 8484}[SPLIT]
+HOURS = {"val": 3, "test": 6, "val_long": 12}[SPLIT]
+SEED = {"val": 4242, "test": 8484, "val_long": 7373}[SPLIT]
+POOL_SPLIT = "val" if SPLIT == "val_long" else SPLIT  # val_long uses ONLY the val pools
 SR, CH = 16000, 600
 OUT = ROOT / f"data/bench/{SPLIT}/stream"
 rng = np.random.default_rng(SEED)
 N = HOURS * 3600 * SR
-pool = BGPool(SPLIT)
-asg = load_assignment(); asg = asg[asg.split == SPLIT]
+pool = BGPool(POOL_SPLIT)
+asg = load_assignment(); asg = asg[asg.split == POOL_SPLIT]
 
 SCENES = ["babble", "speech", "music", "household", "quiet", "crowd_music"]
 SP = [0.2, 0.15, 0.2, 0.2, 0.1, 0.15]
@@ -93,7 +94,7 @@ def chunk_safe(on, off):
 
 # ---- doorbell events
 real = asg[asg.role == "doorbell"]
-synth = pd.read_csv(OUT.parent / "synth_manifest.csv")
+synth = pd.read_csv(ROOT / f"data/bench/{POOL_SPLIT}/synth_manifest.csv")
 events = []
 t_on = rng.uniform(20, 90)
 while True:
