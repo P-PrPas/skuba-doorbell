@@ -1,0 +1,11 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+*.npy
+*.npz
+*.wav
+*.pt
+*.onnx
+.ipynb_checkpoints/

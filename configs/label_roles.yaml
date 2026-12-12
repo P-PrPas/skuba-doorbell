@@ -1,0 +1,69 @@
+# Label -> role mapping, keyed by AudioSet ontology MID (FSD50K uses the same MIDs, see its vocabulary.csv).
+# Clip-level role precedence (first match wins):  doorbell > hard_negative > knock > general_negative
+#   * a clip with Doorbell/Ding-dong plus any other labels is a doorbell
+#   * a clip with Bell/Chime/... but no Doorbell/Ding-dong is a hard negative
+# NOTE: AudioSet "Ding-dong" is /m/07r67yg.  /m/07pjwq1 is "Buzz" in the ontology (not Ding-dong).
+# FSD50K has no Ding-dong class (only Doorbell).
+precedence: [doorbell, hard_negative, knock]
+default_role: general_negative
+
+doorbell:
+  /m/03wwcy: Doorbell
+  /m/07r67yg: Ding-dong
+
+hard_negative:   # bell-like / tonal / beeping non-doorbell sounds
+  /m/0395lw: Bell
+  /m/03w41f: Church bell
+  /m/027m70_: Jingle bell
+  /m/0gy1t2s: Bicycle bell
+  /m/0f8s22: Chime
+  /m/026fgl: Wind chime
+  /m/0150b9: Change ringing (campanology)
+  /m/0239kh: Cowbell
+  /m/016622: Tubular bells
+  /m/0dwtp: Glockenspiel
+  /m/0dwt5: Vibraphone
+  /m/0dwsp: Marimba, xylophone
+  /m/0j45pbj: Mallet percussion
+  /m/0mbct: Gong
+  /m/0l156b: Steelpan
+  /m/07pp8cl: Telephone bell ringing
+  /m/07cx4: Telephone
+  /m/01hnzm: Ringtone
+  /m/01sb50: Cellphone buzz, vibrating alert
+  /m/07pp_mv: Alarm
+  /m/046dlr: Alarm clock
+  /m/030rvx: Buzzer
+  /m/01y3hg: Smoke detector, smoke alarm
+  /m/0c3f7m: Fire alarm
+  /m/02mfyn: Car alarm
+  /m/02fs_r: Beep, bleep
+  /m/02rhddq: Reversing beeps
+  /m/07qwdck: Ping
+  /m/07phxs1: Ding
+  /m/07qfgpx: Jingle, tinkle
+  /m/0fx9l: Microwave oven
+  /m/03kmc9: Siren
+
+knock:
+  /m/07r4wb8: Knock
+
+# ESC-50 category -> role (ESC-50 has no doorbell class)
+esc50:
+  door_wood_knock: knock
+  church_bells: hard_negative
+  clock_alarm: hard_negative
+  siren: hard_negative
+  # everything else -> general_negative
+
+# MUSAN top-level dir -> role
+musan:
+  speech: speech_bg
+  music: music_bg
+  noise: noise_bg
+
+# Non-label corpora
+demand: noise_bg
+rirs_noises:
+  rir_dirs: [real_rirs_isotropic_noises, simulated_rirs]   # wav files whose name starts with RIR / located here -> rir
+  noise_dir: pointsource_noises                               # -> noise_bg
