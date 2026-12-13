@@ -2,7 +2,7 @@
  "model": "beats_w2_mlp_0",
  "date": "2026-12-13",
  "bench": "v2",
- "commit": "2790279-dirty",
+ "commit": "cb9211d",
  "clip": {
   "exclude_knock_from_neg": false,
   "val_threshold_fpr1pct": 0.9889270663261414,
