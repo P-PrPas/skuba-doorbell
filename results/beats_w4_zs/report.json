@@ -1,0 +1,83 @@
+{
+ "model": "beats_w4_zs",
+ "date": "2026-12-13",
+ "commit": "f759792-dirty",
+ "clip": {
+  "val_threshold_fpr1pct": 0.2088235765695572,
+  "vs_hard": {
+   "n_pos": 2176,
+   "n_neg": 2719,
+   "auprc": 0.7917291308566479,
+   "prevalence": 0.44453524004085804,
+   "auroc": 0.7971642017364502,
+   "recall_at_fpr1": 0.2633272058823529
+  },
+  "vs_all": {
+   "n_pos": 2176,
+   "n_neg": 6219,
+   "auprc": 0.7466470661579969,
+   "prevalence": 0.2592019058963669,
+   "auroc": 0.8513665795326233,
+   "recall_at_fpr1": 0.3193933823529412
+  },
+  "recall_by_condition": {
+   "cheapmic": 0.3529,
+   "clean": 0.3529,
+   "reverb": 0.2904,
+   "snr-5": 0.1801,
+   "snr0": 0.2426,
+   "snr10": 0.3235,
+   "snr20": 0.3493,
+   "snr5": 0.3051
+  },
+  "recall_by_source": {
+   "real": 0.5184,
+   "synthetic_unseen": 0.1217
+  },
+  "recall_by_source_condition": {
+   "real/cheapmic": 0.5738,
+   "real/clean": 0.6311,
+   "real/reverb": 0.5164,
+   "real/snr-5": 0.3197,
+   "real/snr0": 0.4426,
+   "real/snr10": 0.5492,
+   "real/snr20": 0.6066,
+   "real/snr5": 0.5082,
+   "synthetic_unseen/cheapmic": 0.1733,
+   "synthetic_unseen/clean": 0.1267,
+   "synthetic_unseen/reverb": 0.1067,
+   "synthetic_unseen/snr-5": 0.0667,
+   "synthetic_unseen/snr0": 0.08,
+   "synthetic_unseen/snr10": 0.14,
+   "synthetic_unseen/snr20": 0.14,
+   "synthetic_unseen/snr5": 0.14
+  },
+  "recall_by_corpus": {
+   "audioset": 0.5559,
+   "fsd50k": 0.4324,
+   "synth": 0.1217
+  },
+  "fpr_by_negative_role": {
+   "background": 0.0,
+   "general_negative": 0.0007,
+   "hard_negative": 0.0172,
+   "knock": 0.0
+  },
+  "fpr_by_negative_class_top": {
+   "Marimba, xylophone": 0.135,
+   "Piano": 0.059,
+   "Door": 0.059,
+   "Ding": 0.056,
+   "Female_speech_and_woman_speaking": 0.05,
+   "Glockenspiel": 0.05,
+   "Bicycle bell": 0.049,
+   "Bicycle_bell": 0.048,
+   "Fire alarm": 0.043,
+   "Wind chime": 0.043,
+   "Marimba_and_xylophone": 0.038,
+   "Ringtone": 0.026
+  },
+  "recall_snr0": 0.2426,
+  "recall_synth_unseen": 0.1217
+ }
+}

@@ -1,0 +1,5 @@
+backbone,config,cv_auprc_real,cv_auprc_sd,cv_rec1_real,cv_auprc_allpos,val_auprc_hard,val_auprc_sel,val_rec1_sel,selection_score,secs
+panns,orig,0.7767,0.0386,0.327,0.754,0.7696,0.7481,0.254,0.7624,1
+panns,lr_emb,0.7656,0.0403,0.3133,0.8199,0.865,0.7574,0.2419,0.7615,51
+panns,mlp_1,0.7723,0.0413,0.3044,0.848,0.9054,0.7431,0.2359,0.7577,764
+panns,lr_emb_logit,0.7671,0.0397,0.3209,0.8178,0.8605,0.7585,0.246,0.7628,42

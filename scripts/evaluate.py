@@ -24,6 +24,7 @@ ap.add_argument("--no-leaderboard", action="store_true")
 ap.add_argument("--head", default=None)
 ap.add_argument("--backbone", default="panns", help="cached-feature backbone for --head: panns | beats | ast (data/cache/<name>)")
 ap.add_argument("--tune-stream", default=E.TUNE_STREAM_DEFAULT, choices=["val", "val_long"])
+ap.add_argument("--hop", type=float, default=None, help="with --reuse-scores: hop of precomputed score files in results/scores/NAME (no model needed)")
 ap.add_argument("--label", default=None, help="model name shown in LEADERBOARD.md (default: --model)")
 a = ap.parse_args()
 
@@ -55,6 +56,10 @@ if a.head:
     model = _CachedModel()
     from doorbell.heads import cache_hop
     model.hop_s = cache_hop("test_stream", a.backbone)
+
+if a.hop and not a.head:
+    assert a.reuse_scores
+    model = _CachedModel(); model.hop_s = a.hop
 
 def cached(name, fn):
     p = sd / name

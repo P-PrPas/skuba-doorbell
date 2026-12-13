@@ -17,3 +17,8 @@ One row per experiment, newest last.
 | 2026-12-12 | panns_cnn14 emb + lr_emb_2 (trainmix v1, val_long tuning) | 5dd6f25 | 0.254 | 1.00 | 1.71 | 0.760 | 0.178 | 0.184 | 0.148 |
 
 Note: rows after commit e7b115f tune post-processing on the 12 h `val_long` stream (new default; earlier rows used the 3 h `val` stream).
+| 2026-12-13 | beats AS2M zero-shot (win2s hop1s) | ce08722 | 0.276 | 2.50 | 1.66 | 0.772 | 0.257 | 0.250 | 0.133 |
+| 2026-12-13 | beats w2 emb + mlp_res_hn (trainmix v1, grouped-CV sel, val_long tuning) | ce08722 | 0.381 | 3.17 | 1.39 | 0.825 | 0.278 | 0.279 | 0.260 |
+| 2026-12-13 | beats w2 emb + mlp_0 (trainmix v1, grouped-CV sel, val_long tuning) | ce08722 | 0.373 | 1.83 | 1.56 | 0.823 | 0.268 | 0.250 | 0.177 |
+| 2026-12-13 | ensemble: CNN14 zero-shot + beats w2 mlp_0 (logit mean) | ce08722-dirty | 0.351 | 1.33 | 2.09 | 0.813 | 0.286 | 0.228 | 0.154 |
+| 2026-12-13 | ensemble: CNN14 zero-shot + beats w2 mlp_res_hn (logit mean) | ce08722-dirty | 0.403 | 1.50 | 2.04 | 0.805 | 0.268 | 0.217 | 0.165 |
