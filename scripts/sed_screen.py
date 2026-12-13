@@ -11,12 +11,17 @@ from doorbell.benchver import CACHE_ROOT, SCORES
 
 sig = lambda z: 1 / (1 + np.exp(-z.astype(np.float32)))
 ap = argparse.ArgumentParser(); ap.add_argument("models", nargs="*"); ap.add_argument("--ref", action="store_true"); ap.add_argument("--pool", default="fmax", choices=["fmax", "bmean"])
-ap.add_argument("--out", default=None); ap.add_argument("--json", default=None); a = ap.parse_args()
+ap.add_argument("--test-stride", type=int, default=1, help="evaluate every k-th test clip only (common subset for models cached with --stride)"); ap.add_argument("--out", default=None); ap.add_argument("--json", default=None); a = ap.parse_args()
 mv, mt = pd.read_csv(E.BENCH / "val/manifest.csv"), pd.read_csv(E.BENCH / "test/manifest.csv")
+TI = np.arange(len(mt))[:: a.test_stride]; mt = mt.iloc[TI].reset_index(drop=True)
 
 def load_sed(name, split):
     d = CACHE_ROOT / f"sed_{name}"
-    if a.pool == "fmax": return sig(np.load(d / f"{split}_clips_tmax.npy")).max(-1)
+    if a.pool == "fmax":
+        x = sig(np.load(d / f"{split}_clips_tmax.npy")).max(-1)
+        if split == "test":
+            ix = np.load(d / "test_clips_idx.npy"); pos = {i: k for k, i in enumerate(ix)}; x = x[[pos[i] for i in TI]]
+        return x
     from doorbell.models_sed import PSED  # label idx 135/127
     return sig(np.load(d / f"{split}_clips_logit.npy", mmap_mode="r")[..., [135, 127]]).max(-1)
 
@@ -30,7 +35,7 @@ def add(name, sv, st):
                      synth=r["recall_synth_unseen"], knock_fpr=r["knock_fpr"]["fpr"], fq=r["recall_by_label_quality"]))
 if a.ref:
     for n, lab in (("cnn14_zs", "ref PANNs CNN14 zs (2s/.5s)"), ("beats_w2_zs", "ref BEATs AS2M zs (2s/1s)"), ("beats_w2_mlp_res_hn", "ref BEATs w2 mlp_res_hn")):
-        add(lab, np.load(SCORES / n / "val_clips.npy"), np.load(SCORES / n / "test_clips.npy"))
+        add(lab, np.load(SCORES / n / "val_clips.npy"), np.load(SCORES / n / "test_clips.npy")[TI])
 for m in a.models:
     add(f"SED {m} [{a.pool}]", load_sed(m, "val"), load_sed(m, "test"))
 f = lambda x, ci=None: f"{x:.3f}" + (f" [{ci[0]:.2f}, {ci[1]:.2f}]" if ci else "")

@@ -18,7 +18,7 @@ _m = None; _cfg = None
 def _init(key, cfg):
     global _m, _cfg
     from doorbell.models_sed import SED
-    _m = SED(key, 1); _cfg = cfg
+    _m = SED(key, 1, device=cfg.get("device", "cpu")); _cfg = cfg
 
 def _pool(e, l, tidx, nb):  # e [B,25*nb,D], l [B,25*nb,447] -> per 1 s bin
     B = e.shape[0]
@@ -57,13 +57,13 @@ def main():
     ap.add_argument("--mode", default="clip10", choices=["clip10", "clipcausal", "stream"])
     ap.add_argument("--win", type=float, default=10.0); ap.add_argument("--hop", type=float, default=1.0)
     ap.add_argument("--procs", type=int, default=7); ap.add_argument("--batch", type=int, default=2)
-    ap.add_argument("--tag", default=""); ap.add_argument("--stride", type=int, default=1); ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--nchunks", type=int, default=0, help="stream: only the first N 600 s chunks (framing probes)"); ap.add_argument("--device", default="cpu", help="cpu | cuda:0 | cuda:1 (needs a working CUDA torch + libcuda; see PLAN.md)"); ap.add_argument("--tag", default=""); ap.add_argument("--stride", type=int, default=1); ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
     import multiprocessing as mp
     from tqdm import tqdm
     from doorbell.benchver import CACHE_ROOT
     out = CACHE_ROOT / f"sed_{a.model}{('_' + a.tag) if a.tag else ''}"; out.mkdir(parents=True, exist_ok=True)
-    cfg = dict(mode=a.mode, win=a.win, hop=a.hop, batch=a.batch); t0 = time.time()
+    cfg = dict(mode=a.mode, win=a.win, hop=a.hop, batch=a.batch, device=a.device); t0 = time.time()
     for name in a.sets:
         if (out / f"{name}_emb.npy").exists() and not a.limit:
             print("skip", name); continue
@@ -71,6 +71,7 @@ def main():
         assert is_clip == (a.mode != "stream"), (name, a.mode)
         idx = np.arange(len(files))[:: a.stride]; files = [files[i] for i in idx]
         if a.limit: files = files[: a.limit]
+        if a.nchunks: files = files[: a.nchunks]; idx = idx[: a.nchunks]
         ts = time.time()
         with mp.get_context("spawn").Pool(a.procs, initializer=_init, initargs=(a.model, cfg)) as pool:
             res = list(tqdm(pool.imap(_work, files, chunksize=2 if is_clip else 1), total=len(files), desc=name, mininterval=60))

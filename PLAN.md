@@ -4,8 +4,8 @@ Owner: lead (reviewer). Work is done by workers; every worker reads this file fi
 Scope: **model training + evaluation only** (ROS 2 deployment is out of scope).
 
 ## Hard constraints
-- Machine: **CPU only**, 8 cores, 32 GB RAM, ~800 GB free disk. No GPU. Design everything to be CPU-feasible
-  (cache embeddings/features to disk, avoid recomputing).
+- Machine: **2× NVIDIA V100 (32 GB on cuda:0, 16 GB on cuda:1)**, 8 CPU cores, 32 GB RAM. Use the GPU for all model inference/training (nvidia-smi is not installed; check with torch.cuda). Still cache
+  embeddings/features to disk and avoid recomputing.
 - **Memory guard (mandatory)**: the agent session shares a 32 GB cgroup with your jobs; an OOM kills the whole session.
   Run every heavy Python job as `systemd-run --user --scope -p MemoryMax=20G -q <cmd>` (only the job dies if it overflows).
   Stream data instead of loading whole corpora; keep thread pools small when each task holds large buffers.
@@ -56,3 +56,7 @@ Philosophy: if a model passes this, it should work in a noisy RoboCup arena with
 5. If 2–3 trials stall: literature/SOTA research, then continue
 
 Results log: `results/LEADERBOARD.md` (one row per experiment, newest last, with git commit hash).
+
+## Hardware update (2026-12-13)
+2x V100 GPU available (32 GB at 03:00.0, 16 GB at 82:00.0; driver 580.95.05); use GPU for all model inference/training once usable.
+STATUS: /dev/nvidia0, /dev/nvidia1 exist in this environment but the user-space driver (libcuda.so) is NOT installed (only libnvidia-ml 550); a cu124 torch wheel reports "Found no NVIDIA driver", torch.cuda.is_available()=False. Needs libcuda 580.95.05 on the library path (host mount via the container runtime, or extracting the NVIDIA .run user-space libs) before GPU jobs work. `scripts/sed_extract.py --device cuda:0` is wired but untested.

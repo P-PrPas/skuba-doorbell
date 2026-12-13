@@ -1,0 +1,43 @@
+# Rules for classifying Freesound search hits from metadata (name + tags + description).
+# All regexes are case-insensitive and applied with re.search.
+licenses_allowed:            # normalised license URL substrings
+  - "publicdomain/zero"      # CC0
+  - "licenses/by/"           # CC-BY (not by-nc, not sampling+)
+max_duration_s: 30
+confident_duration_s: [0.3, 20.0]
+
+# strong doorbell evidence (checked on name + tags)
+doorbell_terms: '(door[\s_-]?bell|ding[\s_-]?dong|door[\s_-]?chime|doorchime|dingdong)'
+# weaker door-context evidence (checked on description, or name/tags for "maybe")
+doorbell_desc_terms: '(door[\s_-]?bell|ding[\s_-]?dong|door[\s_-]?chime|dingdong|door[\s_-]?buzzer|intercom|(door|house|front|apartment|entrance).{0,25}(bell|chime|buzzer))'
+door_weak_name_tags: '(door|intercom|entrance|chime)'
+# terms that make a "doorbell" clip suspicious (knock / slam / open-close foley)
+knock_slam_terms: '(knock|slam|creak|squeak|latch|footstep|door[\s_-]?(open|clos|lock|shut)|(open|clos)(e|ed|es|ing)?[\s_-]door|opening|closing|handle)'
+# music / loops
+music_loop_terms: '(\bloop|\bsong\b|\bmusic\b|\bbeat\b|\bremix|\btrack\b|\bjingle|\bcomposition|\bsoundtrack|\bbgm\b)'
+# bell types that are not doorbells (only used to exclude when no strong doorbell term)
+nondoor_bell_terms: '(bicycle|bike|church|hand[\s_-]?bell|handbell|cow[\s_-]?bell|cowbell|sleigh|tibetan|temple|school[\s_-]?bell|ship|bell[\s_-]?tower|tubular|jingle[\s_-]?bell)'
+
+# hard-negative categories: query -> category (elevator is ambiguous: kept but flagged)
+hard_negative_categories:
+  "bicycle bell": bicycle_bell
+  "hand bell": hand_bell
+  "desk bell": desk_bell
+  "service bell": desk_bell
+  "glockenspiel": glockenspiel
+  "marimba": marimba
+  "xylophone": marimba
+  "music box": music_box
+  "wind chime": wind_chime
+  "phone ring": phone_ring
+  "microwave beep": microwave_beep
+  "alarm clock": alarm_clock
+  "elevator ding": elevator_ambiguous
+  "elevator chime": elevator_ambiguous
+  "door knock": knock
+  "church bell": church_bell
+hard_negative_cap_total: 1500
+per_uploader_weight_cap: 40     # train weight = min(1, cap / n_clips_from_uploader)
+
+train_quality:
+  high_score: 0.10              # PANNs doorbell/ding-dong max prob

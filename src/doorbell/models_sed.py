@@ -50,8 +50,8 @@ def load(key, threads=1):
 
 class SED:
     """Wraps a PredictionsWrapper; returns per-40ms-frame embeddings (input of strong_head) and logits."""
-    def __init__(self, key, threads=1, seq_per_s=25):
-        self.key = key; self.m, self.labels = load(key, threads)
+    def __init__(self, key, threads=1, seq_per_s=25, device="cpu"):
+        self.key = key; self.m, self.labels = load(key, threads); self.device = device; self.m.to(device)
         self.tidx = [self.labels.index("Doorbell"), self.labels.index("Ding-dong")]
         self.seq_per_s = seq_per_s
 
@@ -59,7 +59,7 @@ class SED:
         import torch
         m = self.m
         with torch.inference_mode():
-            x = torch.from_numpy(np.ascontiguousarray(b, dtype=np.float32))
+            x = torch.from_numpy(np.ascontiguousarray(b, dtype=np.float32)).to(self.device)
             mel = m.mel_forward(x)
             h = m.model(mel)
             m.seq_len = int(round(x.shape[1] / 16000 * self.seq_per_s))
@@ -67,4 +67,4 @@ class SED:
             elif h.size(-2) < m.seq_len: h = torch.nn.functional.interpolate(h.transpose(1, 2), size=m.seq_len, mode="linear").transpose(1, 2)
             h = m.seq_model(h)
             lg = m.strong_head(h)
-            return h.numpy(), lg.numpy()
+            return h.float().cpu().numpy(), lg.float().cpu().numpy()
