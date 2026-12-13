@@ -1,11 +1,18 @@
 # Leaderboard (SKUBA-DB-Bench v2)
 
-One row per experiment, newest last. Stream: test 24 h; post-processing tuned on val_long (12 h). Oracle = diagnostic (test curve).
+**Headline change (2026-12-13, lead decision).** RoboCup@Home's rulebook says "any traditional doorbell sound", so the v2 headline is now **real-only stream recall**:
+event recall over events whose source is a real recording (fsd_verified + strong; 248 of 518 test events, 131 of 259 val_long events) at the val-tuned operating
+point (post-processing k, threshold chosen on val_long to maximise REAL-event recall at <= 1 FA/h). FA/h is still counted over the whole 24 h stream (FAs do not depend on
+event type; the 270 synthetic events still count as events a detection can fall in, so they are never FAs). The all-events recall and the synthetic-event recall are kept as
+diagnostic columns, and an all-events recall tuned on all events (the old headline) is archived in `results/LEADERBOARD_v2_old_headline.md`. Oracle columns are real-event recall on
+the test curve (diagnostic only). CIs: bootstrap by positive source (2000 reps); FA/h exact Poisson.
+All rows below are recomputed/evaluated under the new tuning (the 5 first rows re-scored from saved scores, no re-inference).
+Stream: test 24 h; post-processing tuned on val_long (12 h).
 
-| date | model | commit | stream recall@<=1FA/h val-tuned [95% CI by source] | test FA/h [Poisson 95% CI] | oracle recall @0.5/1/2 FA/h | median latency (s) | clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |
-|--|--|--|--|--|--|--|--|--|--|--|--|--|
-| 2026-12-13 | PANNs CNN14 zero-shot | 0b8c986 | 0.216 [0.17, 0.27] | 1.21 [0.81, 1.74] | 0.17 / 0.21 / 0.26 | 1.29 | 0.747 [0.72, 0.77] | 0.184 [0.14, 0.23] | 0.179 | 0.289 | 0.139 | 0.000 / 0.000 |
-| 2026-12-13 | BEATs AS2M zero-shot (2s/1s) | 0b8c986 | 0.210 [0.16, 0.26] | 0.50 [0.26, 0.87] | 0.21 / 0.23 / 0.29 | 1.25 | 0.767 [0.74, 0.80] | 0.233 [0.18, 0.28] | 0.238 | 0.277 | 0.127 | 0.006 / 0.013 |
-| 2026-12-13 | BEATs w2 + mlp_0 (trainmix v1) | 0b8c986 | 0.245 [0.19, 0.30] | 1.58 [1.12, 2.17] | 0.14 / 0.20 / 0.26 | 1.25 | 0.825 [0.80, 0.85] | 0.239 [0.19, 0.29] | 0.272 | 0.328 | 0.207 | 0.000 / 0.013 |
-| 2026-12-13 | BEATs w2 + mlp_res_hn (trainmix v1) | 0b8c986 | 0.249 [0.20, 0.30] | 1.83 [1.33, 2.46] | 0.13 / 0.21 / 0.25 | 1.14 | 0.827 [0.80, 0.85] | 0.231 [0.18, 0.28] | 0.306 | 0.366 | 0.253 | 0.000 / 0.013 |
-| 2026-12-13 | ensemble: CNN14 zero-shot + BEATs w2 mlp_0 (logit mean) | 0b8c986 | 0.288 [0.23, 0.35] | 1.62 [1.16, 2.22] | 0.20 / 0.25 / 0.29 | 1.07 | 0.816 [0.79, 0.84] | 0.240 [0.19, 0.30] | 0.217 | 0.289 | 0.140 | 0.000 / 0.013 |
+| date | model | commit | **real stream recall @<=1FA/h val-tuned [95% CI by source]** | all-events stream recall [CI] | synthetic-event stream recall | test FA/h [Poisson 95% CI] | oracle real recall @0.5/1/2 FA/h | median latency (s) | clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@1%FPR (hard, real pos only) | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+| 2026-12-13 | PANNs CNN14 zero-shot | 2790279-dirty | **0.310** [0.23, 0.39] | 0.208 [0.16, 0.26] | 0.115 | 1.21 [0.81, 1.74] | 0.26 / 0.30 / 0.38 | 1.45 | 0.747 [0.72, 0.77] | 0.184 [0.14, 0.23] | 0.331 | 0.179 | 0.289 | 0.139 | 0.000 / 0.000 |
+| 2026-12-13 | BEATs AS2M zero-shot (2s/1s) | 2790279-dirty | **0.383** [0.29, 0.47] | 0.210 [0.16, 0.26] | 0.052 | 0.50 [0.26, 0.87] | 0.38 / 0.40 / 0.48 | 1.25 | 0.767 [0.74, 0.80] | 0.233 [0.18, 0.28] | 0.502 | 0.238 | 0.277 | 0.127 | 0.006 / 0.013 |
+| 2026-12-13 | BEATs w2 + mlp_0 (trainmix v1) | 2790279-dirty | **0.440** [0.35, 0.53] | 0.245 [0.19, 0.30] | 0.067 | 1.58 [1.12, 2.17] | 0.27 / 0.38 / 0.45 | 1.25 | 0.825 [0.80, 0.85] | 0.239 [0.19, 0.29] | 0.486 | 0.272 | 0.328 | 0.207 | 0.000 / 0.013 |
+| 2026-12-13 | BEATs w2 + mlp_res_hn (trainmix v1) | 2790279-dirty | **0.403** [0.31, 0.49] | 0.249 [0.20, 0.30] | 0.107 | 1.83 [1.33, 2.46] | 0.25 / 0.36 / 0.41 | 1.14 | 0.827 [0.80, 0.85] | 0.231 [0.18, 0.28] | 0.437 | 0.306 | 0.366 | 0.253 | 0.000 / 0.013 |
+| 2026-12-13 | ensemble: CNN14 zero-shot + BEATs w2 mlp_0 (logit mean) | 2790279-dirty | **0.448** [0.35, 0.54] | 0.278 [0.22, 0.34] | 0.122 | 1.33 [0.91, 1.88] | 0.36 / 0.43 / 0.46 | 1.15 | 0.816 [0.79, 0.84] | 0.240 [0.19, 0.30] | 0.478 | 0.217 | 0.289 | 0.140 | 0.000 / 0.013 |

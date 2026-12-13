@@ -109,11 +109,13 @@ if "stream" in rep:
     s = rep["stream"]
     L += ["## Stream", "", f"Post-processing tuned on stream: **{s['tune_stream']}** ({s['val_hours']:.1f} h)", "",
           f"Val-chosen post-processing: {json.dumps(s['chosen_on_val'])}", "",
-          f"Test ({s['test_hours']:.1f} h, {s['test']['n_events']} events): recall {s['test']['recall']:.3f}, FA/h {s['test']['fa_per_h']:.2f} ({s['test']['fa']} FAs), "
+          f"Headline: {s.get('headline', 'recall over all events')}. Test all-events recall {s['test']['recall_all']:.3f}, real {s['test']['recall_real']:.3f}, synthetic {s['test']['recall_synth']:.3f}.", "",
+          f"Test ({s['test_hours']:.1f} h, {s['test']['n_events']} events): headline recall {s['test']['recall']:.3f}, FA/h {s['test']['fa_per_h']:.2f} ({s['test']['fa']} FAs), "
           f"latency median {s['test']['lat_median']:.2f}s p90 {s['test']['lat_p90']:.2f}s", "",
           "Recall by SNR: " + json.dumps(s["recall_by_snr"]), "", "Recall by source: " + json.dumps(s["recall_by_source"]), "",
           "Recall by condition: " + json.dumps(s["recall_by_condition"]), ""]
-    L += [f"Recall 95% CI (bootstrap by positive source, {s['n_positive_sources']} sources): [{s['recall_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_ci95_bootstrap_by_source'][1]:.3f}]; "
+    L += [f"Recall 95% CI of all events [{s['recall_all_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_all_ci95_bootstrap_by_source'][1]:.3f}]; synthetic events " + (f"[{s['recall_synth_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_synth_ci95_bootstrap_by_source'][1]:.3f}]" if 'recall_synth_ci95_bootstrap_by_source' in s else "n/a"), ""]
+    L += [f"Headline recall 95% CI (bootstrap by positive source, {s['n_positive_sources']} sources): [{s['recall_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_ci95_bootstrap_by_source'][1]:.3f}]; "
           f"FA/h exact Poisson 95% CI: [{s['fa_per_h_ci95'][0]:.2f}, {s['fa_per_h_ci95'][1]:.2f}]", "",
           "ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): " + json.dumps(s["oracle_recall_at_fa_h"]), ""]
     if "recall_by_label_quality" in s: L += ["Recall by label_quality: " + json.dumps(s["recall_by_label_quality"]), ""]
@@ -123,19 +125,32 @@ if "stream" in rep:
 (od / "report.md").write_text("\n".join(L))
 print("\n".join(L))
 
+LB_TOP = """# Leaderboard (SKUBA-DB-Bench v2)
+
+**Headline change (2026-12-13, lead decision).** RoboCup@Home's rulebook says "any traditional doorbell sound", so the v2 headline is now **real-only stream recall**:
+event recall over events whose source is a real recording (fsd_verified + strong; 248 of 518 test events, 131 of 259 val_long events) at the val-tuned operating
+point (post-processing k, threshold chosen on val_long to maximise REAL-event recall at <= 1 FA/h). FA/h is still counted over the whole 24 h stream (FAs do not depend on
+event type; the 270 synthetic events still count as events a detection can fall in, so they are never FAs). The all-events recall and the synthetic-event recall are kept as
+diagnostic columns, and an all-events recall tuned on all events (the old headline) is archived in `results/LEADERBOARD_v2_old_headline.md`. Oracle columns are real-event recall on
+the test curve (diagnostic only). CIs: bootstrap by positive source (2000 reps); FA/h exact Poisson.
+All rows below are recomputed/evaluated under the new tuning (the 5 first rows re-scored from saved scores, no re-inference).
+Stream: test 24 h; post-processing tuned on val_long (12 h).
+
+"""
 if not a.no_leaderboard and "clip" in rep and "stream" in rep:
     lb = BV.LEADERBOARD
     st, c = rep["stream"], rep["clip"]; s = st["test"]
     if BV.V2:
         ci = lambda x: f"[{x[0]:.2f}, {x[1]:.2f}]"
-        hdr = ("| date | model | commit | stream recall@<=1FA/h val-tuned [95% CI by source] | test FA/h [Poisson 95% CI] | oracle recall @0.5/1/2 FA/h | median latency (s) | "
-               "clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |\n|--|--|--|--|--|--|--|--|--|--|--|--|--|\n")
+        hdr = ("| date | model | commit | **real stream recall @<=1FA/h val-tuned [95% CI by source]** | all-events stream recall [CI] | synthetic-event stream recall | test FA/h [Poisson 95% CI] | oracle real recall @0.5/1/2 FA/h | median latency (s) | "
+               "clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@1%FPR (hard, real pos only) | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |\n|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|\n")
         if not lb.exists():
-            lb.write_text("# Leaderboard (SKUBA-DB-Bench v2)\n\nOne row per experiment, newest last. Stream: test 24 h; post-processing tuned on val_long (12 h). Oracle = diagnostic (test curve).\n\n" + hdr)
+            lb.write_text(LB_TOP + hdr)
         cc = c.get("ci95", {}); o = st["oracle_recall_at_fa_h"]
-        lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | {s['recall']:.3f} {ci(st['recall_ci95_bootstrap_by_source'])} | "
+        lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | **{s['recall_real']:.3f}** {ci(st['recall_ci95_bootstrap_by_source'])} | "
+                      f"{s['recall_all']:.3f} {ci(st['recall_all_ci95_bootstrap_by_source'])} | {s['recall_synth']:.3f} | "
                       f"{s['fa_per_h']:.2f} {ci(st['fa_per_h_ci95'])} | {o['0.5']:.2f} / {o['1']:.2f} / {o['2']:.2f} | {s['lat_median']:.2f} | "
-                      f"{c['vs_hard']['auprc']:.3f} {ci(cc['auprc_hard']) if cc else ''} | {c['vs_hard']['recall_at_fpr1']:.3f} {ci(cc['recall_at_fpr1_hard']) if cc else ''} | "
+                      f"{c['vs_hard']['auprc']:.3f} {ci(cc['auprc_hard']) if cc else ''} | {c['vs_hard']['recall_at_fpr1']:.3f} {ci(cc['recall_at_fpr1_hard']) if cc else ''} | {c['real_pos']['recall_at_fpr1_hard']:.3f} | "
                       f"{c['recall_snr0']:.3f} | {c['recall_by_condition'].get('speaker', float('nan')):.3f} | {c['recall_synth_unseen']:.3f} | "
                       f"{c['knock_fpr']['fpr']:.3f} / {st['distractor_trigger'].get('knock', {}).get('trigger_rate', float('nan')):.3f} |\n")
     else:

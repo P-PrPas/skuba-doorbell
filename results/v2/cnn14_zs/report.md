@@ -1,5 +1,5 @@
 # cnn14_zs
-date 2026-12-13, commit 0b8c986
+date 2026-12-13, commit 2790279-dirty
 
 ## Clip level (test; threshold = FPR 1% on val negatives)
 
@@ -32,26 +32,30 @@ Worst negative classes (FPR): {"Marimba, xylophone": 0.173, "Car alarm": 0.1, "S
 
 Post-processing tuned on stream: **val_long** (12.0 h)
 
-Val-chosen post-processing: {"k": 2, "thr": 0.4819637724273072, "recall": 0.1969111969111969, "fa": 12, "fa_per_h": 1.0, "lat_median": 1.2423621759844536, "lat_p90": 3.1116613942358526, "n_events": 259}
+Val-chosen post-processing: {"k": 3, "thr": 0.44130742170698345, "recall": 0.32061068702290074, "recall_all": 0.19305019305019305, "recall_real": 0.32061068702290074, "recall_synth": 0.0625, "fa": 11, "fa_per_h": 0.9166666666666666, "lat_median": 1.398679686374507, "lat_p90": 3.7906747267836205, "n_events": 259}
 
-Test (24.0 h, 518 events): recall 0.216, FA/h 1.21 (29 FAs), latency median 1.29s p90 3.07s
+Headline: recall over real-source events (fsd_verified+strong). Test all-events recall 0.208, real 0.310, synthetic 0.115.
 
-Recall by SNR: {"[-5,0)": {"n": 109, "recall": 0.11926605504587157}, "[0,5)": {"n": 101, "recall": 0.0891089108910891}, "[5,10)": {"n": 94, "recall": 0.26595744680851063}, "[10,15)": {"n": 91, "recall": 0.26373626373626374}, "[15,20)": {"n": 123, "recall": 0.3333333333333333}}
+Test (24.0 h, 518 events): headline recall 0.310, FA/h 1.21 (29 FAs), latency median 1.45s p90 2.53s
 
-Recall by source: {"real": 0.3185, "synthetic_unseen": 0.1222}
+Recall by SNR: {"[-5,0)": {"n": 109, "recall": 0.10091743119266056}, "[0,5)": {"n": 101, "recall": 0.0891089108910891}, "[5,10)": {"n": 94, "recall": 0.24468085106382978}, "[10,15)": {"n": 91, "recall": 0.27472527472527475}, "[15,20)": {"n": 123, "recall": 0.3252032520325203}}
 
-Recall by condition: {"cheapmic": 0.2083, "plain": 0.2123, "reverb": 0.2074, "speaker": 0.2424}
+Recall by source: {"real": 0.3105, "synthetic_unseen": 0.1148}
 
-Recall 95% CI (bootstrap by positive source, 212 sources): [0.169, 0.266]; FA/h exact Poisson 95% CI: [0.81, 1.74]
+Recall by condition: {"cheapmic": 0.2083, "plain": 0.1981, "reverb": 0.2074, "speaker": 0.2323}
 
-ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): {"0.5": 0.16795366795366795, "1": 0.21042471042471042, "2": 0.2606177606177606}
+Recall 95% CI of all events [0.162, 0.256]; synthetic events [0.073, 0.163]
 
-Recall by label_quality: {"fsd_verified": {"recall": 0.2544, "n_events": 114, "n_sources": 34}, "strong": {"recall": 0.3731, "n_events": 134, "n_sources": 46}, "synthetic": {"recall": 0.1222, "n_events": 270, "n_sources": 132}}
+Headline recall 95% CI (bootstrap by positive source, 80 sources): [0.231, 0.388]; FA/h exact Poisson 95% CI: [0.81, 1.74]
 
-Distractor trigger rate (fraction of distractors with a detection inside; knock = stream knock FPR): {"hard_negative": {"n": 1351, "trigger_rate": 0.01776461880088823}, "knock": {"n": 80, "trigger_rate": 0.0}}
+ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): {"0.5": 0.2620967741935484, "1": 0.3024193548387097, "2": 0.38306451612903225}
 
-FA attribution (inside hard_negative / knock distractor, or none): {"hard_negative": 21, "none": 8}
+Recall by label_quality: {"fsd_verified": {"recall": 0.2368, "n_events": 114, "n_sources": 34}, "strong": {"recall": 0.3731, "n_events": 134, "n_sources": 46}, "synthetic": {"recall": 0.1148, "n_events": 270, "n_sources": 132}}
 
-FA by scene kind: {"speech": 11, "tonal_music": 6, "crowd_music": 4, "household": 4, "babble": 3, "quiet": 1}  scene hours: {"babble": 4.37, "crowd_music": 2.63, "household": 3.55, "music": 4.78, "quiet": 2.24, "speech": 2.59, "tonal_music": 3.84}
+Distractor trigger rate (fraction of distractors with a detection inside; knock = stream knock FPR): {"hard_negative": {"n": 1351, "trigger_rate": 0.01628423390081421}, "knock": {"n": 80, "trigger_rate": 0.0}}
+
+FA attribution (inside hard_negative / knock distractor, or none): {"hard_negative": 20, "none": 9}
+
+FA by scene kind: {"speech": 11, "babble": 6, "crowd_music": 4, "tonal_music": 3, "household": 3, "quiet": 2}  scene hours: {"babble": 4.37, "crowd_music": 2.63, "household": 3.55, "music": 4.78, "quiet": 2.24, "speech": 2.59, "tonal_music": 3.84}
 
 ![curve](recall_vs_fa.png)

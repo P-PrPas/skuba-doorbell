@@ -112,6 +112,10 @@ def clip_report(sc_val, man_val, sc_test, man_test, boot=True):
                                  prevalence=len(pos) / (len(pos) + len(neg)),
                                  auroc=auroc(pos.score.values, neg.score.values),
                                  recall_at_fpr1=recall_at_fpr(pos.score.values, neg.score.values, 0.01))
+    posr = pos[pos.role != "doorbell_synth"]  # real positives only (RoboCup: any traditional doorbell sound -> real sources are the headline)
+    hardneg = t[t.role.isin(hardroles) & (t.label == 0)]
+    rep["real_pos"] = dict(n_pos=len(posr), auprc_hard=auprc(posr.score.values, hardneg.score.values),
+                           recall_at_fpr1_hard=recall_at_fpr(posr.score.values, hardneg.score.values, 0.01), recall_val_thr=float((posr.score >= thr).mean()))
     pos = pos.assign(hit=pos.score >= thr)
     rep["recall"] = float(pos.hit.mean())
     rep["recall_by_condition"] = pos.groupby("condition").hit.mean().round(4).to_dict()
@@ -198,10 +202,22 @@ def knock_ign(split):
     return list(zip(ds[ds.role == "knock"].on_g, ds[ds.role == "knock"].off_g))
 
 
+# HEADLINE (v2): recall over REAL-source events only (RoboCup: "any traditional doorbell sound"); synthetic-event recall is a diagnostic column.
+# Post-processing is tuned on val_long real-event recall at <=1 FA/h (FAs are counted over the whole stream, independent of event type). v1 unchanged.
+from .benchver import V2 as TUNE_ON_REAL
+
+
+def real_mask(ev):
+    return (~ev.source.astype(str).str.startswith("synth")).values
+
+
 def evaluate_pp(scores, ev, hop_s, k, thr, hours, ign=None):
     d = detect(smooth(scores, k), thr, hop_s)
     hit, lat, fa = match(d, ev.on_g.values, ev.off_g.values, ign=ign)
-    return dict(k=int(k), thr=float(thr), recall=float(hit.mean()), fa=int(fa), fa_per_h=fa / hours,
+    rm = real_mask(ev)
+    rec_all = float(hit.mean()); rec_real = float(hit[rm].mean()) if rm.any() else float("nan"); rec_syn = float(hit[~rm].mean()) if (~rm).any() else float("nan")
+    return dict(k=int(k), thr=float(thr), recall=rec_real if TUNE_ON_REAL else rec_all, recall_all=rec_all, recall_real=rec_real, recall_synth=rec_syn,
+                fa=int(fa), fa_per_h=fa / hours,
                 lat_median=float(np.nanmedian(lat)) if hit.any() else float("nan"),
                 lat_p90=float(np.nanpercentile(lat, 90)) if hit.any() else float("nan"), n_events=len(ev), hit=hit)
 
@@ -231,7 +247,7 @@ def curve(scores, ev, hop_s, hours, k, ign=None):
     pts = []
     for thr in cands:
         r = evaluate_pp(scores, ev, hop_s, k, thr, hours, ign)
-        pts.append((r["fa_per_h"], r["recall"], float(thr)))
+        pts.append((r["fa_per_h"], r["recall"], float(thr), r["recall_all"]))  # col 1 = headline recall (real-only in v2); col 3 = all events
     return pts
 
 
@@ -267,6 +283,7 @@ def stream_report(model_hop, val_scores, test_scores, tune_stream=TUNE_STREAM_DE
     rv = {k: v for k, v in best.items() if k != "hit"}
     hit = rt.pop("hit")
     ev_t = ev_t.assign(hit=hit)
+    rmask = real_mask(ev_t) if TUNE_ON_REAL else np.ones(len(ev_t), bool)
     by_snr = {}
     for lo, hi in ((-5, 0), (0, 5), (5, 10), (10, 15), (15, 20.01)):
         m = (ev_t.snr_db >= lo) & (ev_t.snr_db < hi)
@@ -277,15 +294,21 @@ def stream_report(model_hop, val_scores, test_scores, tune_stream=TUNE_STREAM_DE
                recall_by_source=ev_t.groupby("src").hit.mean().round(4).to_dict(),
                recall_by_condition=ev_t.groupby("condition").hit.mean().round(4).to_dict())
     rep["fa_per_h_ci95"] = poisson_ci(rt["fa"], h_t)
-    lo, hi, ns = boot_recall_by_source(hit, ev_t.source.values)
+    lo, hi, ns = boot_recall_by_source(hit[rmask], ev_t.source.values[rmask])  # headline CI: real events (all events in v1)
     rep["recall_ci95_bootstrap_by_source"] = [lo, hi]; rep["n_positive_sources"] = ns
+    lo, hi, ns = boot_recall_by_source(hit, ev_t.source.values); rep["recall_all_ci95_bootstrap_by_source"] = [lo, hi]
+    rm_all = real_mask(ev_t)
+    if (~rm_all).any():
+        lo, hi, _ = boot_recall_by_source(hit[~rm_all], ev_t.source.values[~rm_all]); rep["recall_synth_ci95_bootstrap_by_source"] = [lo, hi]
+    rep["headline"] = "recall over real-source events (fsd_verified+strong)" if TUNE_ON_REAL else "recall over all events"
+    rep["n_events_real"] = int(rm_all.sum())
     rep["n_events_by_condition"] = ev_t.condition.value_counts().to_dict()
     if "label_quality" in ev_t:
         rep["recall_by_label_quality"] = {k: dict(recall=round(float(g.hit.mean()), 4), n_events=len(g), n_sources=int(g.source.nunique())) for k, g in ev_t.groupby("label_quality")}
     rep["curve_test"] = curve(test_scores, ev_t, hop, h_t, best["k"], ign_t)
     rep["curve_val"] = curve(val_scores, ev_v, hop, h_v, best["k"], ign_v)
     ct = np.array(rep["curve_test"])
-    rep["oracle_recall_at_fa_h"] = {str(x): float(ct[ct[:, 0] <= x][:, 1].max()) if (ct[:, 0] <= x).any() else 0.0 for x in (0.5, 1, 2)}  # DIAGNOSTIC ONLY (test-curve oracle)
+    rep["oracle_recall_at_fa_h"] = {str(x): float(ct[ct[:, 0] <= x][:, 1].max()) if (ct[:, 0] <= x).any() else 0.0 for x in (0.5, 1, 2)}  # DIAGNOSTIC ONLY (test-curve oracle; headline recall)
     # --- false-alarm / distractor attribution at the val-chosen operating point
     d = detect(smooth(test_scores, best["k"]), best["thr"], hop)
     dsx = load_distractors("test")

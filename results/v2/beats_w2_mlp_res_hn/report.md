@@ -1,5 +1,5 @@
 # beats_w2_mlp_res_hn
-date 2026-12-13, commit 0b8c986
+date 2026-12-13, commit 2790279-dirty
 
 ## Clip level (test; threshold = FPR 1% on val negatives)
 
@@ -32,9 +32,11 @@ Worst negative classes (FPR): {"Marimba, xylophone": 0.135, "Glass": 0.1, "Ringt
 
 Post-processing tuned on stream: **val_long** (12.0 h)
 
-Val-chosen post-processing: {"k": 1, "thr": 0.9603089897129008, "recall": 0.35135135135135137, "fa": 12, "fa_per_h": 1.0, "lat_median": 1.1893636248787516, "lat_p90": 3.80439226917224, "n_events": 259}
+Val-chosen post-processing: {"k": 1, "thr": 0.9603089897129008, "recall": 0.3969465648854962, "recall_all": 0.35135135135135137, "recall_real": 0.3969465648854962, "recall_synth": 0.3046875, "fa": 12, "fa_per_h": 1.0, "lat_median": 1.1893636248787516, "lat_p90": 3.80439226917224, "n_events": 259}
 
-Test (24.0 h, 518 events): recall 0.249, FA/h 1.83 (44 FAs), latency median 1.14s p90 3.71s
+Headline: recall over real-source events (fsd_verified+strong). Test all-events recall 0.249, real 0.403, synthetic 0.107.
+
+Test (24.0 h, 518 events): headline recall 0.403, FA/h 1.83 (44 FAs), latency median 1.14s p90 3.71s
 
 Recall by SNR: {"[-5,0)": {"n": 109, "recall": 0.11926605504587157}, "[0,5)": {"n": 101, "recall": 0.21782178217821782}, "[5,10)": {"n": 94, "recall": 0.2127659574468085}, "[10,15)": {"n": 91, "recall": 0.3076923076923077}, "[15,20)": {"n": 123, "recall": 0.37398373983739835}}
 
@@ -42,9 +44,11 @@ Recall by source: {"real": 0.4032, "synthetic_unseen": 0.1074}
 
 Recall by condition: {"cheapmic": 0.25, "plain": 0.2547, "reverb": 0.2741, "speaker": 0.202}
 
-Recall 95% CI (bootstrap by positive source, 212 sources): [0.196, 0.305]; FA/h exact Poisson 95% CI: [1.33, 2.46]
+Recall 95% CI of all events [0.196, 0.305]; synthetic events [0.069, 0.147]
 
-ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): {"0.5": 0.13127413127413126, "1": 0.21235521235521235, "2": 0.2548262548262548}
+Headline recall 95% CI (bootstrap by positive source, 80 sources): [0.312, 0.494]; FA/h exact Poisson 95% CI: [1.33, 2.46]
+
+ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): {"0.5": 0.24596774193548387, "1": 0.3588709677419355, "2": 0.40725806451612906}
 
 Recall by label_quality: {"fsd_verified": {"recall": 0.3333, "n_events": 114, "n_sources": 34}, "strong": {"recall": 0.4627, "n_events": 134, "n_sources": 46}, "synthetic": {"recall": 0.1074, "n_events": 270, "n_sources": 132}}
 
