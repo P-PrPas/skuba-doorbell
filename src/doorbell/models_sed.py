@@ -50,8 +50,13 @@ def load(key, threads=1):
 
 class SED:
     """Wraps a PredictionsWrapper; returns per-40ms-frame embeddings (input of strong_head) and logits."""
-    def __init__(self, key, threads=1, seq_per_s=25, device="cpu"):
-        self.key = key; self.m, self.labels = load(key, threads); self.device = device; self.m.to(device)
+    def __init__(self, key, threads=1, seq_per_s=25, device="cpu", ckpt=None):
+        self.key = key; self.m, self.labels = load(key, threads); self.device = device
+        self.bin_lse = False  # fine-tuned (Trial 3b) checkpoints use the soft-OR (logsumexp) of the Doorbell/Ding-dong logits as their binary score
+        if ckpt:
+            from .sed_ft import load_ft
+            load_ft(self, ckpt); self.bin_lse = True
+        self.m.to(device)
         self.tidx = [self.labels.index("Doorbell"), self.labels.index("Ding-dong")]
         self.seq_per_s = seq_per_s
 

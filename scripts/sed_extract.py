@@ -18,12 +18,15 @@ _m = None; _cfg = None
 def _init(key, cfg):
     global _m, _cfg
     from doorbell.models_sed import SED
-    _m = SED(key, 1, device=cfg.get("device", "cpu")); _cfg = cfg
+    _m = SED(key, 1, device=cfg.get("device", "cpu"), ckpt=cfg.get("ckpt") or None); _cfg = cfg
 
 def _pool(e, l, tidx, nb):  # e [B,25*nb,D], l [B,25*nb,447] -> per 1 s bin
     B = e.shape[0]
     e = e.reshape(B, nb, 25, -1); l = l.reshape(B, nb, 25, -1)
-    return e.mean(2), l.mean(2), l[..., tidx].max(2)
+    t = l[..., tidx]
+    if _m.bin_lse:  # fine-tuned: both tmax channels = logsumexp(Doorbell, Ding-dong) so that max over channels = the trained binary logit
+        z = np.logaddexp(t[..., 0].astype(np.float32), t[..., 1].astype(np.float32)); t = np.stack([z, z], -1)
+    return e.mean(2), l.mean(2), t.max(2)
 
 def _windows(x, W, H):
     """causal windows ending at (j+1)*H s, j=0..n-1 (reflect left pad). -> array [n, W*16000]"""
@@ -57,13 +60,13 @@ def main():
     ap.add_argument("--mode", default="clip10", choices=["clip10", "clipcausal", "stream"])
     ap.add_argument("--win", type=float, default=10.0); ap.add_argument("--hop", type=float, default=1.0)
     ap.add_argument("--procs", type=int, default=7); ap.add_argument("--batch", type=int, default=2)
-    ap.add_argument("--nchunks", type=int, default=0, help="stream: only the first N 600 s chunks (framing probes)"); ap.add_argument("--device", default="cpu", help="cpu | cuda:0 | cuda:1 (needs a working CUDA torch + libcuda; see PLAN.md)"); ap.add_argument("--tag", default=""); ap.add_argument("--stride", type=int, default=1); ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--nchunks", type=int, default=0, help="stream: only the first N 600 s chunks (framing probes)"); ap.add_argument("--device", default="cpu", help="cpu | cuda:0 | cuda:1 (needs a working CUDA torch + libcuda; see PLAN.md)"); ap.add_argument("--tag", default=""); ap.add_argument("--ckpt", default="", help="fine-tuned checkpoint (Trial 3b); output dir sed_<model>_<tag>"); ap.add_argument("--stride", type=int, default=1); ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
     import multiprocessing as mp
     from tqdm import tqdm
     from doorbell.benchver import CACHE_ROOT
     out = CACHE_ROOT / f"sed_{a.model}{('_' + a.tag) if a.tag else ''}"; out.mkdir(parents=True, exist_ok=True)
-    cfg = dict(mode=a.mode, win=a.win, hop=a.hop, batch=a.batch, device=a.device); t0 = time.time()
+    cfg = dict(mode=a.mode, win=a.win, hop=a.hop, batch=a.batch, device=a.device, ckpt=a.ckpt); t0 = time.time()
     for name in a.sets:
         if (out / f"{name}_emb.npy").exists() and not a.limit:
             print("skip", name); continue
