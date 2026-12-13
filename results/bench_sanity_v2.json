@@ -1,0 +1,122 @@
+{
+ "val": {
+  "auroc_single_feature": {
+   "rms": 0.5271388655686705,
+   "peak": 0.44337619311488313,
+   "crest": 0.4321140720066569,
+   "st_max": 0.5604253113635255,
+   "st_range": 0.6411126493188952,
+   "frac_active": 0.4048445514394598,
+   "centroid": 0.513178857735548,
+   "pre_norm_dbfs": 0.5940632592584356,
+   "src_active_s": 0.26433525646760525
+  },
+  "per_condition": {
+   "cheapmic": {
+    "rms": 0.468,
+    "st_max": 0.516,
+    "pre_norm_dbfs": 0.558
+   },
+   "clean": {
+    "rms": 0.571,
+    "st_max": 0.614,
+    "pre_norm_dbfs": 0.63
+   },
+   "reverb": {
+    "rms": 0.593,
+    "st_max": 0.635,
+    "pre_norm_dbfs": 0.664
+   },
+   "snr-5": {
+    "rms": 0.498,
+    "st_max": 0.501,
+    "pre_norm_dbfs": 0.717
+   },
+   "snr0": {
+    "rms": 0.479,
+    "st_max": 0.473,
+    "pre_norm_dbfs": 0.718
+   },
+   "snr10": {
+    "rms": 0.565,
+    "st_max": 0.596,
+    "pre_norm_dbfs": 0.672
+   },
+   "snr20": {
+    "rms": 0.555,
+    "st_max": 0.578,
+    "pre_norm_dbfs": 0.706
+   },
+   "snr5": {
+    "rms": 0.513,
+    "st_max": 0.527,
+    "pre_norm_dbfs": 0.685
+   },
+   "speaker": {
+    "rms": 0.546,
+    "st_max": 0.569,
+    "pre_norm_dbfs": 0.659
+   }
+  }
+ },
+ "test": {
+  "auroc_single_feature": {
+   "rms": 0.5533299349169042,
+   "peak": 0.4153571549400392,
+   "crest": 0.3590906689140311,
+   "st_max": 0.5664781571915851,
+   "st_range": 0.581822729627843,
+   "frac_active": 0.4308377020470707,
+   "centroid": 0.5192114305394473,
+   "pre_norm_dbfs": 0.6908801936565174,
+   "src_active_s": 0.3062862913510066
+  },
+  "per_condition": {
+   "cheapmic": {
+    "rms": 0.566,
+    "st_max": 0.586,
+    "pre_norm_dbfs": 0.675
+   },
+   "clean": {
+    "rms": 0.593,
+    "st_max": 0.589,
+    "pre_norm_dbfs": 0.745
+   },
+   "reverb": {
+    "rms": 0.586,
+    "st_max": 0.618,
+    "pre_norm_dbfs": 0.76
+   },
+   "snr-5": {
+    "rms": 0.51,
+    "st_max": 0.499,
+    "pre_norm_dbfs": 0.784
+   },
+   "snr0": {
+    "rms": 0.522,
+    "st_max": 0.5,
+    "pre_norm_dbfs": 0.787
+   },
+   "snr10": {
+    "rms": 0.556,
+    "st_max": 0.553,
+    "pre_norm_dbfs": 0.762
+   },
+   "snr20": {
+    "rms": 0.593,
+    "st_max": 0.608,
+    "pre_norm_dbfs": 0.723
+   },
+   "snr5": {
+    "rms": 0.556,
+    "st_max": 0.56,
+    "pre_norm_dbfs": 0.783
+   },
+   "speaker": {
+    "rms": 0.542,
+    "st_max": 0.571,
+    "pre_norm_dbfs": 0.756
+   }
+  }
+ }
+}
