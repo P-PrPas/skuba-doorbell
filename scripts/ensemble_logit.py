@@ -7,7 +7,8 @@ ap = argparse.ArgumentParser(); ap.add_argument("--out", required=True); ap.add_
 lg = lambda p: np.log(np.clip(p, 1e-6, 1 - 1e-6) / (1 - np.clip(p, 1e-6, 1 - 1e-6)))
 out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
 specs = [(Path(s.split(":")[0]), float(s.split(":")[1]) if ":" in s else 1.0) for s in a.inp]
-for n in ("val_clips", "test_clips", "val_long_stream", "test_stream"):
+for n in ("val_clips", "test_clips", "val_long_stream", "val_long2_stream", "test_stream"):
+    if not all((d / f"{n}.npy").exists() for d, _ in specs): continue
     arrs = [np.load(d / f"{n}.npy") for d, _ in specs]
     L = min(x.shape[-1] if "clips" in n else (len(x) if x.shape[0] == len(arrs[0]) else len(x) // 2) for x in arrs)
     tgt = 10 if "clips" in n else None

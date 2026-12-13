@@ -24,13 +24,13 @@ ap.add_argument("--no-clips", action="store_true")
 ap.add_argument("--no-leaderboard", action="store_true")
 ap.add_argument("--head", default=None)
 ap.add_argument("--backbone", default="panns", help="cached-feature backbone for --head: panns | beats | ast (data/cache/<name>)")
-ap.add_argument("--tune-stream", default=E.TUNE_STREAM_DEFAULT, choices=["val", "val_long"])
+ap.add_argument("--tune-stream", default=E.TUNE_STREAM_DEFAULT, choices=["val", "val_long", "val_union"])
 ap.add_argument("--hop", type=float, default=None, help="with --reuse-scores: hop of precomputed score files in results/scores/NAME (no model needed)")
 ap.add_argument("--label", default=None, help="model name shown in LEADERBOARD.md (default: --model)")
 a = ap.parse_args()
 
 sd = BV.SCORES / a.model; sd.mkdir(parents=True, exist_ok=True)
-od = BV.RESULTS / a.model; od.mkdir(parents=True, exist_ok=True)
+od = BV.RESULTS / (a.model + ("_t4" if a.tune_stream == "val_union" else "")); od.mkdir(parents=True, exist_ok=True)
 model = None
 def get_model():
     global model
@@ -51,7 +51,7 @@ class _CachedModel:  # hop of the cached-feature framing (stream cache hop)
 if a.head:
     from doorbell.heads import Head
     _h = Head.load(a.head if a.head == "orig" else str(Path(a.head).resolve()))
-    for _n in ("val_clips", "test_clips", "val_stream", "val_long_stream", "test_stream"):
+    for _n in ("val_clips", "test_clips", "val_stream", "val_long_stream", "val_long2_stream", "test_stream"):
         np.save(sd / f"{_n}.npy", _h.score_set(_n, a.backbone)) if (CACHE_ROOT / a.backbone / f"{_n}_emb.npy").exists() else None
     a.reuse_scores = True
     model = _CachedModel()
@@ -81,7 +81,10 @@ if not a.no_clips:
     rep["clip"] = E.clip_report(sv, mv, st, mt)
 if not a.no_stream:
     hop = get_model().hop_s
-    vs = cached(f"{a.tune_stream}_stream.npy", lambda: E.run_stream(get_model(), a.tune_stream))
+    if a.tune_stream == "val_union":  # Trial 4: val_long (12 h) + val_long2 (24 h) concatenated (needs saved scores of both)
+        vs = np.concatenate([np.load(sd / "val_long_stream.npy"), np.load(sd / "val_long2_stream.npy")])
+    else:
+        vs = cached(f"{a.tune_stream}_stream.npy", lambda: E.run_stream(get_model(), a.tune_stream))
     ts = cached("test_stream.npy", lambda: E.run_stream(get_model(), "test"))
     rep["stream"] = E.stream_report(hop, vs, ts, a.tune_stream)
     E.plot_curve(rep["stream"], od / "recall_vs_fa.png", a.model)
@@ -118,6 +121,10 @@ if "stream" in rep:
     L += [f"Headline recall 95% CI (bootstrap by positive source, {s['n_positive_sources']} sources): [{s['recall_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_ci95_bootstrap_by_source'][1]:.3f}]; "
           f"FA/h exact Poisson 95% CI: [{s['fa_per_h_ci95'][0]:.2f}, {s['fa_per_h_ci95'][1]:.2f}]", "",
           "ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): " + json.dumps(s["oracle_recall_at_fa_h"]), ""]
+    if "near_arena" in s:
+        na = s["near_arena"]
+        L += [f"NEAR-ARENA diagnostic (not for selection): real-event recall at SNR>=5 dB {na['recall_real_snr5']:.3f} (n={na['n_real_snr5']}, CI {na['recall_real_snr5_ci95'][0]:.2f}-{na['recall_real_snr5_ci95'][1]:.2f}); "
+              f"FA/h excluding tonal_music+crowd_music scenes {na['fa_per_h_excl_music']:.2f} ({na['fa_excl_music']} FAs / {na['hours_excl_music']:.1f} h)", ""]
     if "recall_by_label_quality" in s: L += ["Recall by label_quality: " + json.dumps(s["recall_by_label_quality"]), ""]
     L += ["Distractor trigger rate (fraction of distractors with a detection inside; knock = stream knock FPR): " + json.dumps(s["distractor_trigger"]), "",
           "FA attribution (inside hard_negative / knock distractor, or none): " + json.dumps(s["fa_attribution"]), "",
@@ -140,7 +147,18 @@ Stream: test 24 h; post-processing tuned on val_long (12 h).
 if not a.no_leaderboard and "clip" in rep and "stream" in rep:
     lb = BV.LEADERBOARD
     st, c = rep["stream"], rep["clip"]; s = st["test"]
-    if BV.V2:
+    if BV.V2 and a.tune_stream == "val_union":  # Trial 4 rows: tuned on val_long + val_long2 (36 h); extra columns = val recall and near-arena diagnostic
+        lb = BV.LEADERBOARD.with_name("LEADERBOARD_v2_t4.md")
+        ci = lambda x: f"[{x[0]:.2f}, {x[1]:.2f}]"
+        hdr = ("| date | model | commit | **real stream recall @<=1FA/h, val_union(36h)-tuned [95% CI by source]** | test FA/h [Poisson 95% CI] | val_union real recall (in-sample) / val FA/h | oracle real recall @0.5/1/2 FA/h | all-events recall | synth-event recall | median latency (s) | "
+               "near-arena: real recall SNR>=5 [CI] | near-arena: FA/h excl tonal+crowd music [CI] | recall@snr0 (clip) | clip AUPRC (hard) | recall speaker | recall synth-unseen | knock FPR clip / stream | k, thr |\n|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|\n")
+        if not lb.exists(): lb.write_text("# Leaderboard Trial 4 (SKUBA-DB-Bench v2; post-processing tuned on val_long + val_long2 = 36 h)\n\n" + hdr)
+        o, v, na = st["oracle_recall_at_fa_h"], st["chosen_on_val"], st["near_arena"]
+        lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | **{s['recall_real']:.3f}** {ci(st['recall_ci95_bootstrap_by_source'])} | {s['fa_per_h']:.2f} {ci(st['fa_per_h_ci95'])} | "
+                      f"{v['recall_real']:.3f} / {v['fa_per_h']:.2f} | {o['0.5']:.2f} / {o['1']:.2f} / {o['2']:.2f} | {s['recall_all']:.3f} | {s['recall_synth']:.3f} | {s['lat_median']:.2f} | "
+                      f"{na['recall_real_snr5']:.3f} {ci(na['recall_real_snr5_ci95'])} | {na['fa_per_h_excl_music']:.2f} {ci(na['fa_per_h_ci95'])} | {c['recall_snr0']:.3f} | {c['vs_hard']['auprc']:.3f} | "
+                      f"{c['recall_by_condition'].get('speaker', float('nan')):.3f} | {c['recall_synth_unseen']:.3f} | {c['knock_fpr']['fpr']:.3f} / {st['distractor_trigger'].get('knock', {}).get('trigger_rate', float('nan')):.3f} | {v['k']}, {v['thr']:.3f} |\n")
+    elif BV.V2:
         ci = lambda x: f"[{x[0]:.2f}, {x[1]:.2f}]"
         hdr = ("| date | model | commit | **real stream recall @<=1FA/h val-tuned [95% CI by source]** | all-events stream recall [CI] | synthetic-event stream recall | test FA/h [Poisson 95% CI] | oracle real recall @0.5/1/2 FA/h | median latency (s) | "
                "clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@1%FPR (hard, real pos only) | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |\n|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|\n")

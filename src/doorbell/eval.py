@@ -181,18 +181,31 @@ def match(dets, ev_on, ev_off, tol=TOL_S, ign=None, return_used=False):
     return hit, lat, int((~used).sum())
 
 
+# Trial 4: "val_union" = val_long (12 h) followed by val_long2 (24 h) as one 36 h tuning stream (events/distractors shifted by the length of the first part).
+UNION = {"val_union": ("val_long", "val_long2")}
+UNION_SHIFT_S = 12 * 3600.0
+
+
+def _load_csv_g(split, name):
+    d = pd.read_csv(BENCH / split / "stream" / name)
+    d["on_g"] = d.chunk_idx * CHUNK_S + d.onset_s
+    d["off_g"] = d.chunk_idx * CHUNK_S + d.offset_s
+    return d
+
+
+def _union(split, name):
+    parts = []
+    for i, p in enumerate(UNION[split]):
+        d = _load_csv_g(p, name); d["on_g"] += i * UNION_SHIFT_S; d["off_g"] += i * UNION_SHIFT_S; d["part"] = p; parts.append(d)
+    return pd.concat(parts, ignore_index=True)
+
+
 def load_events(split):
-    ev = pd.read_csv(BENCH / split / "stream" / "events.csv")
-    ev["on_g"] = ev.chunk_idx * CHUNK_S + ev.onset_s
-    ev["off_g"] = ev.chunk_idx * CHUNK_S + ev.offset_s
-    return ev
+    return _union(split, "events.csv") if split in UNION else _load_csv_g(split, "events.csv")
 
 
 def load_distractors(split):
-    ds = pd.read_csv(BENCH / split / "stream" / "distractors.csv")
-    ds["on_g"] = ds.chunk_idx * CHUNK_S + ds.onset_s
-    ds["off_g"] = ds.chunk_idx * CHUNK_S + ds.offset_s
-    return ds
+    return _union(split, "distractors.csv") if split in UNION else _load_csv_g(split, "distractors.csv")
 
 
 def knock_ign(split):
@@ -323,6 +336,15 @@ def stream_report(model_hop, val_scores, test_scores, tune_stream=TUNE_STREAM_DE
     cls = pd.Series([near(t) for t in fa_t], dtype=object).value_counts().to_dict() if len(fa_t) else {}
     rep["fa_attribution"] = dict(cls)  # FAs inside a hard_negative / knock distractor interval, or 'none' (background)
     sp = BENCH / "test/stream/scenes.csv"
+    # NEAR-ARENA DIAGNOSTIC (never used for selection): real-event recall at SNR >= 5 dB, FA/h outside tonal_music / crowd_music scenes (same scores & thresholds)
+    if sp.exists():
+        scn = pd.read_csv(sp); excl = scn.kind.isin(["tonal_music", "crowd_music"])
+        ks = scn.kind.values[np.clip(np.searchsorted(scn.start_s.values, fa_t, side="right") - 1, 0, len(scn) - 1)] if len(fa_t) else np.array([])
+        h_na = float(scn.dur_s[~excl].sum() / 3600); n_fa_na = int((~np.isin(ks, ["tonal_music", "crowd_music"])).sum())
+        m5 = rmask & (ev_t.snr_db.values >= 5)
+        lo5, hi5, _ = boot_recall_by_source(hit[m5], ev_t.source.values[m5]) if m5.any() else (float("nan"),) * 3
+        rep["near_arena"] = dict(recall_real_snr5=float(hit[m5].mean()), n_real_snr5=int(m5.sum()), recall_real_snr5_ci95=[lo5, hi5], fa_per_h_excl_music=n_fa_na / h_na, fa_excl_music=n_fa_na,
+                                 hours_excl_music=h_na, fa_per_h_ci95=poisson_ci(n_fa_na, h_na))
     if sp.exists() and len(fa_t):
         sc = pd.read_csv(sp); k = np.searchsorted(sc.start_s.values, fa_t, side="right") - 1
         rep["fa_by_scene_kind"] = pd.Series(sc.kind.values[np.clip(k, 0, len(sc) - 1)]).value_counts().to_dict()

@@ -21,16 +21,36 @@ ap.add_argument("--lr-bb", type=float, default=1e-5); ap.add_argument("--lr-head
 ap.add_argument("--kd", type=float, default=0.02); ap.add_argument("--clip-w", type=float, default=0.5); ap.add_argument("--workers", type=int, default=6)
 ap.add_argument("--eval-every", type=int, default=2500); ap.add_argument("--save-every", type=int, default=5000); ap.add_argument("--seed", type=int, default=1234)
 ap.add_argument("--warmup", type=int, default=500); ap.add_argument("--val-limit", type=int, default=0)
+# Trial 4 (hard-negative mining): continue from a checkpoint, mix mined 10 s negative windows (cut from the TRAIN mining streams around false-alarm frames) into the batches
+ap.add_argument("--init", default="", help="start from this trainable-state ckpt (e.g. data/sed_ft/ft_fpasst_n4/last.pt); teacher/KD stays the original pretrained model")
+ap.add_argument("--mined", default="", help="CSV(s), comma separated: columns file (flac chunk path), t_end (s inside the chunk, end of the FA frame)"); ap.add_argument("--mined-frac", type=float, default=0.3)
 a = ap.parse_args()
 OUT = ROOT / "data/sed_ft" / a.name; OUT.mkdir(parents=True, exist_ok=True)
 dev = torch.device(a.device)
 torch.manual_seed(a.seed); np.random.seed(a.seed)
 
 
+MINED = pd.concat([pd.read_csv(f) for f in a.mined.split(",")], ignore_index=True) if a.mined else None
+
+
+def mined_window(i):
+    """10 s window of a mining stream chunk containing the FA frame at a random position (FA frame end 1.0-9.9 s into the window, causal deployment sees it at the end), random gain +-6 dB; all-negative targets."""
+    rng = np.random.default_rng([a.seed, int(i), 99])
+    r = MINED.iloc[int(rng.integers(len(MINED)))]
+    info = sf.info(r.file); n = info.frames
+    st = int(np.clip((r.t_end - rng.uniform(1.0, 9.9)) * 16000, 0, n - 160000))
+    x, _ = sf.read(r.file, start=st, frames=160000, dtype="float32")
+    x = np.clip(x * 10 ** (rng.uniform(-6, 6) / 20), -1, 1).astype(np.float32)
+    return x, np.zeros(250, np.float32), np.float32(1.0)
+
+
 class DS(Dataset):
     def __init__(self, n): self.n = n; self.mix = None
     def __len__(self): return self.n
     def __getitem__(self, i):
+        if MINED is not None and np.random.default_rng([a.seed, int(i), 98]).random() < a.mined_frac:
+            x, f, w = mined_window(i)
+            return torch.from_numpy(x), torch.from_numpy(f), torch.tensor(w)
         if self.mix is None:
             from doorbell.sedmix import SedMix; self.mix = SedMix(a.seed)
         x, f, w, m = self.mix.make(i)
@@ -69,6 +89,9 @@ def main():
     m, labels = load(a.model); m.to(dev); m.eval()
     tidx = [labels.index("Doorbell"), labels.index("Ding-dong")]
     teacher = copy.deepcopy(m).eval()
+    if a.init:
+        sd = torch.load(a.init, map_location="cpu", weights_only=True); st = sd["state"] if "state" in sd else sd
+        r = m.load_state_dict(st, strict=False); assert not r.unexpected_keys; print("init from", a.init, "step", sd.get("step"), flush=True)
     for p in teacher.parameters(): p.requires_grad_(False)
     groups = sed_ft.set_trainable(m, a.model, a.blocks)
     nb = sum(p.numel() for p in groups["backbone"]) / 1e6

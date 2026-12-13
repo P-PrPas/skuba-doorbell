@@ -15,11 +15,15 @@ from doorbell.bgpool import BGPool, load_assignment
 from doorbell.benchver import V2, BENCH
 
 SPLIT = sys.argv[1]
-HOURS = ({"test": 24, "val_long": 12} if V2 else {"val": 3, "test": 6, "val_long": 12})[SPLIT]
-SEED = ({"test": 2484, "val_long": 2373} if V2 else {"val": 4242, "test": 8484, "val_long": 7373})[SPLIT]
-POOL_SPLIT = "val" if SPLIT == "val_long" else SPLIT  # val_long uses ONLY the val pools
+# Trial 4: val_long2 (24 h, val pools, new seed, same recipe as val_long) and TRAIN-pool mining streams (train pools only, v2 only):
+#   mine_neg 48 h, NO doorbell events (hard-negative mining);  mine_pos 6 h with train doorbells (real train positives + on-the-fly train-family synth, sanity).
+#   Mining streams: Freesound train hard negatives are added to the tonal/distractor pools; distractors are denser (every 20-50 s instead of 40-80 s).
+HOURS = ({"test": 24, "val_long": 12, "val_long2": 24, "mine_neg": 48, "mine_pos": 6} if V2 else {"val": 3, "test": 6, "val_long": 12})[SPLIT]
+SEED = ({"test": 2484, "val_long": 2373, "val_long2": 5151, "mine_neg": 9191, "mine_pos": 9292} if V2 else {"val": 4242, "test": 8484, "val_long": 7373})[SPLIT]
+MINE = SPLIT.startswith("mine_")
+POOL_SPLIT = "train" if MINE else "val" if SPLIT in ("val_long", "val_long2") else SPLIT  # val_long* use ONLY the val pools; mine_* ONLY the train pools
 SR, CH = 16000, 600
-OUT = BENCH / SPLIT / "stream"
+OUT = (ROOT / "data/mining" / SPLIT / "stream") if MINE else (BENCH / SPLIT / "stream")
 rng = np.random.default_rng(SEED)
 N = HOURS * 3600 * SR
 pool = BGPool(POOL_SPLIT)
@@ -44,6 +48,13 @@ def gain_curve(n):
 
 if V2:
     _tp = asg[asg.role.isin(["hard_negative", "general_negative"]) & (asg.corpus != "esc50")]
+    FSH = None
+    if MINE:  # Freesound train hard negatives (non-ambiguous): usable as tonal clips and as distractors
+        _f = pd.read_csv(ROOT / "data/raw/freesound/freesound_hardnegs.csv")
+        _f = _f[(_f.split == "train") & (~_f.ambiguous.astype(bool)) & (_f["class"] != "elevator_ambiguous")].copy()
+        FSH = pd.DataFrame(dict(path=_f.path.values, labels=_f["class"].values, source_group=_f.source_group.values, corpus="freesound",
+                                role=np.where(_f["class"].values == "knock", "knock", "hard_negative")))
+        _tp = pd.concat([_tp, FSH[FSH.role == "hard_negative"]], ignore_index=True)
     _tl = _tp.labels.fillna("").str.lower()
     TON_I = _tp[_tl.apply(lambda s: any(k in s for k in TONAL_INSTR))]
     TON_B = _tp[_tl.apply(lambda s: any(k in s for k in TONAL_BELL))]
@@ -141,17 +152,23 @@ if V2:
     real = pd.read_csv(BENCH / "positives.csv", low_memory=False); real = real[real.split == POOL_SPLIT].reset_index(drop=True)
 else:
     real = asg[asg.role == "doorbell"]
-synth = pd.read_csv(BENCH / POOL_SPLIT / "synth_manifest.csv")
+synth = None if MINE else pd.read_csv(BENCH / POOL_SPLIT / "synth_manifest.csv")
+if MINE:
+    from doorbell import synth as SYN
 events = []
 t_on = rng.uniform(20, 90)
-while True:
+while SPLIT != "mine_neg":
     if rng.random() < 0.5 and len(real):
         r = real.iloc[int(rng.integers(len(real)))]; path, srcname = r.path, f"{r.corpus}:{r.path}"
         lq = r.label_quality if V2 else "na"
+        x = load_16k_mono(ROOT / path)
+    elif MINE:
+        fam = SYN.TRAIN_FAMILIES[int(rng.integers(len(SYN.TRAIN_FAMILIES)))]; sd_ = int(rng.integers(0, 1_000_000))
+        x = SYN.synth_doorbell(fam, sd_)[0].astype(np.float32); srcname = f"synth:{fam}:{sd_}"; lq = "synthetic"
     else:
         r = synth.iloc[int(rng.integers(len(synth)))]; path, srcname = r.path, f"synth:{r.family}:{r.seed}"
         lq = "synthetic" if V2 else "na"
-    x = load_16k_mono(ROOT / path)
+        x = load_16k_mono(ROOT / path)
     if V2 and lq == "strong":
         x = x[int(r.crop_start_s * SR):int(np.ceil(r.crop_end_s * SR))]
     x = M.crop_loudest(x, 10.0).astype(np.float64)
@@ -194,6 +211,8 @@ print("events", len(events))
 
 # ---- distractors (hard negatives + knocks)
 dpool = asg[asg.role.isin(["hard_negative", "knock"])]
+if MINE: dpool = pd.concat([dpool, FSH], ignore_index=True)
+DGAP = (20, 50) if MINE else (40, 80)
 dis = []
 t_d = rng.uniform(10, 50)
 while t_d < N / SR - 12:
@@ -216,7 +235,7 @@ while t_d < N / SR - 12:
     fg[i0:i0 + n] += (x[:n] * g).astype(np.float32)
     dis.append(dict(file=f"chunk_{int(on_s // CH):03d}.flac", chunk_idx=int(on_s // CH), onset_s=on_s % CH, offset_s=off_s - int(on_s // CH) * CH,
                     source_path=r.path, role=r.role, source_class=str(r.labels).replace(",", "|").split("|")[0], snr_db=snr))
-    t_d = on_s + rng.uniform(40, 80)
+    t_d = on_s + rng.uniform(*DGAP)
 print("distractors", len(dis))
 
 # ---- write chunks (soft limiter for rare peaks)

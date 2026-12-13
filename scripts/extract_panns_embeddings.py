@@ -24,7 +24,8 @@ def files_for(name):
     if kind == "clips":
         ids = pd.read_csv(BENCH / split / "manifest.csv").item_id
         return [str(BENCH / split / "clips" / f"{i}.flac") for i in ids], True
-    return [str(f) for f in sorted((BENCH / split / "stream").glob("chunk_*.flac"))], False
+    base = ROOT / "data/mining" if split.startswith("mine_") else BENCH  # Trial 4 mining streams (train pools) live in data/mining
+    return [str(f) for f in sorted((base / split / "stream").glob("chunk_*.flac"))], False
 
 def main():
     ap = argparse.ArgumentParser()

@@ -8,7 +8,8 @@ ap = argparse.ArgumentParser(); ap.add_argument("--a"); ap.add_argument("--b"); 
 lg = lambda p: np.log(np.clip(p, 1e-6, 1 - 1e-6) / (1 - np.clip(p, 1e-6, 1 - 1e-6)))
 sg = lambda z: 1 / (1 + np.exp(-z))
 out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-for n in ("val_clips", "test_clips", "val_long_stream", "test_stream"):
+for n in ("val_clips", "test_clips", "val_long_stream", "val_long2_stream", "test_stream"):
+    if not (Path(a.a) / f"{n}.npy").exists(): continue
     A, B = np.load(Path(a.a) / f"{n}.npy"), np.load(Path(a.b) / f"{n}.npy")
     A = A[..., 1::2][..., : B.shape[-1]] if A.ndim == 2 and "clips" in n else A[1::2][: len(B)]
     assert A.shape == B.shape, (n, A.shape, B.shape)
