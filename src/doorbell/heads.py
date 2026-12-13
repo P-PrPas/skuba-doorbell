@@ -8,14 +8,22 @@ import numpy as np
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CACHE = ROOT / "data/cache/panns"
+CACHE = ROOT / "data/cache/panns"  # default backbone cache; other backbones: data/cache/<name> (beats, ast)
+CACHE_ROOT = ROOT / "data/cache"
 SETS = ["val_clips", "test_clips", "val_stream", "val_long_stream", "test_stream"]
 FRAMES_PER_CLIP = 20
 
 
-def load_feats(name, mmap=True):
+def load_feats(name, mmap=True, backbone="panns"):
     mode = "r" if mmap else None
-    return np.load(CACHE / f"{name}_emb.npy", mmap_mode=mode), np.load(CACHE / f"{name}_logit.npy", mmap_mode=mode)
+    c = CACHE_ROOT / backbone
+    return np.load(c / f"{name}_emb.npy", mmap_mode=mode), np.load(c / f"{name}_logit.npy", mmap_mode=mode)
+
+
+def cache_hop(name, backbone="panns"):
+    import json
+    p = CACHE_ROOT / backbone / f"{name}_meta.json"
+    return json.load(open(p))["hop"] if p.exists() else 0.5
 
 
 def doorbell_idx():
@@ -40,6 +48,7 @@ class Head:
             return
         self.feats = str(d["feats"]); self.mu = d["mu"].astype(np.float32); self.sd = d["sd"].astype(np.float32)
         self.layers = [(d[f"W{i}"].astype(np.float32), d[f"b{i}"].astype(np.float32)) for i in range(int(d["n_layers"]))]
+        self.res = (float(d["res_scale"]), d["res_cols"]) if "res_scale" in d else None  # residual on zero-shot doorbell logit (raw feature cols)
 
     @classmethod
     def load(cls, path):
@@ -53,7 +62,10 @@ class Head:
             h = h @ W + b
             if i < len(self.layers) - 1:
                 h = np.maximum(h, 0)
-        return h[..., 0]
+        z = h[..., 0]
+        if self.res is not None:
+            z = z + self.res[0] * X[..., self.res[1]].max(-1)
+        return z
 
     def score(self, emb, logit, bs=65536):
         """emb [...,2048], logit [...,527] -> probability [...]"""
@@ -68,8 +80,8 @@ class Head:
                 out[s:s + bs] = sigmoid(self.logits(build_x(e2[s:s + bs], l2[s:s + bs], self.feats)))
         return out.reshape(shape)
 
-    def score_set(self, name):
-        e, l = load_feats(name)
+    def score_set(self, name, backbone="panns"):
+        e, l = load_feats(name, backbone=backbone)
         return self.score(e, l)  # clips: [N,20]; streams: [T]
 
 

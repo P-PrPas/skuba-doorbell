@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 import pandas as pd
 from doorbell import eval as E
+from doorbell.heads import CACHE_ROOT
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", required=True)
@@ -21,6 +22,7 @@ ap.add_argument("--no-stream", action="store_true")
 ap.add_argument("--no-clips", action="store_true")
 ap.add_argument("--no-leaderboard", action="store_true")
 ap.add_argument("--head", default=None)
+ap.add_argument("--backbone", default="panns", help="cached-feature backbone for --head: panns | beats | ast (data/cache/<name>)")
 ap.add_argument("--tune-stream", default=E.TUNE_STREAM_DEFAULT, choices=["val", "val_long"])
 ap.add_argument("--label", default=None, help="model name shown in LEADERBOARD.md (default: --model)")
 a = ap.parse_args()
@@ -40,16 +42,19 @@ def get_model():
         assert model.sr == 16000
     return model
 
-class _CachedModel:  # hop of the cached-feature framing
-    sr, hop_s = 16000, 0.5
+class _CachedModel:  # hop of the cached-feature framing (stream cache hop)
+    sr = 16000
+    hop_s = 0.5
 
 if a.head:
     from doorbell.heads import Head
     _h = Head.load(a.head if a.head == "orig" else str(Path(a.head).resolve()))
     for _n in ("val_clips", "test_clips", "val_stream", "val_long_stream", "test_stream"):
-        np.save(sd / f"{_n}.npy", _h.score_set(_n))
+        np.save(sd / f"{_n}.npy", _h.score_set(_n, a.backbone)) if (CACHE_ROOT / a.backbone / f"{_n}_emb.npy").exists() else None
     a.reuse_scores = True
     model = _CachedModel()
+    from doorbell.heads import cache_hop
+    model.hop_s = cache_hop("test_stream", a.backbone)
 
 def cached(name, fn):
     p = sd / name
@@ -87,7 +92,7 @@ if "clip" in rep:
         r = c[f"vs_{k}"]
         L.append(f"| {k} | {r['n_pos']} | {r['n_neg']} | {r['auprc']:.3f} | {r['prevalence']:.3f} | {r['auroc']:.3f} | {r['recall_at_fpr1']:.3f} |")
     L += ["", "Recall by condition: " + json.dumps(c["recall_by_condition"]), "", "Recall by source: " + json.dumps(c["recall_by_source"]),
-          "", "Recall by source/condition: " + json.dumps(c["recall_by_source_condition"]), "", "FPR by negative role: " + json.dumps(c["fpr_by_negative_role"]),
+          "", "Recall by source/condition: " + json.dumps(c["recall_by_source_condition"]), "", "Recall by corpus: " + json.dumps(c["recall_by_corpus"]), "", "FPR by negative role: " + json.dumps(c["fpr_by_negative_role"]),
           "", "Worst negative classes (FPR): " + json.dumps(c["fpr_by_negative_class_top"]), ""]
 if "stream" in rep:
     s = rep["stream"]
