@@ -16,8 +16,12 @@ def render_clip(src, cond, pool, rng):
         mix = bg
         info.update(bg_type=kind, bg_source=bsrc)
     else:
-        sig, _ = M.place(np.asarray(src, np.float64), CLIP_S, rng)
-        if cond == "reverb":
+        snr_t = rng.uniform(*M.SPEAKER_SNR) if cond == "speaker" else M.COND_SNR[cond]  # (v2) speaker draws its SNR; v1 rng stream unchanged
+        src = np.asarray(src, np.float64)
+        if cond == "speaker":
+            src, _ = M.loudspeaker(src, rng)
+        sig, _ = M.place(src, CLIP_S, rng)
+        if cond in ("reverb", "speaker"):
             h, rp = pool.random_rir(rng, "real")
             sig = M.apply_rir(sig, h)
             info["rir_source"] = rp
@@ -25,8 +29,8 @@ def render_clip(src, cond, pool, rng):
         kind = "roomtone" if cond == "clean" else str(rng.choice(BG_KINDS, p=BG_P))
         for _ in range(8):  # redraw background if it is (near-)silent inside the event region (SNR would not be honoured)
             bg, bsrc = pool.sample(kind, CLIP_S, rng)
-            g = M.scale_bg_for_snr(sig, bg, on, off, M.COND_SNR[cond])
-            if abs(M.measured_snr(sig, bg * g, on, off) - M.COND_SNR[cond]) < 0.5:
+            g = M.scale_bg_for_snr(sig, bg, on, off, snr_t)
+            if abs(M.measured_snr(sig, bg * g, on, off) - snr_t) < 0.5:
                 break
         bg = bg * g
         mix = sig + bg

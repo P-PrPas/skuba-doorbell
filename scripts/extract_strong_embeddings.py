@@ -30,7 +30,8 @@ def main():
     a = ap.parse_args()
     import multiprocessing as mp
     from tqdm import tqdm
-    out = ROOT / "data/cache" / (a.out_name or a.model); out.mkdir(parents=True, exist_ok=True)
+    from doorbell.benchver import CACHE_ROOT
+    out = CACHE_ROOT / (a.out_name or a.model); out.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     for name in a.sets:
         if (out / f"{name}_emb.npy").exists() and not a.limit:

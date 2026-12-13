@@ -6,7 +6,7 @@ import argparse, sys, time
 from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "src"))
-BENCH = ROOT / "data/bench"; OUT = ROOT / "data/cache/panns"
+from doorbell.benchver import BENCH, CACHE_ROOT; OUT = CACHE_ROOT / "panns"
 _m = None
 
 def _init(threads):

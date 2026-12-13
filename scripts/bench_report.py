@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Phase 2F: checksums + sanity stats -> data/bench/CHECKSUMS.txt, results/bench_v1.md, results/bench_sanity.json"""
+"""Phase 2F: checksums + sanity stats -> {bench}/CHECKSUMS.txt, results/bench_{v}_generated.md, results/bench_sanity[_v2].json. DOORBELL_BENCH=v2 for v2."""
 import sys, hashlib, json, multiprocessing as mp
 from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf
@@ -7,7 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from doorbell import eval as E
 
-B = ROOT / "data/bench"
+from doorbell.benchver import BENCH as B, V2, VERSION
+STREAMS = ("val_long", "test") if V2 else ("val", "test")
 
 
 def sha(p):
@@ -33,15 +34,15 @@ def main():
     lines = []
     # ---- checksums
     ck = []
-    files = sorted(B.glob("*/manifest.csv")) + sorted(B.glob("*/synth_manifest.csv")) + sorted(B.glob("*/stream/*.csv"))
+    files = ([B / "positives.csv"] if V2 else []) + sorted(B.glob("*/manifest.csv")) + sorted(B.glob("*/synth_manifest.csv")) + sorted(B.glob("*/stream/*.csv"))
     for p in files: ck.append(f"{sha(p)}  {p.relative_to(B)}")
     audio = sorted(B.glob("*/clips/*.flac")) + sorted(B.glob("*/stream/*.flac")) + sorted(B.glob("*/synth_src/*.flac"))
     with mp.Pool(7) as pool:
         for p, h in zip(audio, pool.map(sha, audio, chunksize=64)): ck.append(f"{h}  {p.relative_to(B)}")
     (B / "CHECKSUMS.txt").write_text("\n".join(ck) + "\n")
     man_sums = {str(p.relative_to(B)): sha(p) for p in files}
-    L = ["# SKUBA-DB-Bench v1", "", "Frozen benchmark (val + test). Build: `scripts/make_splits.py` -> `build_synth_sets.py` -> `build_bench_clips.py {val,test}` -> `build_bench_stream.py {val,test}` -> `bench_report.py`.",
-         "Audio lives in `data/bench/` (gitignored); `data/bench/CHECKSUMS.txt` has sha256 of every manifest/audio file. Test must not be changed; changes = v2.", "",
+    L = [f"# SKUBA-DB-Bench {VERSION}", "", "Frozen benchmark (val + test). v2 build: `scripts/prep_bench_v2.sh` -> `DOORBELL_BENCH=v2 build_bench_clips.py {val,test}` -> `DOORBELL_BENCH=v2 build_bench_stream.py {val_long,test}` -> `DOORBELL_BENCH=v2 bench_report.py`.",
+         "Audio lives in the bench dir (gitignored); CHECKSUMS.txt there has sha256 of every manifest/audio file. Test must not be changed; changes = new version.", "",
          "## Manifest checksums (sha256)", "", "```", *[f"{v}  {k}" for k, v in man_sums.items()], "```", ""]
     # ---- clip stats + loudness baselines
     for split in ("val", "test"):
@@ -75,19 +76,20 @@ def main():
               "Per-condition AUROC of loudness features (rms = final clip RMS dBFS (post-normalisation); st_max = max 400 ms loudness; pre_norm_dbfs = RMS before normalisation, NOT available to a model):", "",
               pd.DataFrame(pc).T.to_markdown(), "",
               "Loudness (final clip RMS dBFS) mean/std per label: " + json.dumps(m.groupby("label").rms.agg(["mean", "std"]).round(2).to_dict()), ""]
-    json.dump(out, open(ROOT / "results/bench_sanity.json", "w"), indent=1)
+    json.dump(out, open(ROOT / ("results/bench_sanity_v2.json" if V2 else "results/bench_sanity.json"), "w"), indent=1)
     # ---- stream stats
-    for split in ("val", "test"):
+    for split in STREAMS:
         ev = pd.read_csv(B / split / "stream/events.csv"); ds = pd.read_csv(B / split / "stream/distractors.csv"); sc = pd.read_csv(B / split / "stream/scenes.csv")
         nch = len(list((B / split / "stream").glob("chunk_*.flac")))
         L += [f"## Stream benchmark: {split}", "", f"{nch * 10} min = {nch / 6:.1f} h in {nch} chunks; {len(ev)} doorbell events, {len(ds)} distractors, {len(sc)} scenes.", "",
               "Events by condition: " + json.dumps(ev.condition.value_counts().to_dict()), "",
               "Events by source type: " + json.dumps(ev.source.str.split(":").str[0].value_counts().to_dict()), "",
+              "Events by label_quality: " + json.dumps(ev.label_quality.value_counts().to_dict() if "label_quality" in ev else {}) + f"; distinct positive sources {ev.source.nunique()}; events per source median {ev.source.value_counts().median():.0f}, max {ev.source.value_counts().max()}", "",
               "Event SNR histogram (bins -5,0,5,10,15,20): " + str(np.histogram(ev.snr_db, bins=[-5, 0, 5, 10, 15, 20.01])[0].tolist()), "",
               "Event duration (s) active region: median %.1f, max %.1f" % ((ev.offset_s - ev.onset_s).median(), (ev.offset_s - ev.onset_s).max()), "",
               "Distractors by role: " + json.dumps(ds.role.value_counts().to_dict()) + f"; per hour: {len(ds) / (nch / 6):.1f}", "",
-              "Scenes: " + json.dumps(sc.kind.value_counts().to_dict()), ""]
-    (ROOT / "results/bench_v1_generated.md").write_text("\n".join(L))
+              "Scenes (count): " + json.dumps(sc.kind.value_counts().to_dict()) + "; share of time by kind: " + json.dumps((sc.groupby("kind").dur_s.sum() / sc.dur_s.sum()).round(3).to_dict()), ""]
+    (ROOT / f"results/bench_{VERSION}_generated.md").write_text("\n".join(L))
     print("\n".join(L))
 
 

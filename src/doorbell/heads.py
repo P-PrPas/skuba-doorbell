@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data/cache/panns"  # default backbone cache; other backbones: data/cache/<name> (beats, ast)
-CACHE_ROOT = ROOT / "data/cache"
+from .benchver import CACHE_ROOT
 SETS = ["val_clips", "test_clips", "val_stream", "val_long_stream", "test_stream"]
 FRAMES_PER_CLIP = 20
 

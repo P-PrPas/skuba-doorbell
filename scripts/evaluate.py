@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Evaluate a model on SKUBA-DB-Bench v1.
+"""Evaluate a model on SKUBA-DB-Bench v1 (default) or v2 (env DOORBELL_BENCH=v2: data/bench_v2, cache data/cache/v2, scores results/scores_v2, reports results/v2/NAME, results/LEADERBOARD_v2.md).
 usage: evaluate.py --model NAME [--factory pkg.mod:fn | --head head.npz|orig] [--reuse-scores] [--no-stream] [--no-clips]
        [--tune-stream val_long|val] [--label LEADERBOARD_NAME]
 --head: head on cached PANNs CNN14 features (data/cache/panns, see extract_panns_embeddings.py); 'orig' = original classifier.
@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import pandas as pd
 from doorbell import eval as E
 from doorbell.heads import CACHE_ROOT
+from doorbell import benchver as BV
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", required=True)
@@ -28,8 +29,8 @@ ap.add_argument("--hop", type=float, default=None, help="with --reuse-scores: ho
 ap.add_argument("--label", default=None, help="model name shown in LEADERBOARD.md (default: --model)")
 a = ap.parse_args()
 
-sd = ROOT / "results/scores" / a.model; sd.mkdir(parents=True, exist_ok=True)
-od = ROOT / "results" / a.model; od.mkdir(parents=True, exist_ok=True)
+sd = BV.SCORES / a.model; sd.mkdir(parents=True, exist_ok=True)
+od = BV.RESULTS / a.model; od.mkdir(parents=True, exist_ok=True)
 model = None
 def get_model():
     global model
@@ -67,7 +68,7 @@ def cached(name, fn):
         return np.load(p)
     x = fn(); np.save(p, x); return x
 
-rep = {"model": a.model, "date": datetime.date.today().isoformat()}
+rep = {"model": a.model, "date": datetime.date.today().isoformat(), "bench": BV.VERSION}
 commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
 dirty = bool(subprocess.run(["git", "status", "--porcelain", "-uno", "--", ".", ":(exclude)results"], cwd=ROOT, capture_output=True, text=True).stdout.strip())
 rep["commit"] = commit + ("-dirty" if dirty else "")
@@ -96,7 +97,12 @@ if "clip" in rep:
     for k in ("hard", "all"):
         r = c[f"vs_{k}"]
         L.append(f"| {k} | {r['n_pos']} | {r['n_neg']} | {r['auprc']:.3f} | {r['prevalence']:.3f} | {r['auroc']:.3f} | {r['recall_at_fpr1']:.3f} |")
-    L += ["", "Recall by condition: " + json.dumps(c["recall_by_condition"]), "", "Recall by source: " + json.dumps(c["recall_by_source"]),
+    ci = c.get("ci95", {})
+    f = lambda k: f" [{ci[k][0]:.3f}, {ci[k][1]:.3f}]" if k in ci else ""
+    L += ["", f"95% CI (bootstrap by positive source clip; negatives by item): AUPRC(hard){f('auprc_hard')}, recall@FPR1%(hard){f('recall_at_fpr1_hard')}, recall@val-thr{f('recall')}, recall@snr0{f('recall_snr0')}", "",
+          f"Knock FPR at val threshold: {json.dumps(c['knock_fpr'])} (knocks excluded from negative metrics: {c['exclude_knock_from_neg']})", "",
+          "Recall by label_quality: " + json.dumps(c["recall_by_label_quality"]), "", "Recall by label_quality/condition: " + json.dumps(c["recall_by_label_quality_condition"]), "",
+          "Recall by condition: " + json.dumps(c["recall_by_condition"]), "", "Recall by source: " + json.dumps(c["recall_by_source"]),
           "", "Recall by source/condition: " + json.dumps(c["recall_by_source_condition"]), "", "Recall by corpus: " + json.dumps(c["recall_by_corpus"]), "", "FPR by negative role: " + json.dumps(c["fpr_by_negative_role"]),
           "", "Worst negative classes (FPR): " + json.dumps(c["fpr_by_negative_class_top"]), ""]
 if "stream" in rep:
@@ -106,15 +112,35 @@ if "stream" in rep:
           f"Test ({s['test_hours']:.1f} h, {s['test']['n_events']} events): recall {s['test']['recall']:.3f}, FA/h {s['test']['fa_per_h']:.2f} ({s['test']['fa']} FAs), "
           f"latency median {s['test']['lat_median']:.2f}s p90 {s['test']['lat_p90']:.2f}s", "",
           "Recall by SNR: " + json.dumps(s["recall_by_snr"]), "", "Recall by source: " + json.dumps(s["recall_by_source"]), "",
-          "Recall by condition: " + json.dumps(s["recall_by_condition"]), "", "![curve](recall_vs_fa.png)"]
+          "Recall by condition: " + json.dumps(s["recall_by_condition"]), ""]
+    L += [f"Recall 95% CI (bootstrap by positive source, {s['n_positive_sources']} sources): [{s['recall_ci95_bootstrap_by_source'][0]:.3f}, {s['recall_ci95_bootstrap_by_source'][1]:.3f}]; "
+          f"FA/h exact Poisson 95% CI: [{s['fa_per_h_ci95'][0]:.2f}, {s['fa_per_h_ci95'][1]:.2f}]", "",
+          "ORACLE (diagnostic only, best recall on the test curve at FA/h <= x): " + json.dumps(s["oracle_recall_at_fa_h"]), ""]
+    if "recall_by_label_quality" in s: L += ["Recall by label_quality: " + json.dumps(s["recall_by_label_quality"]), ""]
+    L += ["Distractor trigger rate (fraction of distractors with a detection inside; knock = stream knock FPR): " + json.dumps(s["distractor_trigger"]), "",
+          "FA attribution (inside hard_negative / knock distractor, or none): " + json.dumps(s["fa_attribution"]), "",
+          "FA by scene kind: " + json.dumps(s.get("fa_by_scene_kind", {})) + "  scene hours: " + json.dumps(s.get("scene_kind_hours", {})), "", "![curve](recall_vs_fa.png)"]
 (od / "report.md").write_text("\n".join(L))
 print("\n".join(L))
 
 if not a.no_leaderboard and "clip" in rep and "stream" in rep:
-    lb = ROOT / "results/LEADERBOARD.md"
-    hdr = "| date | model | commit | stream recall@<=1FA/h (val-tuned) | test FA/h | median latency (s) | clip AUPRC (hard) | recall@1%FPR (hard) | recall@snr0 | recall synth-unseen |\n|--|--|--|--|--|--|--|--|--|--|\n"
-    if not lb.exists():
-        lb.write_text("# Leaderboard (SKUBA-DB-Bench v1)\n\nOne row per experiment, newest last.\n\n" + hdr)
-    s, c = rep["stream"]["test"], rep["clip"]
-    lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | {s['recall']:.3f} | {s['fa_per_h']:.2f} | {s['lat_median']:.2f} | "
-                  f"{c['vs_hard']['auprc']:.3f} | {c['vs_hard']['recall_at_fpr1']:.3f} | {c['recall_snr0']:.3f} | {c['recall_synth_unseen']:.3f} |\n")
+    lb = BV.LEADERBOARD
+    st, c = rep["stream"], rep["clip"]; s = st["test"]
+    if BV.V2:
+        ci = lambda x: f"[{x[0]:.2f}, {x[1]:.2f}]"
+        hdr = ("| date | model | commit | stream recall@<=1FA/h val-tuned [95% CI by source] | test FA/h [Poisson 95% CI] | oracle recall @0.5/1/2 FA/h | median latency (s) | "
+               "clip AUPRC (hard) [CI] | recall@1%FPR (hard) [CI] | recall@snr0 | recall speaker | recall synth-unseen | knock FPR clip / stream |\n|--|--|--|--|--|--|--|--|--|--|--|--|--|\n")
+        if not lb.exists():
+            lb.write_text("# Leaderboard (SKUBA-DB-Bench v2)\n\nOne row per experiment, newest last. Stream: test 24 h; post-processing tuned on val_long (12 h). Oracle = diagnostic (test curve).\n\n" + hdr)
+        cc = c.get("ci95", {}); o = st["oracle_recall_at_fa_h"]
+        lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | {s['recall']:.3f} {ci(st['recall_ci95_bootstrap_by_source'])} | "
+                      f"{s['fa_per_h']:.2f} {ci(st['fa_per_h_ci95'])} | {o['0.5']:.2f} / {o['1']:.2f} / {o['2']:.2f} | {s['lat_median']:.2f} | "
+                      f"{c['vs_hard']['auprc']:.3f} {ci(cc['auprc_hard']) if cc else ''} | {c['vs_hard']['recall_at_fpr1']:.3f} {ci(cc['recall_at_fpr1_hard']) if cc else ''} | "
+                      f"{c['recall_snr0']:.3f} | {c['recall_by_condition'].get('speaker', float('nan')):.3f} | {c['recall_synth_unseen']:.3f} | "
+                      f"{c['knock_fpr']['fpr']:.3f} / {st['distractor_trigger'].get('knock', {}).get('trigger_rate', float('nan')):.3f} |\n")
+    else:
+        hdr = "| date | model | commit | stream recall@<=1FA/h (val-tuned) | test FA/h | median latency (s) | clip AUPRC (hard) | recall@1%FPR (hard) | recall@snr0 | recall synth-unseen |\n|--|--|--|--|--|--|--|--|--|--|\n"
+        if not lb.exists():
+            lb.write_text("# Leaderboard (SKUBA-DB-Bench v1)\n\nOne row per experiment, newest last.\n\n" + hdr)
+        lb.write_text(lb.read_text().rstrip("\n") + "\n" + f"| {rep['date']} | {a.label or a.model} | {rep['commit']} | {s['recall']:.3f} | {s['fa_per_h']:.2f} | {s['lat_median']:.2f} | "
+                      f"{c['vs_hard']['auprc']:.3f} | {c['vs_hard']['recall_at_fpr1']:.3f} | {c['recall_snr0']:.3f} | {c['recall_synth_unseen']:.3f} |\n")

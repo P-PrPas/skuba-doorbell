@@ -5,6 +5,8 @@ from scipy.signal import butter, sosfilt, fftconvolve
 
 SR = 16000
 CONDITIONS = ["clean", "snr20", "snr10", "snr5", "snr0", "snr-5", "reverb", "cheapmic"]
+CONDITIONS_V2 = CONDITIONS + ["speaker"]  # v2: + doorbell played through a small loudspeaker, then a real RIR, SNR U(0,15)
+SPEAKER_SNR = (0.0, 15.0)
 COND_SNR = {"clean": 40.0, "snr20": 20.0, "snr10": 10.0, "snr5": 5.0, "snr0": 0.0, "snr-5": -5.0, "reverb": 10.0, "cheapmic": 5.0}
 
 
@@ -106,6 +108,32 @@ def cheap_mic(x, rng, sr=SR):
     y = np.tanh(drive * y / pk) / np.tanh(drive)  # soft clip / compression
     y = y * (r0 / (np.sqrt(np.mean(y ** 2)) + 1e-12))
     return y, dict(lo=float(lo), hi=float(hi), tilt=float(tilt), drive=float(drive))
+
+
+def _peaking(x, f0, q, gain_db, sr=SR):
+    """RBJ peaking biquad."""
+    from scipy.signal import sosfilt as _sf
+    A = 10 ** (gain_db / 40); w0 = 2 * np.pi * f0 / sr; al = np.sin(w0) / (2 * q); c = np.cos(w0)
+    b = np.array([1 + al * A, -2 * c, 1 - al * A]); a = np.array([1 + al / A, -2 * c, 1 - al / A])
+    return _sf(np.concatenate([b / a[0], a / a[0]])[None], x)
+
+
+def loudspeaker(x, rng, sr=SR):
+    """Small loudspeaker: high-pass ~200-300 Hz, low-pass ~6.5-7.8 kHz (16 kHz Nyquist = 8 kHz), 2-3 random resonant peaks
+    (+5..+12 dB, Q 3..8, 400-4000 Hz), mild soft clipping / compression. Returns (y, params)."""
+    hp, lp = rng.uniform(200, 300), rng.uniform(6500, 7800)
+    y = sosfilt(butter(2, hp, "high", fs=sr, output="sos"), x)
+    y = sosfilt(butter(2, lp, "low", fs=sr, output="sos"), y)
+    pk = []
+    for _ in range(int(rng.integers(2, 4))):
+        f0, q, g = float(np.exp(rng.uniform(np.log(400), np.log(4000)))), rng.uniform(3, 8), rng.uniform(5, 12)
+        y = _peaking(y, f0, q, g, sr); pk.append((f0, q, g))
+    drive = rng.uniform(1.2, 2.5)
+    r0 = np.sqrt(np.mean(y ** 2)) + 1e-12
+    p = np.abs(y).max() + 1e-12
+    y = np.tanh(drive * y / p) / np.tanh(drive)
+    y = y * (r0 / (np.sqrt(np.mean(y ** 2)) + 1e-12))
+    return y, dict(hp=float(hp), lp=float(lp), peaks=pk, drive=float(drive))
 
 
 def set_loudness(x, target_dbfs, peak_limit=0.98):
