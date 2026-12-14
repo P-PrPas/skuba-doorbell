@@ -1,0 +1,39 @@
+{
+ "model": "frame_mn10 (PretrainedSED AS-strong init), distilled from the T4 ensemble teacher",
+ "checkpoint": "student_frame_mn10_W4.pt",
+ "onnx": "student_frame_mn10_W4.onnx",
+ "streaming": {
+  "window_s": 4,
+  "hop_s": 1.0,
+  "input": "16 kHz mono float32 in [-1,1], last 4 s (reflect left pad at start)",
+  "output": "logit of last second (max over 25 frames of logsumexp(Doorbell, Ding-dong)); score = sigmoid"
+ },
+ "postprocessing_curated_tuned": {
+  "k": 1,
+  "thr": 0.3757746330408809,
+  "cooldown_s": 3.0,
+  "smoothing": "trailing mean over k hops",
+  "val_curated_recall": 0.4383561643835616,
+  "val_fa_per_h": 1.0
+ },
+ "postprocessing_official_tuned": {
+  "k": 1,
+  "thr": 0.3757746330408809,
+  "cooldown_s": 3.0
+ },
+ "test": {
+  "curated_recall": 0.5161290322580645,
+  "curated_ci": [
+   0.41705173775671406,
+   0.6163462952748665
+  ],
+  "fa_per_h": 0.9166666666666666,
+  "official_recall": 0.46774193548387094,
+  "official_ci": [
+   0.3712845757149555,
+   0.557451158743969
+  ],
+  "official_fa_per_h": 0.9166666666666666
+ },
+ "note": "thresholds tuned on val_union (36 h) only; test used for reporting."
+}

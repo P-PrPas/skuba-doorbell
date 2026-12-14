@@ -1,0 +1,13 @@
+{
+ "onnx": "data/release_candidate/student_frame_mn10_W4.onnx",
+ "W": 4,
+ "max_abs_diff_torch_vs_onnx": 2.384185791015625e-06,
+ "mean_abs_diff": 8.386373519897461e-07,
+ "n_windows": 50,
+ "logit_range": [
+  -6.039536476135254,
+  2.092667818069458
+ ],
+ "eval_path_diff_last_window": 4.76837158203125e-07,
+ "size_mb": 12.470651626586914
+}

@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "cuda_visible_devices": "0",
+  "cpu_count": 8,
+  "note": "batch 1, 4 s window per 1 s hop; GPU memory = process incl. CUDA context (nvidia-smi); gpu on this machine: V100"
+ },
+ "results": [
+  {
+   "variant": "cpu1",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.2703094482421875,
+   "median_ms": 29.302362352609634,
+   "p95_ms": 35.674150474369526,
+   "mean_ms": 29.887084560468793,
+   "max_ms": 44.685060158371925,
+   "gpu_mem_mb_process": null
+  },
+  {
+   "variant": "cpu4",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.2703094482421875,
+   "median_ms": 14.26574494689703,
+   "p95_ms": 16.043147351592772,
+   "mean_ms": 13.966900678351521,
+   "max_ms": 18.450824543833733,
+   "gpu_mem_mb_process": null
+  },
+  {
+   "variant": "cuda",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.270308494567871,
+   "median_ms": 3.833792172372341,
+   "p95_ms": 3.964655287563801,
+   "mean_ms": 3.773258291184902,
+   "max_ms": 4.991896450519562,
+   "gpu_mem_mb_process": 366
+  },
+  {
+   "variant": "cuda_tuned",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.270308494567871,
+   "median_ms": 3.5750269889831543,
+   "p95_ms": 4.1350772604346275,
+   "mean_ms": 3.6344425100833178,
+   "max_ms": 4.741497337818146,
+   "gpu_mem_mb_process": 366
+  },
+  {
+   "variant": "cuda_iobind",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.270308494567871,
+   "median_ms": 3.017938695847988,
+   "p95_ms": 3.757949918508525,
+   "mean_ms": 3.1298588030040264,
+   "max_ms": 5.157899111509323,
+   "gpu_mem_mb_process": 368
+  },
+  {
+   "variant": "cuda_graph",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "logit": -5.270308494567871,
+   "median_ms": 2.6544807478785515,
+   "p95_ms": 2.6745637878775597,
+   "mean_ms": 2.662670025601983,
+   "max_ms": 3.6275535821914673,
+   "gpu_mem_mb_process": 394
+  },
+  {
+   "variant": "e2e_cpu",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "median_ms": 18.09810847043991,
+   "p95_ms": 24.026120919734236,
+   "mean_ms": 17.997354501858354,
+   "max_ms": 35.695113241672516,
+   "gpu_mem_mb_process": null
+  },
+  {
+   "variant": "e2e_cuda",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "median_ms": 3.140578046441078,
+   "p95_ms": 3.977445792406797,
+   "mean_ms": 3.2159876730293036,
+   "max_ms": 5.310168489813805,
+   "gpu_mem_mb_process": 366
+  },
+  {
+   "variant": "e2e_cuda_48k",
+   "n": 200,
+   "warmup": 50,
+   "ort": "1.22.0",
+   "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "median_ms": 11.554285883903503,
+   "p95_ms": 19.27641537040472,
+   "mean_ms": 12.664944399148226,
+   "max_ms": 21.78015001118183,
+   "gpu_mem_mb_process": 366
+  }
+ ]
+}

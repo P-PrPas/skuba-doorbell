@@ -1,0 +1,506 @@
+{
+ "model": "t6_s4_mn10_it2b_8k_W4",
+ "tuned_on": "val_union 36 h, curated events (k, thr by harness grid search at the FA/h budget)",
+ "presets": {
+  "strict": {
+   "budget_fa_per_h": 0.5,
+   "k": 1,
+   "thr": 0.47040413585029967,
+   "cooldown_s": 3.0,
+   "val": {
+    "hours": 36.0,
+    "recall_curated": 0.36712328767123287,
+    "recall_official": 0.33668341708542715,
+    "fa_per_h": 0.4722222222222222,
+    "n_fa": 17,
+    "n_curated_events": 365,
+    "n_real_events": 398
+   },
+   "test": {
+    "hours": 24.0,
+    "recall_curated": 0.4700460829493088,
+    "recall_curated_ci": [
+     0.3711340206185567,
+     0.5658739837398372
+    ],
+    "n_curated": 217,
+    "recall_official": 0.42338709677419356,
+    "recall_official_ci": [
+     0.33054817657090385,
+     0.5132126075327116
+    ],
+    "n_real": 248,
+    "fa_per_h": 0.4166666666666667,
+    "n_fa": 10,
+    "fa_per_h_ci": [
+     0.1998078623388514,
+     0.7662648350840741
+    ],
+    "near_arena_recall": 0.5234899328859061,
+    "near_arena_ci": [
+     0.40267662126206266,
+     0.6424350649350649
+    ],
+    "near_arena_n": 149,
+    "near_arena_curated_recall": 0.5905511811023622,
+    "near_arena_curated_n": 127,
+    "near_arena_fa_per_h_excl_music": 0.3423226234170282,
+    "near_arena_fa_per_h_excl_music_ci": [
+     0.1256263695569778,
+     0.7450922346391876
+    ],
+    "latency_median_s": 1.100061801438187,
+    "latency_p90_s": 3.370558362279191,
+    "by_subtype": {
+     "chime_dingdong": {
+      "hit": 15,
+      "n": 22
+     },
+     "electronic_melody": {
+      "hit": 10,
+      "n": 13
+     },
+     "ringing_bell_electric": {
+      "hit": 7,
+      "n": 26
+     },
+     "buzzer": {
+      "hit": 0,
+      "n": 8
+     },
+     "mechanical_handbell": {
+      "hit": 4,
+      "n": 14
+     },
+     "audioset_strong": {
+      "hit": 66,
+      "n": 134
+     }
+    },
+    "by_condition": {
+     "cheapmic": {
+      "recall_real": 0.5161290322580645,
+      "n_real": 31,
+      "recall_curated": 0.5555555555555556,
+      "n_curated": 27
+     },
+     "plain": {
+      "recall_real": 0.4574468085106383,
+      "n_real": 94,
+      "recall_curated": 0.5316455696202531,
+      "n_curated": 79
+     },
+     "reverb": {
+      "recall_real": 0.45588235294117646,
+      "n_real": 68,
+      "recall_curated": 0.5,
+      "n_curated": 60
+     },
+     "speaker": {
+      "recall_real": 0.2727272727272727,
+      "n_real": 55,
+      "recall_curated": 0.29411764705882354,
+      "n_curated": 51
+     }
+    },
+    "by_snr": {
+     "[-5,0)": {
+      "recall_real": 0.23529411764705882,
+      "n": 51
+     },
+     "[0,5)": {
+      "recall_real": 0.3125,
+      "n": 48
+     },
+     "[5,10)": {
+      "recall_real": 0.38461538461538464,
+      "n": 52
+     },
+     "[10,15)": {
+      "recall_real": 0.5714285714285714,
+      "n": 42
+     },
+     "[15,20.01)": {
+      "recall_real": 0.6181818181818182,
+      "n": 55
+     }
+    }
+   }
+  },
+  "balanced": {
+   "budget_fa_per_h": 1.0,
+   "k": 1,
+   "thr": 0.3757746330408809,
+   "cooldown_s": 3.0,
+   "val": {
+    "hours": 36.0,
+    "recall_curated": 0.4383561643835616,
+    "recall_official": 0.4020100502512563,
+    "fa_per_h": 1.0,
+    "n_fa": 36,
+    "n_curated_events": 365,
+    "n_real_events": 398
+   },
+   "test": {
+    "hours": 24.0,
+    "recall_curated": 0.5161290322580645,
+    "recall_curated_ci": [
+     0.41705173775671406,
+     0.6163462952748665
+    ],
+    "n_curated": 217,
+    "recall_official": 0.46774193548387094,
+    "recall_official_ci": [
+     0.3712845757149555,
+     0.557451158743969
+    ],
+    "n_real": 248,
+    "fa_per_h": 0.9166666666666666,
+    "n_fa": 22,
+    "fa_per_h_ci": [
+     0.5744701196762337,
+     1.3878443494635515
+    ],
+    "near_arena_recall": 0.5637583892617449,
+    "near_arena_ci": [
+     0.44968602825745685,
+     0.6805597389558233
+    ],
+    "near_arena_n": 149,
+    "near_arena_curated_recall": 0.6299212598425197,
+    "near_arena_curated_n": 127,
+    "near_arena_fa_per_h_excl_music": 0.5705377056950469,
+    "near_arena_fa_per_h_excl_music_ci": [
+     0.27359500646073615,
+     1.0492391543127868
+    ],
+    "latency_median_s": 1.045938904313516,
+    "latency_p90_s": 2.220838432988238,
+    "by_subtype": {
+     "chime_dingdong": {
+      "hit": 15,
+      "n": 22
+     },
+     "electronic_melody": {
+      "hit": 11,
+      "n": 13
+     },
+     "ringing_bell_electric": {
+      "hit": 7,
+      "n": 26
+     },
+     "buzzer": {
+      "hit": 0,
+      "n": 8
+     },
+     "mechanical_handbell": {
+      "hit": 5,
+      "n": 14
+     },
+     "audioset_strong": {
+      "hit": 74,
+      "n": 134
+     }
+    },
+    "by_condition": {
+     "cheapmic": {
+      "recall_real": 0.5483870967741935,
+      "n_real": 31,
+      "recall_curated": 0.5925925925925926,
+      "n_curated": 27
+     },
+     "plain": {
+      "recall_real": 0.4787234042553192,
+      "n_real": 94,
+      "recall_curated": 0.5569620253164557,
+      "n_curated": 79
+     },
+     "reverb": {
+      "recall_real": 0.5147058823529411,
+      "n_real": 68,
+      "recall_curated": 0.55,
+      "n_curated": 60
+     },
+     "speaker": {
+      "recall_real": 0.34545454545454546,
+      "n_real": 55,
+      "recall_curated": 0.37254901960784315,
+      "n_curated": 51
+     }
+    },
+    "by_snr": {
+     "[-5,0)": {
+      "recall_real": 0.29411764705882354,
+      "n": 51
+     },
+     "[0,5)": {
+      "recall_real": 0.3541666666666667,
+      "n": 48
+     },
+     "[5,10)": {
+      "recall_real": 0.46153846153846156,
+      "n": 52
+     },
+     "[10,15)": {
+      "recall_real": 0.6190476190476191,
+      "n": 42
+     },
+     "[15,20.01)": {
+      "recall_real": 0.6181818181818182,
+      "n": 55
+     }
+    }
+   }
+  },
+  "sensitive": {
+   "budget_fa_per_h": 2.0,
+   "k": 1,
+   "thr": 0.28770483089086657,
+   "cooldown_s": 3.0,
+   "val": {
+    "hours": 36.0,
+    "recall_curated": 0.4602739726027397,
+    "recall_official": 0.42462311557788945,
+    "fa_per_h": 1.8333333333333333,
+    "n_fa": 66,
+    "n_curated_events": 365,
+    "n_real_events": 398
+   },
+   "test": {
+    "hours": 24.0,
+    "recall_curated": 0.576036866359447,
+    "recall_curated_ci": [
+     0.47169322514419787,
+     0.6754476087478971
+    ],
+    "n_curated": 217,
+    "recall_official": 0.5201612903225806,
+    "recall_official_ci": [
+     0.41840795812565634,
+     0.6145664335664334
+    ],
+    "n_real": 248,
+    "fa_per_h": 1.7083333333333333,
+    "n_fa": 41,
+    "fa_per_h_ci": [
+     1.22592949451897,
+     2.317547065238955
+    ],
+    "near_arena_recall": 0.5973154362416108,
+    "near_arena_ci": [
+     0.4792795232936078,
+     0.7132352941176471
+    ],
+    "near_arena_n": 149,
+    "near_arena_curated_recall": 0.6692913385826772,
+    "near_arena_curated_n": 127,
+    "near_arena_fa_per_h_excl_music": 1.3692904936681127,
+    "near_arena_fa_per_h_excl_music_ci": [
+     0.8773302563605425,
+     2.0373957151286173
+    ],
+    "latency_median_s": 1.0431982115696883,
+    "latency_p90_s": 2.4134253846823412,
+    "by_subtype": {
+     "chime_dingdong": {
+      "hit": 17,
+      "n": 22
+     },
+     "electronic_melody": {
+      "hit": 11,
+      "n": 13
+     },
+     "ringing_bell_electric": {
+      "hit": 7,
+      "n": 26
+     },
+     "buzzer": {
+      "hit": 0,
+      "n": 8
+     },
+     "mechanical_handbell": {
+      "hit": 6,
+      "n": 14
+     },
+     "audioset_strong": {
+      "hit": 84,
+      "n": 134
+     }
+    },
+    "by_condition": {
+     "cheapmic": {
+      "recall_real": 0.5806451612903226,
+      "n_real": 31,
+      "recall_curated": 0.6296296296296297,
+      "n_curated": 27
+     },
+     "plain": {
+      "recall_real": 0.5319148936170213,
+      "n_real": 94,
+      "recall_curated": 0.620253164556962,
+      "n_curated": 79
+     },
+     "reverb": {
+      "recall_real": 0.5588235294117647,
+      "n_real": 68,
+      "recall_curated": 0.6,
+      "n_curated": 60
+     },
+     "speaker": {
+      "recall_real": 0.41818181818181815,
+      "n_real": 55,
+      "recall_curated": 0.45098039215686275,
+      "n_curated": 51
+     }
+    },
+    "by_snr": {
+     "[-5,0)": {
+      "recall_real": 0.39215686274509803,
+      "n": 51
+     },
+     "[0,5)": {
+      "recall_real": 0.4166666666666667,
+      "n": 48
+     },
+     "[5,10)": {
+      "recall_real": 0.5384615384615384,
+      "n": 52
+     },
+     "[10,15)": {
+      "recall_real": 0.6428571428571429,
+      "n": 42
+     },
+     "[15,20.01)": {
+      "recall_real": 0.6181818181818182,
+      "n": 55
+     }
+    }
+   }
+  },
+  "very_sensitive": {
+   "budget_fa_per_h": 5.0,
+   "k": 1,
+   "thr": 0.18290860950946808,
+   "cooldown_s": 3.0,
+   "val": {
+    "hours": 36.0,
+    "recall_curated": 0.5342465753424658,
+    "recall_official": 0.49246231155778897,
+    "fa_per_h": 4.944444444444445,
+    "n_fa": 178,
+    "n_curated_events": 365,
+    "n_real_events": 398
+   },
+   "test": {
+    "hours": 24.0,
+    "recall_curated": 0.6405529953917051,
+    "recall_curated_ci": [
+     0.5424236195257054,
+     0.7327586206896551
+    ],
+    "n_curated": 217,
+    "recall_official": 0.5887096774193549,
+    "recall_official_ci": [
+     0.49019217248652447,
+     0.6774226464779459
+    ],
+    "n_real": 248,
+    "fa_per_h": 4.666666666666667,
+    "n_fa": 112,
+    "fa_per_h_ci": [
+     3.842518897189933,
+     5.615212637172308
+    ],
+    "near_arena_recall": 0.6510067114093959,
+    "near_arena_ci": [
+     0.5422455701953658,
+     0.7605791465209164
+    ],
+    "near_arena_n": 149,
+    "near_arena_curated_recall": 0.7244094488188977,
+    "near_arena_curated_n": 127,
+    "near_arena_fa_per_h_excl_music": 4.107871481004338,
+    "near_arena_fa_per_h_excl_music_ci": [
+     3.214156439791266,
+     5.173184280142762
+    ],
+    "latency_median_s": 0.9952689814490441,
+    "latency_p90_s": 1.9659578672653888,
+    "by_subtype": {
+     "chime_dingdong": {
+      "hit": 19,
+      "n": 22
+     },
+     "electronic_melody": {
+      "hit": 11,
+      "n": 13
+     },
+     "ringing_bell_electric": {
+      "hit": 9,
+      "n": 26
+     },
+     "buzzer": {
+      "hit": 0,
+      "n": 8
+     },
+     "mechanical_handbell": {
+      "hit": 7,
+      "n": 14
+     },
+     "audioset_strong": {
+      "hit": 93,
+      "n": 134
+     }
+    },
+    "by_condition": {
+     "cheapmic": {
+      "recall_real": 0.6774193548387096,
+      "n_real": 31,
+      "recall_curated": 0.7407407407407407,
+      "n_curated": 27
+     },
+     "plain": {
+      "recall_real": 0.5638297872340425,
+      "n_real": 94,
+      "recall_curated": 0.6329113924050633,
+      "n_curated": 79
+     },
+     "reverb": {
+      "recall_real": 0.6029411764705882,
+      "n_real": 68,
+      "recall_curated": 0.6333333333333333,
+      "n_curated": 60
+     },
+     "speaker": {
+      "recall_real": 0.5636363636363636,
+      "n_real": 55,
+      "recall_curated": 0.6078431372549019,
+      "n_curated": 51
+     }
+    },
+    "by_snr": {
+     "[-5,0)": {
+      "recall_real": 0.43137254901960786,
+      "n": 51
+     },
+     "[0,5)": {
+      "recall_real": 0.5625,
+      "n": 48
+     },
+     "[5,10)": {
+      "recall_real": 0.5769230769230769,
+      "n": 52
+     },
+     "[10,15)": {
+      "recall_real": 0.7142857142857143,
+      "n": 42
+     },
+     "[15,20.01)": {
+      "recall_real": 0.6727272727272727,
+      "n": 55
+     }
+    }
+   }
+  }
+ }
+}

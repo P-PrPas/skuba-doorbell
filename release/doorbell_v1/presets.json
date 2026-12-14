@@ -1,0 +1,137 @@
+{
+ "model": "student_frame_mn10_W4.onnx",
+ "window_s": 4,
+ "hop_s": 1.0,
+ "smoothing": "trailing mean over k hops",
+ "note": "k/thr/cooldown selected on val_union (36 h, curated events) at the FA/h budget; test numbers are reporting only (frozen SKUBA-DB-Bench v2 test, 24 h, synthetic scenes) -> re-calibrate on site (calibrate.py)",
+ "presets": {
+  "strict": {
+   "k": 1,
+   "thr": 0.47040413585029967,
+   "cooldown_s": 3.0,
+   "budget_fa_per_h": 0.5,
+   "val": {
+    "recall_curated": 0.36712328767123287,
+    "fa_per_h": 0.4722222222222222
+   },
+   "test": {
+    "recall_curated": 0.4700460829493088,
+    "recall_curated_ci": [
+     0.3711340206185567,
+     0.5658739837398372
+    ],
+    "recall_official": 0.42338709677419356,
+    "recall_official_ci": [
+     0.33054817657090385,
+     0.5132126075327116
+    ],
+    "fa_per_h": 0.4166666666666667,
+    "fa_per_h_ci": [
+     0.1998078623388514,
+     0.7662648350840741
+    ],
+    "near_arena_recall": 0.5234899328859061,
+    "near_arena_ci": [
+     0.40267662126206266,
+     0.6424350649350649
+    ]
+   }
+  },
+  "balanced": {
+   "k": 1,
+   "thr": 0.3757746330408809,
+   "cooldown_s": 3.0,
+   "budget_fa_per_h": 1.0,
+   "val": {
+    "recall_curated": 0.4383561643835616,
+    "fa_per_h": 1.0
+   },
+   "test": {
+    "recall_curated": 0.5161290322580645,
+    "recall_curated_ci": [
+     0.41705173775671406,
+     0.6163462952748665
+    ],
+    "recall_official": 0.46774193548387094,
+    "recall_official_ci": [
+     0.3712845757149555,
+     0.557451158743969
+    ],
+    "fa_per_h": 0.9166666666666666,
+    "fa_per_h_ci": [
+     0.5744701196762337,
+     1.3878443494635515
+    ],
+    "near_arena_recall": 0.5637583892617449,
+    "near_arena_ci": [
+     0.44968602825745685,
+     0.6805597389558233
+    ]
+   }
+  },
+  "sensitive": {
+   "k": 1,
+   "thr": 0.28770483089086657,
+   "cooldown_s": 3.0,
+   "budget_fa_per_h": 2.0,
+   "val": {
+    "recall_curated": 0.4602739726027397,
+    "fa_per_h": 1.8333333333333333
+   },
+   "test": {
+    "recall_curated": 0.576036866359447,
+    "recall_curated_ci": [
+     0.47169322514419787,
+     0.6754476087478971
+    ],
+    "recall_official": 0.5201612903225806,
+    "recall_official_ci": [
+     0.41840795812565634,
+     0.6145664335664334
+    ],
+    "fa_per_h": 1.7083333333333333,
+    "fa_per_h_ci": [
+     1.22592949451897,
+     2.317547065238955
+    ],
+    "near_arena_recall": 0.5973154362416108,
+    "near_arena_ci": [
+     0.4792795232936078,
+     0.7132352941176471
+    ]
+   }
+  },
+  "very_sensitive": {
+   "k": 1,
+   "thr": 0.18290860950946808,
+   "cooldown_s": 3.0,
+   "budget_fa_per_h": 5.0,
+   "val": {
+    "recall_curated": 0.5342465753424658,
+    "fa_per_h": 4.944444444444445
+   },
+   "test": {
+    "recall_curated": 0.6405529953917051,
+    "recall_curated_ci": [
+     0.5424236195257054,
+     0.7327586206896551
+    ],
+    "recall_official": 0.5887096774193549,
+    "recall_official_ci": [
+     0.49019217248652447,
+     0.6774226464779459
+    ],
+    "fa_per_h": 4.666666666666667,
+    "fa_per_h_ci": [
+     3.842518897189933,
+     5.615212637172308
+    ],
+    "near_arena_recall": 0.6510067114093959,
+    "near_arena_ci": [
+     0.5422455701953658,
+     0.7605791465209164
+    ]
+   }
+  }
+ }
+}
