@@ -1,0 +1,964 @@
+source,id,path,split,name,tags,subtype,rule,matched,hardneg_if_neg,found,label_quality
+fsd50k,277510,data/raw/fsd50k/FSD50K.dev_audio/277510.wav,train,fridge door alarm (HELP- read description),HELP|alarm|alert|beep|close|ding-dong|door|fridge|open|read-description|warning,not_doorbell,alarm_misc,name:fridge,True,True,fsd_verified
+fsd50k,69181,data/raw/fsd50k/FSD50K.dev_audio/69181.wav,train,doorbell 1.aif,bell|doorbell,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,69184,data/raw/fsd50k/FSD50K.dev_audio/69184.wav,train,doorbell bremen towerblock.aif,bell|doorbell,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,361564,data/raw/fsd50k/FSD50K.dev_audio/361564.wav,val,Ding Dong,Bell|Ding|Dong,chime_dingdong,chime,name:Ding,False,True,fsd_verified
+fsd50k,203941,data/raw/fsd50k/FSD50K.dev_audio/203941.wav,train,DoorBell4.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203942,data/raw/fsd50k/FSD50K.dev_audio/203942.wav,train,DoorBell3.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203945,data/raw/fsd50k/FSD50K.dev_audio/203945.wav,train,DoorBell8.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203947,data/raw/fsd50k/FSD50K.dev_audio/203947.wav,train,DoorBell6.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,275629,data/raw/fsd50k/FSD50K.dev_audio/275629.wav,val,Doorbell apartment front door,apartment|bell|door|doorbell|front|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,192761,data/raw/fsd50k/FSD50K.dev_audio/192761.wav,val,Ryuuzan_shop_door_bell00.wav,bell|ding|door|shop,not_doorbell,shop_entrance,name:shop,True,True,fsd_verified
+fsd50k,196378,data/raw/fsd50k/FSD50K.dev_audio/196378.wav,train,FX_Doorbell Pull without pull Store Bell 03.wav,Doorbell|Pull|Store|bell,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196379,data/raw/fsd50k/FSD50K.dev_audio/196379.wav,train,FX_Doorbell Pull without pull Store Bell 02.wav,Doorbell|Pull|Store|bell,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196380,data/raw/fsd50k/FSD50K.dev_audio/196380.wav,train,FX_Doorbell Pull without pull Store Bell 04.wav,Doorbell|Pull|Store|bell,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,223672,data/raw/fsd50k/FSD50K.dev_audio/223672.wav,train,Doorbell11.wav,bell|door|doorbell|metallic|ring|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,70102,data/raw/fsd50k/FSD50K.dev_audio/70102.wav,val,large_doorbell.wav,bell|big|ding|dong|door|doorbell|large|ring,ringing_bell_electric,ringing,tags:ring,False,True,fsd_verified
+fsd50k,21986,data/raw/fsd50k/FSD50K.dev_audio/21986.wav,val,2006-04-18 12_03_07.flac,bell|binaural|doorbell|environmental-sounds-research|home|intercom|phone|siedle|unprocessed,buzzer,buzzer,tags:intercom,False,True,fsd_verified
+fsd50k,243607,data/raw/fsd50k/FSD50K.dev_audio/243607.wav,val,CLOCK_DING-DONG_bright.aiff,chime|chiming|clock|dong|hour,not_doorbell,clock,name:CLOCK,True,True,fsd_verified
+fsd50k,155769,data/raw/fsd50k/FSD50K.dev_audio/155769.wav,train,ding-dong2,alert|beep|ding-dong|metro|random|warning,not_doorbell,transport,tags:metro,True,True,fsd_verified
+fsd50k,155770,data/raw/fsd50k/FSD50K.dev_audio/155770.wav,train,ding-dong1,alert|beep|ding-dong|metro|random|warning,not_doorbell,transport,tags:metro,True,True,fsd_verified
+fsd50k,155776,data/raw/fsd50k/FSD50K.dev_audio/155776.wav,train,ding-dong3,alert|beep|ding-dong|metro|random|warning,not_doorbell,transport,tags:metro,True,True,fsd_verified
+fsd50k,187306,data/raw/fsd50k/FSD50K.dev_audio/187306.wav,train,"NYC_Subway train, ding dong, door closing sound, voices.aif",closing|ding|dong|door|nyc|subway|train|voices,not_doorbell,transport,name:train,True,True,fsd_verified
+fsd50k,187314,data/raw/fsd50k/FSD50K.dev_audio/187314.wav,train,"NYC_Subway, ding dong door opening sound.aif",ding|dong|door|nyc|opening|subway,not_doorbell,transport,name:Subway,True,True,fsd_verified
+fsd50k,253982,data/raw/fsd50k/FSD50K.dev_audio/253982.wav,train,lift doors opening 01.wav,announcement|chime|ding-dong|doors|elevator|kone|lift|open|opening|voice,not_doorbell,elevator,name:lift,True,True,fsd_verified
+fsd50k,125967,data/raw/fsd50k/FSD50K.dev_audio/125967.wav,train,Dörrklocka.wav,bell|doorbell,ringing_bell_electric,ringing,desc:ringing,False,True,fsd_verified
+fsd50k,347677,data/raw/fsd50k/FSD50K.dev_audio/347677.wav,train,bell.mp3,bell|doorbell|home,ringing_bell_electric,ringing,desc:ringing,False,True,fsd_verified
+fsd50k,29726,data/raw/fsd50k/FSD50K.dev_audio/29726.wav,train,toydoorbell.wav,analog|ding|dong|door-bell|toy,chime_dingdong,chime,tags:ding,False,True,fsd_verified
+fsd50k,426019,data/raw/fsd50k/FSD50K.dev_audio/426019.wav,train,Doorbell Chime Sound Effect.wav,bell|chime|chimes|chiming|ding|doorbell|note|orchestral|resound|ring|ringing|tone|tubular,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,418867,data/raw/fsd50k/FSD50K.dev_audio/418867.wav,train,doorbell.flac,ascending|bell|c-mayor|descending|door|door-bell|home|house|melody|sequence,electronic_melody,melody,tags:melod,False,True,fsd_verified
+fsd50k,332858,data/raw/fsd50k/FSD50K.dev_audio/332858.wav,train,broken-door-bell.flac,bell|door|door-bell|doorbell|house,chime_dingdong,chime,tags:doorbell,False,True,fsd_verified
+fsd50k,69182,data/raw/fsd50k/FSD50K.dev_audio/69182.wav,train,doorbell 3.aif,bell|doorbell,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,69185,data/raw/fsd50k/FSD50K.dev_audio/69185.wav,train,doorbells 5.aif,bell|doorbell,chime_dingdong,chime,tags:doorbell,False,True,fsd_verified
+fsd50k,417858,data/raw/fsd50k/FSD50K.dev_audio/417858.wav,val,SFX_DOORBELL_EXT.wav,416|633|Bell|Doorbell|Exterier|Field-recording|Gate|door,chime_dingdong,chime,name:DOORBELL,False,True,fsd_verified
+fsd50k,319041,data/raw/fsd50k/FSD50K.dev_audio/319041.wav,train,door bell short.wav,bell|chime|ding|ding-dong|dong|door|door-bell|doorbell,chime_dingdong,chime,name:door bell,False,True,fsd_verified
+fsd50k,77892,data/raw/fsd50k/FSD50K.dev_audio/77892.wav,val,Ding-dong-ding-dong.wav,bells|ding-dong|gears|mechanical,mechanical_handbell,handbell,tags:mechanical,False,True,fsd_verified
+fsd50k,371782,data/raw/fsd50k/FSD50K.dev_audio/371782.wav,train,G6_doorbell.mp3,doorbell|electric|sound,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,347216,data/raw/fsd50k/FSD50K.dev_audio/347216.wav,train,"Signaali, äänimerkki, nopea ding-dong / Signal, fast ding-dong, before an announcement or a call at the airport, turn at a service counter",Announcement|Ding-dong|Field-Recording|Finland|Finnish-Broadcasting-Company|Kuulutus|Merkki|Signaali|Signal|Soundfx|Suomi|Tehosteet|Turn|Vuoro|Yle|Yleisradio,not_doorbell,announcement,name:announce,True,True,fsd_verified
+fsd50k,347217,data/raw/fsd50k/FSD50K.dev_audio/347217.wav,train,"Signaali, äänimerkki, ding-dong / Signal, ding-dong, before an announcement or a call at the airport, turn at a service counter",Announcement|Ding-dong|Field-Recording|Finland|Finnish-Broadcasting-Company|Kuulutus|Merkki|Signaali|Signal|Soundfx|Suomi|Tehosteet|Turn|Vuoro|Yle|Yleisradio,not_doorbell,announcement,name:announce,True,True,fsd_verified
+fsd50k,110165,data/raw/fsd50k/FSD50K.dev_audio/110165.wav,train,DINGDONG.wav,bell|church|ding|dingdong|dong|door,not_doorbell,church_ship,tags:church,True,True,fsd_verified
+fsd50k,407637,data/raw/fsd50k/FSD50K.dev_audio/407637.wav,val,Vintage Doorbell Buzz,annoying|bell|doorbell|electric|old|ringing|vintage,buzzer,buzzer,name:Buzz,False,True,fsd_verified
+fsd50k,275564,data/raw/fsd50k/FSD50K.dev_audio/275564.wav,train,Doorbell F#,bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|f|fsharp|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275565,data/raw/fsd50k/FSD50K.dev_audio/275565.wav,train,Doorbell F,bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|f|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275566,data/raw/fsd50k/FSD50K.dev_audio/275566.wav,train,Doorbell G#,G|Gsharp|bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|g|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275567,data/raw/fsd50k/FSD50K.dev_audio/275567.wav,train,Doorbell G,bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|g|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275569,data/raw/fsd50k/FSD50K.dev_audio/275569.wav,train,Doorbell D#,bell|bing|bong|chime|d|d-sharp|ding|ding-dong|dong|door|door-bell|doorbell|dsharp|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275568,data/raw/fsd50k/FSD50K.dev_audio/275568.wav,train,Doorbell C,bell|bing|bong|c|chime|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275570,data/raw/fsd50k/FSD50K.dev_audio/275570.wav,train,Doorbell D,bell|bing|bong|chime|d|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275571,data/raw/fsd50k/FSD50K.dev_audio/275571.wav,train,Doorbell E,bell|bing|bong|chime|d|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275068,data/raw/fsd50k/FSD50K.dev_audio/275068.wav,train,Doorbell B,b|bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275069,data/raw/fsd50k/FSD50K.dev_audio/275069.wav,train,Doorbell C#,bell|bing|bong|c|chime|csharp|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,76925,data/raw/fsd50k/FSD50K.dev_audio/76925.wav,train,Bingbong.wav,bell|bing-bong|chime|ding|ding-dong|dingdong|doorbell|ring|stereo|two-tone|xy,ringing_bell_electric,ringing,tags:ring,False,True,fsd_verified
+fsd50k,205949,data/raw/fsd50k/FSD50K.dev_audio/205949.wav,train,Doorbell.wav,bell|door|doorbell,chime_dingdong,chime,name:Doorbell,False,True,fsd_verified
+fsd50k,275072,data/raw/fsd50k/FSD50K.dev_audio/275072.wav,train,Doorbell A,a|bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,275070,data/raw/fsd50k/FSD50K.dev_audio/275070.wav,train,Door Bell,bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|house|ping|ring,mechanical_handbell,handbell,desc:mechanical,False,True,fsd_verified
+fsd50k,275071,data/raw/fsd50k/FSD50K.dev_audio/275071.wav,train,Doorbell A#,a|asharp|bell|bing|bong|chime|ding|ding-dong|dong|door|door-bell|doorbell|house|octave|ping|ring|tuned,electronic_melody,melody,desc:tune,False,True,fsd_verified
+fsd50k,41629,data/raw/fsd50k/FSD50K.dev_audio/41629.wav,train,Electronic Door Bell.wav,binaural|bing-bong|door-bell|electronic|field-recording|stereo|tones,electronic_melody,melody,name:Electronic,False,True,fsd_verified
+fsd50k,212127,data/raw/fsd50k/FSD50K.dev_audio/212127.wav,train,door_chimes.mp3,animation|apartment|bell|chime|chiming|comical|door|doorbell|film|house|movie|open|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,212128,data/raw/fsd50k/FSD50K.dev_audio/212128.wav,train,door_chime2.mp3,apartment|bell|chime|chiming|door|doorbell|house|open|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,212129,data/raw/fsd50k/FSD50K.dev_audio/212129.wav,train,door_chime1.mp3,apartment|bell|chime|chiming|door|doorbell|house|open|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203943,data/raw/fsd50k/FSD50K.dev_audio/203943.wav,train,DoorBell2.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203944,data/raw/fsd50k/FSD50K.dev_audio/203944.wav,train,DoorBell1.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203946,data/raw/fsd50k/FSD50K.dev_audio/203946.wav,train,DoorBell7.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,203948,data/raw/fsd50k/FSD50K.dev_audio/203948.wav,train,DoorBell5.wav,bell|door|doorbell|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,81072,data/raw/fsd50k/FSD50K.dev_audio/81072.wav,train,Doorbell 1.wav,bell|doorbell|tubular-bell,chime_dingdong,chime,name:Doorbell,False,True,fsd_verified
+fsd50k,88243,data/raw/fsd50k/FSD50K.dev_audio/88243.wav,train,ding_s_dong.wav,ding|house|ringtone,not_doorbell,alarm_misc,tags:ringtone,True,True,fsd_verified
+fsd50k,218317,data/raw/fsd50k/FSD50K.dev_audio/218317.wav,train,"Ring NYC apartment doorbell, neighbor dog barks.wav",apartment|bell|city|door|doorbell|new|nyc|york,ringing_bell_electric,ringing,name:Ring,False,True,fsd_verified
+fsd50k,177875,data/raw/fsd50k/FSD50K.dev_audio/177875.wav,train,Doorbell,deurbel|doorbell|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,370919,data/raw/fsd50k/FSD50K.dev_audio/370919.wav,train,doorbell.wav,ding|doorbell|house,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,171755,data/raw/fsd50k/FSD50K.dev_audio/171755.wav,train,Ding_dong(Remix of 110165).wav,110165|bell|church|ding|dingdong|dong|door|remix,not_doorbell,church_ship,tags:church,True,True,fsd_verified
+fsd50k,422668,data/raw/fsd50k/FSD50K.dev_audio/422668.wav,train,Modern Doorbell.wav,Bell|Ding|Door|Door-bell,electronic_melody,melody,desc:MIDI,False,True,fsd_verified
+fsd50k,196368,data/raw/fsd50k/FSD50K.dev_audio/196368.wav,train,Doorbell Pull with pull Store Bell 01,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196370,data/raw/fsd50k/FSD50K.dev_audio/196370.wav,train,Doorbell Pull pull back Store Bell 02.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196371,data/raw/fsd50k/FSD50K.dev_audio/196371.wav,train,Doorbell Pull pull back Store Bell 01.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196372,data/raw/fsd50k/FSD50K.dev_audio/196372.wav,train,Doorbell Pull with pull Store Bell 05.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196373,data/raw/fsd50k/FSD50K.dev_audio/196373.wav,train,Doorbell Pull with pull Store Bell 04.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196374,data/raw/fsd50k/FSD50K.dev_audio/196374.wav,train,Doorbell Pull with pull Store Bell 03.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196375,data/raw/fsd50k/FSD50K.dev_audio/196375.wav,train,Doorbell Pull with pull Store Bell 02.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196376,data/raw/fsd50k/FSD50K.dev_audio/196376.wav,train,Doorbell Pull without pull Store Bell 01.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,196377,data/raw/fsd50k/FSD50K.dev_audio/196377.wav,train,Doorbell Pull with pull Store Bell 06.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,fsd_verified
+fsd50k,418074,data/raw/fsd50k/FSD50K.dev_audio/418074.wav,train,PRU entry phone.WAV,cshhh|ding|dong|static,chime_dingdong,chime,tags:ding,False,True,fsd_verified
+fsd50k,268074,data/raw/fsd50k/FSD50K.dev_audio/268074.wav,val,,,unknown,missing_metadata,,False,False,fsd_verified
+fsd50k,268076,data/raw/fsd50k/FSD50K.dev_audio/268076.wav,val,,,unknown,missing_metadata,,False,False,fsd_verified
+fsd50k,331569,data/raw/fsd50k/FSD50K.dev_audio/331569.wav,val,Bell2.wav,bell|bells|chime|ding,chime_dingdong,chime,tags:ding,False,True,fsd_verified
+fsd50k,106803,data/raw/fsd50k/FSD50K.dev_audio/106803.wav,train,02252 ding dong bell door long nasty.wav,anybody|ding|dong|door|home|nasty|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,20285,data/raw/fsd50k/FSD50K.dev_audio/20285.wav,train,GuardDog1.flac,bark|bell|dog|door|doorbell|field-recording|woof,ringing_bell_electric,ringing,desc:rings,False,True,fsd_verified
+fsd50k,242494,data/raw/fsd50k/FSD50K.dev_audio/242494.wav,train,doorbell old.WAV,doorbell|foley|mechanical,mechanical_handbell,handbell,tags:mechanical,False,True,fsd_verified
+fsd50k,79180,data/raw/fsd50k/FSD50K.dev_audio/79180.wav,train,door bell.wav,aip09|bell|chime|doorbell|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,399205,data/raw/fsd50k/FSD50K.dev_audio/399205.wav,train,Türklingel,Doorbell|doodle|electric,electronic_melody,melody,desc:electronic,False,True,fsd_verified
+fsd50k,335224,data/raw/fsd50k/FSD50K.dev_audio/335224.wav,train,deurbel,doorbell|hall|home|house-recording|indoor,chime_dingdong,chime,tags:doorbell,False,True,fsd_verified
+fsd50k,411515,data/raw/fsd50k/FSD50K.dev_audio/411515.wav,train,God save the Queen.mp3,Doorbell|funny|theatre,electronic_melody,melody,desc:melod,False,True,fsd_verified
+fsd50k,411517,data/raw/fsd50k/FSD50K.dev_audio/411517.wav,train,Beethovens 5th.mp3,Doorbell|funny|theatre,electronic_melody,melody,desc:melod,False,True,fsd_verified
+fsd50k,411519,data/raw/fsd50k/FSD50K.dev_audio/411519.wav,train,Walkürenritt.mp3,Doorbell|funny|theatre,electronic_melody,melody,desc:melod,False,True,fsd_verified
+fsd50k,411521,data/raw/fsd50k/FSD50K.dev_audio/411521.wav,train,Samba Jingle.mp3,Doorbell|funny|theatre,electronic_melody,melody,name:Jingle,False,True,fsd_verified
+fsd50k,163730,data/raw/fsd50k/FSD50K.dev_audio/163730.wav,train,doorbell.wav,bell|chime|door|doorbell|foley|ring|sound-effect,ringing_bell_electric,ringing,tags:ring,False,True,fsd_verified
+fsd50k,31133,data/raw/fsd50k/FSD50K.dev_audio/31133.wav,train,Audio 03_03.flac,announcement|ding|dong|football|pa|request|soccer|stadium,not_doorbell,announcement,tags:announce,True,True,fsd_verified
+fsd50k,223671,data/raw/fsd50k/FSD50K.dev_audio/223671.wav,train,Doorbell9.wav,bell|door|doorbell|metallic|ring|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,223673,data/raw/fsd50k/FSD50K.dev_audio/223673.wav,train,Doorbell10.wav,bell|door|doorbell|metallic|ring|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,415164,data/raw/fsd50k/FSD50K.dev_audio/415164.wav,val,doorbell 80's-1.wav,80s|dingdong|doorbell,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,249303,data/raw/fsd50k/FSD50K.dev_audio/249303.wav,train,doorbell1.wav,bell|ding-dong|doorbell|electronic|ring|ringing,electronic_melody,melody,tags:electronic,False,True,fsd_verified
+fsd50k,123350,data/raw/fsd50k/FSD50K.dev_audio/123350.wav,val,mechanical doorbell edited.wav,doorbell|mechanical|twist,mechanical_handbell,handbell,name:mechanical,False,True,fsd_verified
+fsd50k,21985,data/raw/fsd50k/FSD50K.dev_audio/21985.wav,val,2006-04-18 12_03_06.flac,bell|binaural|doorbell|environmental-sounds-research|home|intercom|phone|siedle|unprocessed,buzzer,buzzer,tags:intercom,False,True,fsd_verified
+fsd50k,383976,data/raw/fsd50k/FSD50K.dev_audio/383976.wav,val,Doorbell.wav,Doorbell|Tuerklingel|flat|inside,ringing_bell_electric,ringing,desc:ringing,False,True,fsd_verified
+fsd50k,403439,data/raw/fsd50k/FSD50K.dev_audio/403439.wav,train,timbr.wav,bell|doorbell|timbre,chime_dingdong,chime,tags:doorbell,False,True,fsd_verified
+fsd50k,417608,data/raw/fsd50k/FSD50K.eval_audio/417608.wav,test,Ding Dong Doors Closing.wav,CTA|Chicago|city|city-sounds|closing|ding|dong|doors|el|el-train|field-recording|l|l-train|public-transportation|subway|train|urban,not_doorbell,transport,name:Doors Clos,True,True,fsd_verified
+fsd50k,31775,data/raw/fsd50k/FSD50K.eval_audio/31775.wav,test,Sonouvre.wav,2|bell|bells|door|ring,ringing_bell_electric,ringing,tags:ring,False,True,fsd_verified
+fsd50k,330400,data/raw/fsd50k/FSD50K.eval_audio/330400.wav,test,Doorbell harsh,Antique|Bell|Doorbell|Harsh|Ringing|T|Telephone|rglocke,ringing_bell_electric,ringing,tags:Ringing,False,True,fsd_verified
+fsd50k,332563,data/raw/fsd50k/FSD50K.eval_audio/332563.wav,test,buzzer.wav,bell|buzzer|door|doorbell|ring|ringing,buzzer,buzzer,name:buzz,False,True,fsd_verified
+fsd50k,131560,data/raw/fsd50k/FSD50K.eval_audio/131560.wav,test,door_bell_buzzer_long_vtkproductions.wav,bell|buzz|buzzer|buzzing|door|film|foley,buzzer,buzzer,name:buzz,False,True,fsd_verified
+fsd50k,263078,data/raw/fsd50k/FSD50K.eval_audio/263078.wav,test,Doorbell,bell|chime|doorbell|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,fsd_verified
+fsd50k,403213,data/raw/fsd50k/FSD50K.eval_audio/403213.wav,test,Escribiendo en papel (Writing on paper).wav,effect|paper|writing,not_doorbell,not_a_bell,name:Writing,False,True,fsd_verified
+fsd50k,69384,data/raw/fsd50k/FSD50K.eval_audio/69384.wav,test,doorbell1.wav,bell|door|door-bell|doorbell|home|house|ring,mechanical_handbell,handbell,desc:mechanical,False,True,fsd_verified
+fsd50k,397919,data/raw/fsd50k/FSD50K.eval_audio/397919.wav,test,Door Bell,Alarm|Bell|Door,ringing_bell_electric,ringing,"desc:bell in my home, but it's loud and has an alarm",False,True,fsd_verified
+fsd50k,345275,data/raw/fsd50k/FSD50K.eval_audio/345275.wav,test,door bell.wav,bell|door|doorbell,chime_dingdong,chime,name:door bell,False,True,fsd_verified
+fsd50k,397621,data/raw/fsd50k/FSD50K.eval_audio/397621.wav,test,Old Style Door Bell.flac,Bell|Bells|Ding|Hand-Bell|Old-Fashion-Doorbell|Servant-Bell|Small,mechanical_handbell,handbell,tags:Servant,False,True,fsd_verified
+fsd50k,2539,data/raw/fsd50k/FSD50K.eval_audio/2539.wav,test,bel1.aif,bell|doorbell,ringing_bell_electric,ringing,desc:ring,False,True,fsd_verified
+fsd50k,57771,data/raw/fsd50k/FSD50K.eval_audio/57771.wav,test,ding_dong_ding.wav,announcement|central|chord|ding|dong|dutch|rotterdam|signal|station|train|tunnel|underpass,not_doorbell,transport,tags:train,True,True,fsd_verified
+fsd50k,342654,data/raw/fsd50k/FSD50K.eval_audio/342654.wav,test,bicycle at yard.mp3,bicycle|dor|keys|yard,not_doorbell,bicycle,name:bicycle,True,True,fsd_verified
+fsd50k,118101,data/raw/fsd50k/FSD50K.eval_audio/118101.wav,test,"Doorbell Ringing With Three Dogs Barking -- Poodle, Chihuahua, Chinese Crested Powderpuff.WAV",barking|chihuahua|chinese|crested|dogs|doorbell|poodle|powderpuff|ringing|three,ringing_bell_electric,ringing,name:Ringing,False,True,fsd_verified
+fsd50k,131989,data/raw/fsd50k/FSD50K.eval_audio/131989.wav,test,Bicycle bell,bell|bicycle|bicycle-bell|field-recording|ring-ring,not_doorbell,bicycle,name:Bicycle,True,True,fsd_verified
+fsd50k,400695,data/raw/fsd50k/FSD50K.eval_audio/400695.wav,test,Pashley 'Ding Dong' type Bike bell.WAV,Bell|Bicycle|Ding|Dong|Vintage|bell,not_doorbell,bicycle,name:Bike,True,True,fsd_verified
+fsd50k,399092,data/raw/fsd50k/FSD50K.eval_audio/399092.wav,test,7'11 Sliding Door,automatic-door|bell|chime|ding|door|enter|ring|shop|sliding-door|store|store-bell,not_doorbell,shop_entrance,name:Sliding,True,True,fsd_verified
+fsd50k,365575,data/raw/fsd50k/FSD50K.eval_audio/365575.wav,test,ELECTRONlC DOORBELL.wav,ALERT|BELL|DOOR|DOORBELL|ELECTRONIC|GATE|OUTDOOR|OWI,electronic_melody,melody,tags:ELECTRONIC,False,True,fsd_verified
+fsd50k,347400,data/raw/fsd50k/FSD50K.eval_audio/347400.wav,test,doorbell.wav,bell|door|doorbell|house,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,69385,data/raw/fsd50k/FSD50K.eval_audio/69385.wav,test,doorbell2.wav,bell|door|door-bell|doorbell|home|house|ring,mechanical_handbell,handbell,desc:mechanical,False,True,fsd_verified
+fsd50k,69386,data/raw/fsd50k/FSD50K.eval_audio/69386.wav,test,doorbell_distant.wav,bell|door|door-bell|doorbell|home|house|ring,ringing_bell_electric,ringing,tags:ring,False,True,fsd_verified
+fsd50k,410384,data/raw/fsd50k/FSD50K.eval_audio/410384.wav,test,Doorbell.,R16|Sennheiser|Zoom|Zoom-R16|call|cell|compact|converters|door|doorbell|dream|electronic|electronics|lapel|lapel-microphone|microphone|mobile|on-door-speakerphone|phone|preamp|radio-system|recorder|ring|signal|sound-signal|speakerphone|stand|technica|telephone,electronic_melody,melody,tags:electronic,False,True,fsd_verified
+fsd50k,317330,data/raw/fsd50k/FSD50K.eval_audio/317330.wav,test,electric_doorbel.wav,bell|ding-dong|doorbell|electronic,electronic_melody,melody,tags:electronic,False,True,fsd_verified
+fsd50k,53268,data/raw/fsd50k/FSD50K.eval_audio/53268.wav,test,door bell.wav,bell|close|door|doorbell|doorclose|effects|file|fx|hit|noise|open|recording|sound|wav,chime_dingdong,chime,name:door bell,False,True,fsd_verified
+fsd50k,119958,data/raw/fsd50k/FSD50K.eval_audio/119958.wav,test,doorbell for unwelcome visitors #2.flac,bell|bing|bing-bong|bong|comedy|ding-dong|door|doorbell|gun|jehovahs-witnesses|joke|shotgun,chime_dingdong,chime,name:doorbell,False,True,fsd_verified
+fsd50k,106270,data/raw/fsd50k/FSD50K.eval_audio/106270.wav,test,Apartment doorbell x 2.wav,apartment|doorbell|rings|twice,ringing_bell_electric,ringing,tags:rings,False,True,fsd_verified
+fsd50k,331680,data/raw/fsd50k/FSD50K.eval_audio/331680.wav,test,Airplane Seat belt Chime,aircraft|airplane|bell|chime|ding|dong|turbulence,not_doorbell,aircraft,name:Airplane,True,True,fsd_verified
+fsd50k,348322,data/raw/fsd50k/FSD50K.eval_audio/348322.wav,test,DoorBell.wav,Doorbell|bell|door|entering|entrance|mall|opening|ring|shop|welcome,not_doorbell,shop_entrance,tags:shop,True,True,fsd_verified
+fsd50k,81065,data/raw/fsd50k/FSD50K.eval_audio/81065.wav,test,Tuerglocke4.mp3,apartment|bell|continuum-4|doorbell|house|ring|signal|sound-museum,mechanical_handbell,handbell,desc:old fashioned,False,True,fsd_verified
+fsd50k,131641,data/raw/fsd50k/FSD50K.eval_audio/131641.wav,test,Doorbell Chime Single.aif,bell|chime|doorbell|glockenspiel|tubular|two-tone,chime_dingdong,chime,name:Chime,False,True,fsd_verified
+fsd50k,131642,data/raw/fsd50k/FSD50K.eval_audio/131642.wav,test,Door Bell Chime slow.aif,bell|chime|doorbell|glockenspiel|tubular|two-tone,chime_dingdong,chime,name:Chime,False,True,fsd_verified
+fsd50k,131643,data/raw/fsd50k/FSD50K.eval_audio/131643.wav,test,Door Bell Chime fast.aif,bell|chime|doorbell|glockenspiel|tubular|two-tone,chime_dingdong,chime,name:Chime,False,True,fsd_verified
+fsd50k,168028,data/raw/fsd50k/FSD50K.eval_audio/168028.wav,test,Doorbell 2,Doorbell|apartment|bell|door|entering|entrance|hallway|house|housing|opening|welcome,chime_dingdong,chime,name:Doorbell,False,True,fsd_verified
+fsd50k,168029,data/raw/fsd50k/FSD50K.eval_audio/168029.wav,test,Doorbell 1,Doorbell|apartment|bell|door|entering|entrance|hallway|house|housing|opening|welcome,chime_dingdong,chime,name:Doorbell,False,True,fsd_verified
+fsd50k,426594,data/raw/fsd50k/FSD50K.eval_audio/426594.wav,test,ding.wav,ding|doorknob|hammer,not_doorbell,not_a_bell,tags:doorknob,False,True,fsd_verified
+fsd50k,393333,data/raw/fsd50k/FSD50K.eval_audio/393333.wav,test,Doorbell,48kHz|Doorbell|bell|chime|door|h4n|ringing,electronic_melody,melody,desc:Synth,False,True,fsd_verified
+audioset,-9ek6eO0RtI,data/raw/audioset/audio/bal_train/-9ek6eO0RtI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,4GylrSo5D2Y,data/raw/audioset/audio/bal_train/4GylrSo5D2Y.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,vmeWtjzGZPs,data/raw/audioset/audio/bal_train/vmeWtjzGZPs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,yNqiSfX8e3Y,data/raw/audioset/audio/bal_train/yNqiSfX8e3Y.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,4pwzXpmVSAw,data/raw/audioset/audio/bal_train/4pwzXpmVSAw.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,02JEvDAcq7U,data/raw/audioset/audio/bal_train/02JEvDAcq7U.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,-reNxUHvEl0,data/raw/audioset/audio/bal_train/-reNxUHvEl0.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6qlfodh49BA,data/raw/audioset/audio/bal_train/6qlfodh49BA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,phaWZZdk8js,data/raw/audioset/audio/bal_train/phaWZZdk8js.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ptIHZv3KdJw,data/raw/audioset/audio/bal_train/ptIHZv3KdJw.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,9VJL-ktypNw,data/raw/audioset/audio/bal_train/9VJL-ktypNw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6WJitOS-RHw,data/raw/audioset/audio/bal_train/6WJitOS-RHw.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6iyinlZEgS4,data/raw/audioset/audio/bal_train/6iyinlZEgS4.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,9Bln0rDEx_o,data/raw/audioset/audio/bal_train/9Bln0rDEx_o.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,2aUWpuKZ-GQ,data/raw/audioset/audio/bal_train/2aUWpuKZ-GQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,35IrAas7waA,data/raw/audioset/audio/bal_train/35IrAas7waA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,3vaGGiJrE2k,data/raw/audioset/audio/bal_train/3vaGGiJrE2k.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,BurGML_ZqSA,data/raw/audioset/audio/bal_train/BurGML_ZqSA.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ByZD9ujkkB4,data/raw/audioset/audio/bal_train/ByZD9ujkkB4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,AHb6Z-g4QQM,data/raw/audioset/audio/bal_train/AHb6Z-g4QQM.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Add11iatg0Y,data/raw/audioset/audio/bal_train/Add11iatg0Y.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,sfmD_lZKeS8,data/raw/audioset/audio/bal_train/sfmD_lZKeS8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,CveHmdALp8U,data/raw/audioset/audio/bal_train/CveHmdALp8U.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tNEGx3WCwBA,data/raw/audioset/audio/bal_train/tNEGx3WCwBA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tWxeUTLGrZ0,data/raw/audioset/audio/bal_train/tWxeUTLGrZ0.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,DOtBB70Jgu4,data/raw/audioset/audio/bal_train/DOtBB70Jgu4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Es0DobdL8Kc,data/raw/audioset/audio/bal_train/Es0DobdL8Kc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,LUZvCwRDK38,data/raw/audioset/audio/bal_train/LUZvCwRDK38.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,v9DRBuLXpKQ,data/raw/audioset/audio/bal_train/v9DRBuLXpKQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,M0HQ3VWaJpg,data/raw/audioset/audio/bal_train/M0HQ3VWaJpg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,M47-JuWnx6U,data/raw/audioset/audio/bal_train/M47-JuWnx6U.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,JL76D1HWv-U,data/raw/audioset/audio/bal_train/JL76D1HWv-U.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,SrzabTzuLWg,data/raw/audioset/audio/bal_train/SrzabTzuLWg.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,JvgYGGBGZpM,data/raw/audioset/audio/bal_train/JvgYGGBGZpM.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,X3l9ym6LGjc,data/raw/audioset/audio/bal_train/X3l9ym6LGjc.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,HR9d5Fei7LE,data/raw/audioset/audio/bal_train/HR9d5Fei7LE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,VGpqLyx96Z8,data/raw/audioset/audio/bal_train/VGpqLyx96Z8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Vbx6TFxSPYY,data/raw/audioset/audio/bal_train/Vbx6TFxSPYY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_P7h4zyPWcQ,data/raw/audioset/audio/bal_train/_P7h4zyPWcQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ZyOs0QyzR1E,data/raw/audioset/audio/bal_train/ZyOs0QyzR1E.flac,val,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,bk4X86Si6Zw,data/raw/audioset/audio/bal_train/bk4X86Si6Zw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,g6hqQz_iuDQ,data/raw/audioset/audio/bal_train/g6hqQz_iuDQ.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,gnnwvC0zhlI,data/raw/audioset/audio/bal_train/gnnwvC0zhlI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,gXBH4_kdnh0,data/raw/audioset/audio/bal_train/gXBH4_kdnh0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,lcaRpShgGhY,data/raw/audioset/audio/bal_train/lcaRpShgGhY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,nV3_rChA6RM,data/raw/audioset/audio/bal_train/nV3_rChA6RM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,FwlNz4gc9s0,data/raw/audioset/audio/eval/FwlNz4gc9s0.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,De9hkCNts-A,data/raw/audioset/audio/eval/De9hkCNts-A.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,7FlTfWm2fVY,data/raw/audioset/audio/eval/7FlTfWm2fVY.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,NfSea2VFxJc,data/raw/audioset/audio/eval/NfSea2VFxJc.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Gl4VW2wZcuM,data/raw/audioset/audio/eval/Gl4VW2wZcuM.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RxYaU8ucFis,data/raw/audioset/audio/eval/RxYaU8ucFis.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,NJObNgIHwUw,data/raw/audioset/audio/eval/NJObNgIHwUw.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Oni8cJ3oNic,data/raw/audioset/audio/eval/Oni8cJ3oNic.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,UbyMM3iddJA,data/raw/audioset/audio/eval/UbyMM3iddJA.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,9DJVHVONlao,data/raw/audioset/audio/eval/9DJVHVONlao.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,9OqtuFGCCR8,data/raw/audioset/audio/eval/9OqtuFGCCR8.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,IIAJof41rNs,data/raw/audioset/audio/eval/IIAJof41rNs.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,INZwiQGobsQ,data/raw/audioset/audio/eval/INZwiQGobsQ.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,PB3VhxPnYIQ,data/raw/audioset/audio/eval/PB3VhxPnYIQ.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Wtcq4hUciM0,data/raw/audioset/audio/eval/Wtcq4hUciM0.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WubFWxjQrC4,data/raw/audioset/audio/eval/WubFWxjQrC4.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,24Y8aIUFepo,data/raw/audioset/audio/eval/24Y8aIUFepo.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,EbI0_rtgvXw,data/raw/audioset/audio/eval/EbI0_rtgvXw.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ReJR84wiUdM,data/raw/audioset/audio/eval/ReJR84wiUdM.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XJsXMIlnWJo,data/raw/audioset/audio/eval/XJsXMIlnWJo.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Sktlw1AytXw,data/raw/audioset/audio/eval/Sktlw1AytXw.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,SonqbrzgxQs,data/raw/audioset/audio/eval/SonqbrzgxQs.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,UCsiHG_4wkk,data/raw/audioset/audio/eval/UCsiHG_4wkk.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Gc01CEIQnM0,data/raw/audioset/audio/eval/Gc01CEIQnM0.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,HPbn90vimTU,data/raw/audioset/audio/eval/HPbn90vimTU.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,rn2qEnZqjvE,data/raw/audioset/audio/eval/rn2qEnZqjvE.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,y4E6tNhxeFo,data/raw/audioset/audio/eval/y4E6tNhxeFo.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Jvj2WqgVy78,data/raw/audioset/audio/eval/Jvj2WqgVy78.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WTyKu3_Fc0I,data/raw/audioset/audio/eval/WTyKu3_Fc0I.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XuWV9Kju1bs,data/raw/audioset/audio/eval/XuWV9Kju1bs.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,5frU7dK3VSw,data/raw/audioset/audio/eval/5frU7dK3VSw.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,YqU9Dg5G6QA,data/raw/audioset/audio/eval/YqU9Dg5G6QA.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ZhhGkqjCNsM,data/raw/audioset/audio/eval/ZhhGkqjCNsM.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_Uf47SnKl5Q,data/raw/audioset/audio/eval/_Uf47SnKl5Q.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,b5CyS0QqX3o,data/raw/audioset/audio/eval/b5CyS0QqX3o.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,bzMWScRw5cU,data/raw/audioset/audio/eval/bzMWScRw5cU.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,e0SHMVK7cec,data/raw/audioset/audio/eval/e0SHMVK7cec.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,gWWts-XQiTI,data/raw/audioset/audio/eval/gWWts-XQiTI.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,gCjsKL1Mqjk,data/raw/audioset/audio/eval/gCjsKL1Mqjk.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,kDwLN8_XS4Y,data/raw/audioset/audio/eval/kDwLN8_XS4Y.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,kzB1fnjEX0I,data/raw/audioset/audio/eval/kzB1fnjEX0I.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,mn2-63qW_wo,data/raw/audioset/audio/eval/mn2-63qW_wo.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,qCMCR45l55c,data/raw/audioset/audio/eval/qCMCR45l55c.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,rW9BQJBvEZQ,data/raw/audioset/audio/eval/rW9BQJBvEZQ.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,uA3bpAQV_hE,data/raw/audioset/audio/eval/uA3bpAQV_hE.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,t-CiLzdNecs,data/raw/audioset/audio/eval/t-CiLzdNecs.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tBoyXW9_TwU,data/raw/audioset/audio/eval/tBoyXW9_TwU.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tEFlN-xm9Rs,data/raw/audioset/audio/eval/tEFlN-xm9Rs.flac,test,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,-6p32k2WUCs,data/raw/audioset/audio/unbal_train/-6p32k2WUCs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,-Zjgm_sZd10,data/raw/audioset/audio/unbal_train/-Zjgm_sZd10.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,-_k62p1jhrQ,data/raw/audioset/audio/unbal_train/-_k62p1jhrQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,0KA_vvmpAI4,data/raw/audioset/audio/unbal_train/0KA_vvmpAI4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,1OylnGdy1UU,data/raw/audioset/audio/unbal_train/1OylnGdy1UU.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,1tFkjBMoUkM,data/raw/audioset/audio/unbal_train/1tFkjBMoUkM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,26ubekDhG_Y,data/raw/audioset/audio/unbal_train/26ubekDhG_Y.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,2XxL8jA3fIQ,data/raw/audioset/audio/unbal_train/2XxL8jA3fIQ.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,2xXpSgqrtDE,data/raw/audioset/audio/unbal_train/2xXpSgqrtDE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,2xo20i_OZrM,data/raw/audioset/audio/unbal_train/2xo20i_OZrM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,30BZjmFj0D4,data/raw/audioset/audio/unbal_train/30BZjmFj0D4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,327oxK8nDXs,data/raw/audioset/audio/unbal_train/327oxK8nDXs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,34CON9NtiKE,data/raw/audioset/audio/unbal_train/34CON9NtiKE.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,39PfIe5CrPU,data/raw/audioset/audio/unbal_train/39PfIe5CrPU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,3aCr0VHUzt4,data/raw/audioset/audio/unbal_train/3aCr0VHUzt4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,3dnn1v0osio,data/raw/audioset/audio/unbal_train/3dnn1v0osio.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,3ePTyVbtplg,data/raw/audioset/audio/unbal_train/3ePTyVbtplg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,4oQdHNxBFFY,data/raw/audioset/audio/unbal_train/4oQdHNxBFFY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,64idpvymymc,data/raw/audioset/audio/unbal_train/64idpvymymc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6PrBwQNpLvo,data/raw/audioset/audio/unbal_train/6PrBwQNpLvo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6QgvPPsvEys,data/raw/audioset/audio/unbal_train/6QgvPPsvEys.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,6aNA6pqmpd8,data/raw/audioset/audio/unbal_train/6aNA6pqmpd8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,79MeMQmwQW8,data/raw/audioset/audio/unbal_train/79MeMQmwQW8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,7fGU8SFid9E,data/raw/audioset/audio/unbal_train/7fGU8SFid9E.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,8T3XsEaGLGI,data/raw/audioset/audio/unbal_train/8T3XsEaGLGI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,8_ZGlKbtKRg,data/raw/audioset/audio/unbal_train/8_ZGlKbtKRg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,8cG7pbf5sRA,data/raw/audioset/audio/unbal_train/8cG7pbf5sRA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,8fMnn6coUhQ,data/raw/audioset/audio/unbal_train/8fMnn6coUhQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,8vyy_YbbqQA,data/raw/audioset/audio/unbal_train/8vyy_YbbqQA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,9zWmlaj56pM,data/raw/audioset/audio/unbal_train/9zWmlaj56pM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,A5aGC-klH2M,data/raw/audioset/audio/unbal_train/A5aGC-klH2M.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,AvljQ2XyOOE,data/raw/audioset/audio/unbal_train/AvljQ2XyOOE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,AwmzXYwIuQk,data/raw/audioset/audio/unbal_train/AwmzXYwIuQk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,B3n2EeEG6Ic,data/raw/audioset/audio/unbal_train/B3n2EeEG6Ic.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,B4SpCBvnFXM,data/raw/audioset/audio/unbal_train/B4SpCBvnFXM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Bw_ipXka2kA,data/raw/audioset/audio/unbal_train/Bw_ipXka2kA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,CD9QpXuBBlM,data/raw/audioset/audio/unbal_train/CD9QpXuBBlM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,CvvvGRbF5mU,data/raw/audioset/audio/unbal_train/CvvvGRbF5mU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,DIBtzsFJSVU,data/raw/audioset/audio/unbal_train/DIBtzsFJSVU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Dvl4eVhG4mo,data/raw/audioset/audio/unbal_train/Dvl4eVhG4mo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,E8Yi41OgpWo,data/raw/audioset/audio/unbal_train/E8Yi41OgpWo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,EHGteGHp3XU,data/raw/audioset/audio/unbal_train/EHGteGHp3XU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,EL3v64rTpG8,data/raw/audioset/audio/unbal_train/EL3v64rTpG8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,EqCEkkd_c_I,data/raw/audioset/audio/unbal_train/EqCEkkd_c_I.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,FDZFee2zn8I,data/raw/audioset/audio/unbal_train/FDZFee2zn8I.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,FRsh-K8A_ws,data/raw/audioset/audio/unbal_train/FRsh-K8A_ws.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,FbgYkzF8bAo,data/raw/audioset/audio/unbal_train/FbgYkzF8bAo.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,GO0G1Khh3R0,data/raw/audioset/audio/unbal_train/GO0G1Khh3R0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,GZJHhqo8HlY,data/raw/audioset/audio/unbal_train/GZJHhqo8HlY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,GjkDN1hZ1UI,data/raw/audioset/audio/unbal_train/GjkDN1hZ1UI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Gv48mfKVTGA,data/raw/audioset/audio/unbal_train/Gv48mfKVTGA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,H4taz2LKrxs,data/raw/audioset/audio/unbal_train/H4taz2LKrxs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,HRzADS1Pzo4,data/raw/audioset/audio/unbal_train/HRzADS1Pzo4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,HhOJkjBkzzg,data/raw/audioset/audio/unbal_train/HhOJkjBkzzg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,HpUcoI5TXfE,data/raw/audioset/audio/unbal_train/HpUcoI5TXfE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,I-uouJ_Zsv4,data/raw/audioset/audio/unbal_train/I-uouJ_Zsv4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,I3kPmcHvMrg,data/raw/audioset/audio/unbal_train/I3kPmcHvMrg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,IDrS33tGhJo,data/raw/audioset/audio/unbal_train/IDrS33tGhJo.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,Iy6I4YRf4gM,data/raw/audioset/audio/unbal_train/Iy6I4YRf4gM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,J1Qv0p8QsR8,data/raw/audioset/audio/unbal_train/J1Qv0p8QsR8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,JMdtiTAHYgc,data/raw/audioset/audio/unbal_train/JMdtiTAHYgc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,K8KwgBniZrI,data/raw/audioset/audio/unbal_train/K8KwgBniZrI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,KK227gPpRn4,data/raw/audioset/audio/unbal_train/KK227gPpRn4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,L9_QOpRG8s8,data/raw/audioset/audio/unbal_train/L9_QOpRG8s8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Lbmcf9iAFLs,data/raw/audioset/audio/unbal_train/Lbmcf9iAFLs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Lgf99OrWOVM,data/raw/audioset/audio/unbal_train/Lgf99OrWOVM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,M-__IcMUXwc,data/raw/audioset/audio/unbal_train/M-__IcMUXwc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,MkF2nVQypFM,data/raw/audioset/audio/unbal_train/MkF2nVQypFM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,MwqoAOerbTo,data/raw/audioset/audio/unbal_train/MwqoAOerbTo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,N8lqrPSpZp4,data/raw/audioset/audio/unbal_train/N8lqrPSpZp4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,NoRnHNxxrdg,data/raw/audioset/audio/unbal_train/NoRnHNxxrdg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,O-Vi94U2Pog,data/raw/audioset/audio/unbal_train/O-Vi94U2Pog.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,P900eyYudeg,data/raw/audioset/audio/unbal_train/P900eyYudeg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,PpKpwTI1REQ,data/raw/audioset/audio/unbal_train/PpKpwTI1REQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,PqPT75UsMAw,data/raw/audioset/audio/unbal_train/PqPT75UsMAw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Q0LHcXcO6y8,data/raw/audioset/audio/unbal_train/Q0LHcXcO6y8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Q7p3GNmJ6pk,data/raw/audioset/audio/unbal_train/Q7p3GNmJ6pk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,QgdynMS14bk,data/raw/audioset/audio/unbal_train/QgdynMS14bk.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,QuKeDdS2pCQ,data/raw/audioset/audio/unbal_train/QuKeDdS2pCQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RCnG5T9PO-s,data/raw/audioset/audio/unbal_train/RCnG5T9PO-s.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RVpr28UDGPc,data/raw/audioset/audio/unbal_train/RVpr28UDGPc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RWFJUH_ZvGY,data/raw/audioset/audio/unbal_train/RWFJUH_ZvGY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RlILBQ2s9tM,data/raw/audioset/audio/unbal_train/RlILBQ2s9tM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,RzxOif-w7mE,data/raw/audioset/audio/unbal_train/RzxOif-w7mE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,S7X8VIkM3oU,data/raw/audioset/audio/unbal_train/S7X8VIkM3oU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Sb0N-XshN-c,data/raw/audioset/audio/unbal_train/Sb0N-XshN-c.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,TF8FKPoVKpY,data/raw/audioset/audio/unbal_train/TF8FKPoVKpY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,TQ9X6k3mLSA,data/raw/audioset/audio/unbal_train/TQ9X6k3mLSA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,TTgWshASL8Y,data/raw/audioset/audio/unbal_train/TTgWshASL8Y.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,TWcrbluuHeI,data/raw/audioset/audio/unbal_train/TWcrbluuHeI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,UgNXyPSpnKI,data/raw/audioset/audio/unbal_train/UgNXyPSpnKI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,UhrqWmzFf8A,data/raw/audioset/audio/unbal_train/UhrqWmzFf8A.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Ury37sbc0sE,data/raw/audioset/audio/unbal_train/Ury37sbc0sE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,VCAtaM_BFjU,data/raw/audioset/audio/unbal_train/VCAtaM_BFjU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Vafgccb1ubk,data/raw/audioset/audio/unbal_train/Vafgccb1ubk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,VlyJGHukNiM,data/raw/audioset/audio/unbal_train/VlyJGHukNiM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WP8aI1IXNCQ,data/raw/audioset/audio/unbal_train/WP8aI1IXNCQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WPXwLt0p4RY,data/raw/audioset/audio/unbal_train/WPXwLt0p4RY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WYXqjufDYXk,data/raw/audioset/audio/unbal_train/WYXqjufDYXk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,WmOE-cfIJe0,data/raw/audioset/audio/unbal_train/WmOE-cfIJe0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XFSTAPaIo2Q,data/raw/audioset/audio/unbal_train/XFSTAPaIo2Q.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XGiW7jvmasw,data/raw/audioset/audio/unbal_train/XGiW7jvmasw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XW-_53tH-LM,data/raw/audioset/audio/unbal_train/XW-_53tH-LM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,XfTNLigs1WE,data/raw/audioset/audio/unbal_train/XfTNLigs1WE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Xiu_VGdKi4o,data/raw/audioset/audio/unbal_train/Xiu_VGdKi4o.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,Y-3holRqM5s,data/raw/audioset/audio/unbal_train/Y-3holRqM5s.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,YJXgDVRM4cU,data/raw/audioset/audio/unbal_train/YJXgDVRM4cU.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,YMrykHRUY5k,data/raw/audioset/audio/unbal_train/YMrykHRUY5k.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ZGp5PWxzppk,data/raw/audioset/audio/unbal_train/ZGp5PWxzppk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ZJQeecOJUFs,data/raw/audioset/audio/unbal_train/ZJQeecOJUFs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_CZzm6jUxbo,data/raw/audioset/audio/unbal_train/_CZzm6jUxbo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_HDolAn2_us,data/raw/audioset/audio/unbal_train/_HDolAn2_us.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_KNIJQJ-CHA,data/raw/audioset/audio/unbal_train/_KNIJQJ-CHA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_XUEiBCub0k,data/raw/audioset/audio/unbal_train/_XUEiBCub0k.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_YoIeZgxdAI,data/raw/audioset/audio/unbal_train/_YoIeZgxdAI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_oiZ9F6EVtw,data/raw/audioset/audio/unbal_train/_oiZ9F6EVtw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,_zE7gPNd_PI,data/raw/audioset/audio/unbal_train/_zE7gPNd_PI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,a80NOII5rzY,data/raw/audioset/audio/unbal_train/a80NOII5rzY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,aFKWdAFZHtw,data/raw/audioset/audio/unbal_train/aFKWdAFZHtw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,aeEdZ2Pd7Mo,data/raw/audioset/audio/unbal_train/aeEdZ2Pd7Mo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,aq4AoJ0PlHI,data/raw/audioset/audio/unbal_train/aq4AoJ0PlHI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,b2o_IFW-9HQ,data/raw/audioset/audio/unbal_train/b2o_IFW-9HQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,bLe0AmKB8fY,data/raw/audioset/audio/unbal_train/bLe0AmKB8fY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,bRUUPDD_nSQ,data/raw/audioset/audio/unbal_train/bRUUPDD_nSQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,bm0xs7iYwo4,data/raw/audioset/audio/unbal_train/bm0xs7iYwo4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,c05Rw-i6UsY,data/raw/audioset/audio/unbal_train/c05Rw-i6UsY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,cOs7m-MNZKs,data/raw/audioset/audio/unbal_train/cOs7m-MNZKs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,cfeqBmEeo0k,data/raw/audioset/audio/unbal_train/cfeqBmEeo0k.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,d6Pa4mFUN74,data/raw/audioset/audio/unbal_train/d6Pa4mFUN74.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,dnPS2qd59sQ,data/raw/audioset/audio/unbal_train/dnPS2qd59sQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,dpasMtS8vbs,data/raw/audioset/audio/unbal_train/dpasMtS8vbs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,dqrLSbFzQe4,data/raw/audioset/audio/unbal_train/dqrLSbFzQe4.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,eSBGSSnnSYM,data/raw/audioset/audio/unbal_train/eSBGSSnnSYM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,eV7fOiTTYyA,data/raw/audioset/audio/unbal_train/eV7fOiTTYyA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,eeHuDFPLsfA,data/raw/audioset/audio/unbal_train/eeHuDFPLsfA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,fGxiFgR8wv0,data/raw/audioset/audio/unbal_train/fGxiFgR8wv0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,fP5ERbFK4BE,data/raw/audioset/audio/unbal_train/fP5ERbFK4BE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,g83lkWM3e4w,data/raw/audioset/audio/unbal_train/g83lkWM3e4w.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,hLdklwjNybI,data/raw/audioset/audio/unbal_train/hLdklwjNybI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,hjXNxmWySRY,data/raw/audioset/audio/unbal_train/hjXNxmWySRY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,hlG2-K5ZIkY,data/raw/audioset/audio/unbal_train/hlG2-K5ZIkY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,i7VpXVrrTPs,data/raw/audioset/audio/unbal_train/i7VpXVrrTPs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,iBdPjVc7T8E,data/raw/audioset/audio/unbal_train/iBdPjVc7T8E.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,iEPr3WdvTM0,data/raw/audioset/audio/unbal_train/iEPr3WdvTM0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,j2ZWCwZh9LQ,data/raw/audioset/audio/unbal_train/j2ZWCwZh9LQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,jWkDCko5YWs,data/raw/audioset/audio/unbal_train/jWkDCko5YWs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,kBEzujGRxHY,data/raw/audioset/audio/unbal_train/kBEzujGRxHY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,kN3RRRt4-m8,data/raw/audioset/audio/unbal_train/kN3RRRt4-m8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,kTFslgbhY6A,data/raw/audioset/audio/unbal_train/kTFslgbhY6A.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,l7ID38tqzEc,data/raw/audioset/audio/unbal_train/l7ID38tqzEc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,lOOvDYNQHPw,data/raw/audioset/audio/unbal_train/lOOvDYNQHPw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,l_RotMdBR1I,data/raw/audioset/audio/unbal_train/l_RotMdBR1I.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,lmfMlyR2JIQ,data/raw/audioset/audio/unbal_train/lmfMlyR2JIQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,mFUoPzYN4d8,data/raw/audioset/audio/unbal_train/mFUoPzYN4d8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,mOfTDGOGBpI,data/raw/audioset/audio/unbal_train/mOfTDGOGBpI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,mP0zSmVOMNE,data/raw/audioset/audio/unbal_train/mP0zSmVOMNE.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,mpAYvNw6VEw,data/raw/audioset/audio/unbal_train/mpAYvNw6VEw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,n0bxoidaVzs,data/raw/audioset/audio/unbal_train/n0bxoidaVzs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,n2u-4A9fY28,data/raw/audioset/audio/unbal_train/n2u-4A9fY28.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,nsxAMfzY_Wo,data/raw/audioset/audio/unbal_train/nsxAMfzY_Wo.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,oAjxgoYf404,data/raw/audioset/audio/unbal_train/oAjxgoYf404.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,oFcRyerYBfM,data/raw/audioset/audio/unbal_train/oFcRyerYBfM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ofDKJJpUhuY,data/raw/audioset/audio/unbal_train/ofDKJJpUhuY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ofmHsznIOIM,data/raw/audioset/audio/unbal_train/ofmHsznIOIM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,oqYcxhfcMzs,data/raw/audioset/audio/unbal_train/oqYcxhfcMzs.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,pNoFoH57fOg,data/raw/audioset/audio/unbal_train/pNoFoH57fOg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ppHgk1_3L8c,data/raw/audioset/audio/unbal_train/ppHgk1_3L8c.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,qASYAd94aDA,data/raw/audioset/audio/unbal_train/qASYAd94aDA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,qDCK7vo_MCM,data/raw/audioset/audio/unbal_train/qDCK7vo_MCM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,r-Dj_GA1y6o,data/raw/audioset/audio/unbal_train/r-Dj_GA1y6o.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,r4auqsn1UuA,data/raw/audioset/audio/unbal_train/r4auqsn1UuA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,rzAqETGwotg,data/raw/audioset/audio/unbal_train/rzAqETGwotg.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,sEbCzrXaWEI,data/raw/audioset/audio/unbal_train/sEbCzrXaWEI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,sFwVdxIREm0,data/raw/audioset/audio/unbal_train/sFwVdxIREm0.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,sSpETigWQtM,data/raw/audioset/audio/unbal_train/sSpETigWQtM.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,sTTnHqUPPuc,data/raw/audioset/audio/unbal_train/sTTnHqUPPuc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,sczUoWHz0S0,data/raw/audioset/audio/unbal_train/sczUoWHz0S0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,t4-6FzV58_o,data/raw/audioset/audio/unbal_train/t4-6FzV58_o.flac,train,,,audioset_strong,human_strong_label,,False,True,weak
+audioset,t6RDSREyeso,data/raw/audioset/audio/unbal_train/t6RDSREyeso.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tLgYuO-w638,data/raw/audioset/audio/unbal_train/tLgYuO-w638.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,tNr5TNpI_SY,data/raw/audioset/audio/unbal_train/tNr5TNpI_SY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,u3JjQ8O6Ji8,data/raw/audioset/audio/unbal_train/u3JjQ8O6Ji8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,uV0vxwc1vB8,data/raw/audioset/audio/unbal_train/uV0vxwc1vB8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,uaSz5vkabKc,data/raw/audioset/audio/unbal_train/uaSz5vkabKc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,vFhkzXiX5QA,data/raw/audioset/audio/unbal_train/vFhkzXiX5QA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,vL_ka82pK0U,data/raw/audioset/audio/unbal_train/vL_ka82pK0U.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,vQ481ea-DbI,data/raw/audioset/audio/unbal_train/vQ481ea-DbI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,wY1PqdWwesA,data/raw/audioset/audio/unbal_train/wY1PqdWwesA.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,wum-4N5x8fo,data/raw/audioset/audio/unbal_train/wum-4N5x8fo.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,x7uQPkzTWL0,data/raw/audioset/audio/unbal_train/x7uQPkzTWL0.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,xcFK51cBJN8,data/raw/audioset/audio/unbal_train/xcFK51cBJN8.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,xnwwsEEJvdk,data/raw/audioset/audio/unbal_train/xnwwsEEJvdk.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,yNNf4uTzPjQ,data/raw/audioset/audio/unbal_train/yNNf4uTzPjQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,yYuEK88yXqc,data/raw/audioset/audio/unbal_train/yYuEK88yXqc.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,ylADXwDnjwY,data/raw/audioset/audio/unbal_train/ylADXwDnjwY.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,yuMGXRd6h6U,data/raw/audioset/audio/unbal_train/yuMGXRd6h6U.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,zNvgZ5QPAFI,data/raw/audioset/audio/unbal_train/zNvgZ5QPAFI.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,zmEIzXrDprw,data/raw/audioset/audio/unbal_train/zmEIzXrDprw.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+audioset,zxRVXvTw0tQ,data/raw/audioset/audio/unbal_train/zxRVXvTw0tQ.flac,train,,,audioset_strong,human_strong_label,,False,True,strong
+fsd50k,100634,data/raw/fsd50k/FSD50K.dev_audio/100634.wav,drop,dootdootdoorsclosesubway.mp3,ding|subway,not_doorbell,transport,tags:subway,True,True,fsd_dropped
+fsd50k,87151,data/raw/fsd50k/FSD50K.dev_audio/87151.wav,drop,TwoToneDoorbell mine.wav,attempt|doorbell|first|tone|two,electronic_melody,melody,desc:ringtone,False,True,fsd_dropped
+fsd50k,273719,data/raw/fsd50k/FSD50K.dev_audio/273719.wav,drop,Impatient doorbell ringing,bell|ding|dong|door|doorbell|fast|impatient|ring,ringing_bell_electric,ringing,name:ringing,False,True,fsd_dropped
+fsd50k,151893,data/raw/fsd50k/FSD50K.dev_audio/151893.wav,drop,Doorbell ringing.aif,distant|doorbell|ringing,ringing_bell_electric,ringing,name:ringing,False,True,fsd_dropped
+fsd50k,93646,data/raw/fsd50k/FSD50K.dev_audio/93646.wav,drop,Airport Bingbong.wav,airport|airport-announcement|announcement|bells|bing-bong|bingbong|ding-dong|dingdong|mono|tones,not_doorbell,announcement,name:Airport,True,True,fsd_dropped
+freesound_harvest,564412,data/raw/freesound/flac/564412.flac,train,school bell.mp3,doorbell|guest|school|student,not_doorbell,school_bell,name:school,True,True,medium
+freesound_harvest,686354,data/raw/freesound/flac/686354.flac,train,Multiple Doorbell.mp3,Electronic|doorbell|two-tone,electronic_melody,melody,tags:Electronic,False,True,high
+freesound_harvest,795478,data/raw/freesound/flac/795478.flac,train,Door bell XY From living room,FR-AV2|Home-sounds|NT5|Tascam|XY|alarm|door-bell|doorbell|indoor|indoors|ring|ringtone|rode,electronic_melody,melody,tags:ringtone,False,True,high
+freesound_harvest,795477,data/raw/freesound/flac/795477.flac,train,"Door bell XY From living room (muffled, door in between closed)",FR-AV2|Home-sounds|NT5|Tascam|XY|alarm|door-bell|doorbell|indoor|indoors|ring|ringtone|rode,electronic_melody,melody,tags:ringtone,False,True,high
+freesound_harvest,756258,data/raw/freesound/flac/756258.flac,train,Old Fashioned Ringer Doorbell,Bell|Doorbell|Ringer|Ringing,mechanical_handbell,handbell,name:Old Fashioned,False,True,high
+freesound_harvest,521511,data/raw/freesound/flac/521511.flac,train,Electronic Door Bell.wav,bell|door-bell|doorbell|electronic-door-bell|greeting|house|synthesized,electronic_melody,melody,name:Electronic,False,True,high
+freesound_harvest,763650,data/raw/freesound/flac/763650.flac,train,I feel pretty tube bells,doorbell|producers|tubebell,chime_dingdong,chime,tags:doorbell,False,True,high
+freesound_harvest,788196,data/raw/freesound/flac/788196.flac,train,Dog Barking,barking|dog|doorbell,chime_dingdong,chime,tags:doorbell,False,True,high
+freesound_harvest,763649,data/raw/freesound/flac/763649.flac,train,I Feel Pretty Doorbell,bell|doorbell|producers,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,569254,data/raw/freesound/flac/569254.flac,train,Door Bell sound (synthetized),bell|close|closing|door|doorbell|doors|open|opening,not_doorbell,transport,tags:closing door,True,True,low
+freesound_harvest,223418,data/raw/freesound/flac/223418.flac,train,Sound Design - Doorbell,bell|chime|doorbell|processed|ring,ringing_bell_electric,ringing,tags:ring,False,True,high
+freesound_harvest,581259,data/raw/freesound/flac/581259.flac,train,3Klang_Siedle.mp3,bell|chime|doorbell,electronic_melody,melody,desc:3-tone,False,True,high
+freesound_harvest,203509,data/raw/freesound/flac/203509.flac,train,Bell.wav,bell|doorbell|waiter,chime_dingdong,chime,tags:doorbell,False,True,medium
+freesound_harvest,474946,data/raw/freesound/flac/474946.flac,train,Doorbell.wav,Doorbell|Korea|Sound,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,571674,data/raw/freesound/flac/571674.flac,train,Door Bell,bell|chime|door|doorbell|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,795479,data/raw/freesound/flac/795479.flac,train,Doorbell Close-up,FR-AV2|Home-sounds|NT5|Tascam|alarm|chime|door-bell|doorbell|indoor|indoors|ring|ringtone|rode,electronic_melody,melody,tags:ringtone,False,True,high
+freesound_harvest,617580,data/raw/freesound/flac/617580.flac,train,jingle.aif,bell|chime|doorbell|folktronica|glockenspiel|jingle|tubular,electronic_melody,melody,name:jingle,False,True,low
+freesound_harvest,344732,data/raw/freesound/flac/344732.flac,train,Canary doorbell,canary|doorbell|electric,chime_dingdong,chime,name:doorbell,False,True,high
+freesound_harvest,726467,data/raw/freesound/flac/726467.flac,train,doorbel,bell|door|doorbell|interval|melody,electronic_melody,melody,tags:melod,False,True,medium
+freesound_harvest,746286,data/raw/freesound/flac/746286.flac,train,Doorbell ^N Doorbell,chimes|deltanu|doorbell,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,758209,data/raw/freesound/flac/758209.flac,train,Doorbell,bell|ding|doorbell,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,841813,data/raw/freesound/flac/841813.flac,train,Doorbell,bell|bells|chime|door|doorbell,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,873304,data/raw/freesound/flac/873304.flac,train,Single Bell ring,bell|doorbell|house|servants|victorian,mechanical_handbell,handbell,tags:servants,False,True,medium
+freesound_harvest,555016,data/raw/freesound/flac/555016.flac,train,Doorbell,ding|dong|door|doorbell,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,560182,data/raw/freesound/flac/560182.flac,train,Doorbell.wav,alarm|alert|doorbell|house|ring,ringing_bell_electric,ringing,tags:ring,False,True,high
+freesound_harvest,724656,data/raw/freesound/flac/724656.flac,train,"Doorbell - 2:23:24, 12.02 PM",Doorbell|electronic|phone,electronic_melody,melody,tags:electronic,False,True,high
+freesound_harvest,673542,data/raw/freesound/flac/673542.flac,train,Doorbell Ring,doorbell|hallway|inside|ring,ringing_bell_electric,ringing,name:Ring,False,True,high
+freesound_harvest,834128,data/raw/freesound/flac/834128.flac,train,Doorbell,bell|chime|ding|door|doorbell|house|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,524316,data/raw/freesound/flac/524316.flac,train,doorbell3.mp3,bell|chime|door|doorbell|ring|ringing|rings,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,458868,data/raw/freesound/flac/458868.flac,train,Doorbell ring,alert|bell|buzzer|chime|doorbell|ring|ring-tone|ringer|ringing|ringtone|sound,buzzer,buzzer,tags:buzz,False,True,high
+freesound_harvest,827464,data/raw/freesound/flac/827464.flac,train,dingdong,ding|dong|doorbell,chime_dingdong,chime,name:dingdong,False,True,high
+freesound_harvest,709948,data/raw/freesound/flac/709948.flac,train,Doorbell,bell|chime|ding|dong|doorbell|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,879803,data/raw/freesound/flac/879803.flac,train,Westminster Doorbell Chime,attention|bell|chime|chisper|clock|door|doorbell|four-note|grandfather-clock|home|melody|quarter|sfx|signal|synthesized|tone|tubular|westminster,not_doorbell,clock,tags:clock,True,True,high
+freesound_harvest,575209,data/raw/freesound/flac/575209.flac,train,doorbell note 08.mp3,bell|ding|doorbell,ringing_bell_electric,ringing,desc:old doorbell,False,True,high
+freesound_harvest,665100,data/raw/freesound/flac/665100.flac,train,SHIPBELL.wav,bell|doorbell|ship,not_doorbell,church_ship,tags:ship,True,True,high
+freesound_harvest,786690,data/raw/freesound/flac/786690.flac,train,Doorbell from Inside of the House,Doorbell|bell|interior|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,879802,data/raw/freesound/flac/879802.flac,train,Doorbell Ding Dong,attention|bell|chime|chisper|ding-dong|dingdong|door|door-bell|doorbell|home|house|ring|sfx|signal|synthesized|tone|two-tone|visitor,electronic_melody,melody,tags:synth,False,True,high
+freesound_harvest,879804,data/raw/freesound/flac/879804.flac,train,Shop Door Chime,attention|bell|chime|chisper|customer|ding-dong|door|doorbell|electronic|entrance|entry|retail|sfx|shop|signal|store|synthesized|tone|two-tone,not_doorbell,shop_entrance,name:Shop,True,True,medium
+freesound_harvest,624599,data/raw/freesound/flac/624599.flac,train,Three-Note Doorbell or Notification,alert|chat|doorbell|message|notification|phone|ring,electronic_melody,melody,name:Three-Note,False,True,high
+freesound_harvest,581518,data/raw/freesound/flac/581518.flac,train,Loud doorbell,bell|chime|door|door-bell|doorbell|harsh|house|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,117186,data/raw/freesound/flac/117186.flac,train,futuristic_doorbell2020(kid'sdoor).wav,doorbell|greeting|synthesized,electronic_melody,melody,tags:synth,False,True,high
+freesound_harvest,169583,data/raw/freesound/flac/169583.flac,train,buzz machine,buzz|doorbell|electric|noise,buzzer,buzzer,name:buzz,False,True,medium
+freesound_harvest,196369,data/raw/freesound/flac/196369.flac,train,Doorbell Pull with Bell Store Bell.wav,Doorbell|Pull|Store,not_doorbell,shop_entrance,name:Store,True,True,high
+freesound_harvest,117187,data/raw/freesound/flac/117187.flac,train,futuristic_doorbell2020.wav,alarm|doorbell|greeting|non-traditional|synthesized,electronic_melody,melody,tags:synth,False,True,high
+freesound_harvest,117184,data/raw/freesound/flac/117184.flac,train,futuristic_doorbell2020(2nd).wav,alarms|bell|doorbell|greeting,chime_dingdong,chime,tags:doorbell,False,True,high
+freesound_harvest,43398,data/raw/freesound/flac/43398.flac,train,Doorbell Brunswick.aif,bouncing|doorbell|house|ring|sfx,electronic_melody,melody,desc:Electronic,False,True,high
+freesound_harvest,501697,data/raw/freesound/flac/501697.flac,train,mechanical doorbell 1950 01.wav,1650|50s|Edwardian|Victorian|ancient|antique|bell|chime|door|door-bell|doorbell|foley|mechanic|old|old-house|ring|ringer|ringing|sound-museum|twist,mechanical_handbell,handbell,name:mechanical,False,True,high
+freesound_harvest,804760,data/raw/freesound/flac/804760.flac,train,"BELLHand-Samsung Galaxy Smartphone, CU_Department Store Paging, Door Sample_Nicholas Judy_TDC",Phone-recording|department|department-store|doorbell|sample|store,not_doorbell,shop_entrance,name:Store,True,True,high
+freesound_harvest,49591,data/raw/freesound/flac/49591.flac,train,Doorbell Brunswick old batt.wav,bell|circuit|computer-game|crunch|doorbell|electronic|house|household|lofi|low-battery|low-bits|ring,electronic_melody,melody,tags:electronic,False,True,high
+freesound_harvest,813648,data/raw/freesound/flac/813648.flac,train,(UTAU) Short Laser Shot V2,UTAU|VB|beam|curt|derivative|doorbell|laser|laser-beam|laser-gun|modified|processed|sci-fi|shooting|short|sound-design|voice|voicebank|weapon,not_doorbell,not_a_bell,tags:voice,False,True,medium
+freesound_harvest,813626,data/raw/freesound/flac/813626.flac,train,(UTAU) Short Laser Shot V1,UTAU|VB|beam|curt|doorbell|laser|laser-beam|laser-gun|modified|processed|sci-fi|shooting|short|sound-design|voice|voicebank|weapon,not_doorbell,not_a_bell,tags:voice,False,True,medium
+freesound_harvest,117185,data/raw/freesound/flac/117185.flac,train,futuristic_doorbell2020(3rd).wav,alarm|bell|doorbell|greeting|synthesized,electronic_melody,melody,tags:synth,False,True,high
+freesound_harvest,506431,data/raw/freesound/flac/506431.flac,train,mechanical doorbell 1950 02.wav,1650|50s|Edwardian|Victorian|ancient|antique|bell|chime|door|door-bell|doorbell|foley|mechanic|old|old-house|ring|ringer|ringing|sound-museum|twist,mechanical_handbell,handbell,name:mechanical,False,True,high
+freesound_harvest,726858,data/raw/freesound/flac/726858.flac,train,Doorbell Chime in the key of C,C|Major|bell|bing|chime|ding|doorbell|glockenspiel|hit|low|tone,chime_dingdong,chime,name:Chime,False,True,high
+freesound_harvest,804731,data/raw/freesound/flac/804731.flac,train,"BELLDoor-Samsung Galaxy Smartphone_Doorbell, Single Ring_Nicholas Judy_TDC",Phone-recording|doorbell|house|interior|ring|single,not_doorbell,phone_name,name:Smartphone,True,True,high
+freesound_harvest,632227,data/raw/freesound/flac/632227.flac,train,"Convenience Store Door Chime (16bit, 44.1kHz, Mono)",beep|bell|bells|business|chime|convenience|corner|ding|dong|door|doorbell|doorchime|electric|enter|entry|exit|eye|liquor|mall|retail|ring|sensor|shop|store|strip|stripmall,not_doorbell,shop_entrance,name:Store,True,True,high
+freesound_harvest,678062,data/raw/freesound/flac/678062.flac,train,Harmonic guitar jingle,announcement|clean|commercial|doorbell|guitar|harmonic|jingle|notification|ringbell|sound,not_doorbell,announcement,tags:announce,True,True,low
+freesound_harvest,632226,data/raw/freesound/flac/632226.flac,train,"Convenience Store Door Chime (16bit, 44.1kHz, Stereo)",beep|bell|bells|business|chime|convenience|corner|ding|dong|door|doorbell|doorchime|electric|enter|entry|exit|eye|liquor|mall|retail|ring|sensor|shop|store|strip|stripmall,not_doorbell,shop_entrance,name:Store,True,True,high
+freesound_harvest,632225,data/raw/freesound/flac/632225.flac,train,"Convenience Store Door Chime (32bit, 48kHz, Stereo)",beep|bell|bells|business|chime|convenience|corner|ding|dong|door|doorbell|doorchime|electric|enter|entry|exit|eye|liquor|mall|retail|ring|sensor|shop|store|strip|stripmall,not_doorbell,shop_entrance,name:Store,True,True,high
+freesound_harvest,675866,data/raw/freesound/flac/675866.flac,train,S16-10 Door chime (Columbia Pictures).wav,35mm-Mag|BELLS|DOOR-BELL|Optical|Vintage,ringing_bell_electric,ringing,tags:Vintage,False,True,high
+freesound_harvest,533267,data/raw/freesound/flac/533267.flac,train,ConvenienceStoreRing.wav,Convenience-Store|Ding|Ding-Dong|Door-Bell|Door-Ding-Dong|Door-Ring|Ring|Store|Store-Bell|Store-Ding,not_doorbell,shop_entrance,tags:Store,True,True,high
+freesound_harvest,507050,data/raw/freesound/flac/507050.flac,train,ding dong.mp3,bell|ding|ding-dong|dong|door-bell,chime_dingdong,chime,name:ding,False,True,medium
+freesound_harvest,850177,data/raw/freesound/flac/850177.flac,train,notify3.wav,bell|chime|ding-dong|notification|ui,not_doorbell,alarm_misc,tags:notification,True,True,medium
+freesound_harvest,850176,data/raw/freesound/flac/850176.flac,train,notify2.wav,bell|chime|ding-dong|notification|ui,not_doorbell,alarm_misc,tags:notification,True,True,high
+freesound_harvest,850178,data/raw/freesound/flac/850178.flac,train,notify4.wav,bell|chime|ding-dong|notification|ui,not_doorbell,alarm_misc,tags:notification,True,True,high
+freesound_harvest,553301,data/raw/freesound/flac/553301.flac,train,New Recording 2 (1).m4a,beep|buckle|car|ding-dong|fasten|seatbelt|up,not_doorbell,aircraft,tags:seatbelt,True,True,medium
+freesound_harvest,494366,data/raw/freesound/flac/494366.flac,train,ma sonnette de vélo.mp3,Bicycle|bell|ding-dong,not_doorbell,bicycle,tags:Bicycle,True,True,medium
+freesound_harvest,816094,data/raw/freesound/flac/816094.flac,train,Future Door Bell,bell|door|future|house|sci-fi|sound-design,chime_dingdong,chime,name:Door Bell,False,True,high
+freesound_harvest,447985,data/raw/freesound/flac/447985.flac,train,S12_door-bell-repeatly.mp3,bell|door|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,325191,data/raw/freesound/flac/325191.flac,train,Office/Store Door Bell Jingle (on a string),alert|bell|door|enter|jingle|ring|sony-m10|sparkle|store,not_doorbell,shop_entrance,name:Store,True,True,low
+freesound_harvest,494565,data/raw/freesound/flac/494565.flac,train,Shop door bell.wav,Shop|bell|door|field-recording|foley|greengrocers|opening,not_doorbell,shop_entrance,name:Shop,True,True,low
+freesound_harvest,482096,data/raw/freesound/flac/482096.flac,train,Elevator_door.wav,bell|door|elevator|open|outside,not_doorbell,elevator,name:Elevator,True,True,low
+freesound_harvest,556710,data/raw/freesound/flac/556710.flac,train,Shop Bell,Bell|Shop|bright|door|glockenspiel|light|ring|ringing|soft,not_doorbell,shop_entrance,name:Shop,True,True,low
+freesound_harvest,157250,data/raw/freesound/flac/157250.flac,train,dingdong3.wav,bell|door|house,chime_dingdong,chime,desc:door bell,False,True,high
+freesound_harvest,157249,data/raw/freesound/flac/157249.flac,train,dingdong4.wav,bell|door|house,chime_dingdong,chime,desc:door bell,False,True,high
+freesound_harvest,443592,data/raw/freesound/flac/443592.flac,train,campanilla puerta.wav,bell|ding|door,chime_dingdong,chime,tags:ding,False,True,low
+freesound_harvest,569560,data/raw/freesound/flac/569560.flac,train,doorbellold.mp3,bell|dong|door|old,ringing_bell_electric,ringing,desc:Old Door bell,False,True,high
+freesound_harvest,155907,data/raw/freesound/flac/155907.flac,train,Doorsbell.wav,Bell|Door|UPF-CS12|entrance|home|house,chime_dingdong,chime,desc:Door bell,False,True,low
+freesound_harvest,157251,data/raw/freesound/flac/157251.flac,train,dingdong2.wav,bell|door|house,chime_dingdong,chime,desc:door bell,False,True,high
+freesound_harvest,724657,data/raw/freesound/flac/724657.flac,train,"Store Bell - 2:22:24, 4.53 PM",bell|door|field-recording|store,not_doorbell,shop_entrance,name:Store,True,True,low
+freesound_harvest,610096,data/raw/freesound/flac/610096.flac,train,Door_chime.wav,Door|bell|chime,chime_dingdong,chime,name:chime,False,True,high
+freesound_harvest,167620,data/raw/freesound/flac/167620.flac,train,Door Bell 01.aiff,alert|bell|door|doors,chime_dingdong,chime,name:Door Bell,False,True,high
+freesound_harvest,745668,data/raw/freesound/flac/745668.flac,train,BiLevel Cab Car cabin buzzer,alarm|alert|beep|bell|bilevel|buzzer|cab|car|coach|door|electric|electronic|intercom|ring|signal|synth|train,not_doorbell,transport,name:Car,True,True,low
+freesound_harvest,642955,data/raw/freesound/flac/642955.flac,train,doorbell.ogg,animal|bark|barking|barks|bell|dog|door|jingle|pet|ring|ringing|visit|watch-dog|woof,mechanical_handbell,handbell,desc:old-fashioned,False,True,low
+freesound_harvest,445104,data/raw/freesound/flac/445104.flac,train,"Ping, Customer.wav",Alarm|Bell|Bing|Cartoon|Customer|Door|Film|Game|Mobile|Notification|Phone|Ping|Shop|Store|Visit|alarm|bell|bing|cartoon|customer|door|film|game|mobile|notification|phone|ping|shop|store|visit,not_doorbell,shop_entrance,name:Customer,True,True,low
+freesound_harvest,459349,data/raw/freesound/flac/459349.flac,train,Elevator Ping 01,Bell|Bing|Ding|Door|Elevator|Film|Floor|Level|Lift|New|Office|Ping|Up|Visit|York|bell|bing|ding|door|elevator|film|floor|level|lift|new|office|ping|up|visit|york,not_doorbell,elevator,name:Elevator,True,True,low
+freesound_harvest,444918,data/raw/freesound/flac/444918.flac,train,Ping.wav,Alarm|Alert|Bell|Bing|Cartoon|Door|Film|Game|Mobile|Notification|Phone|Ping|Shop|Store|Visit|alarm|alert|bell|bing|cartoon|door|film|game|mobile|notification|phone|ping|shop|store|visit,not_doorbell,shop_entrance,tags:Shop,True,True,low
+freesound_harvest,445058,data/raw/freesound/flac/445058.flac,train,Ping Ping.wav,Alarm|Alert|Bell|Bing|Cartoon|Door|Film|Game|Mobile|Notification|Phone|Ping|Shop|Store|Visit|alarm|alert|bell|bing|cartoon|door|film|game|mobile|notification|phone|ping|shop|store|visit,not_doorbell,shop_entrance,tags:Shop,True,True,low
+freesound_harvest,514865,data/raw/freesound/flac/514865.flac,train,Elevator Ping 02,Bell|Bing|Ding|Door|Elevator|Film|Floor|Game|Level|Lift|Office|Ping|Transport|Up|Visit|bell|bing|ding|door|elevator|film|floor|game|level|lift|office|ping|transport|up|visit,not_doorbell,elevator,name:Elevator,True,True,low
+freesound_harvest,514864,data/raw/freesound/flac/514864.flac,train,Elevator Ping 03,Bell|Bing|Ding|Door|Elevator|Film|Floor|Game|Level|Lift|Office|Ping|Transport|Up|Visit|bell|bing|ding|door|elevator|film|floor|game|level|lift|office|ping|transport|up|visit,not_doorbell,elevator,name:Elevator,True,True,low
+freesound_harvest,844876,data/raw/freesound/flac/844876.flac,train,Old bell ringing indoors in London,bell|metal|ring|short|ting,ringing_bell_electric,ringing,name:ringing,False,True,low
+freesound_harvest,679996,data/raw/freesound/flac/679996.flac,train,Mirror Door Hard Taps,bell|clang|hit|metal|metallic|percussion,ringing_bell_electric,ringing,tags:clang,False,True,low
+freesound_harvest,609396,data/raw/freesound/flac/609396.flac,train,door chime kia.flac,beep|bell|car|chime|ding|door-chime|kia|tone,not_doorbell,transport,tags:car,True,True,medium
+freesound_harvest,686265,data/raw/freesound/flac/686265.flac,train,"Door chime bell (single) - old Ford, GM and others.mp3",GM-jeep|automobile|buzzer|chime-bell|daewoo-nexia|ford-mustang|open-door,buzzer,buzzer,tags:buzz,False,True,low
+freesound_harvest,416162,data/raw/freesound/flac/416162.flac,train,doorbell1.mp3,ambient|atmophere|field|recording|soundscape,unknown,no_rule,,False,True,high
+freesound_harvest,416163,data/raw/freesound/flac/416163.flac,train,doorbell.mp3,casa|home|recording,chime_dingdong,chime,name:doorbell,False,True,high
+freesound_harvest,479976,data/raw/freesound/flac/479976.flac,train,R04-23-Steady Horn Beep.wav,Horns|Optical|Transportation|Vintage,buzzer,buzzer,desc:buzz,False,True,low
+freesound_harvest,479991,data/raw/freesound/flac/479991.flac,train,R09-11-Door Bell.wav,Bells|Doorbells|Optical|Vintage,ringing_bell_electric,ringing,tags:Vintage,False,True,high
+freesound_harvest,249560,data/raw/freesound/flac/249560.flac,train,DoorBell.wav,8bit|arcade|videogame,electronic_melody,melody,desc:synth,False,True,high
+freesound_harvest,449084,data/raw/freesound/flac/449084.flac,train,Door bell sound.mp3,Door-bell-sound|Games|Games-where-you-have-to-enter-a-house|HELLO-NEIGHB0R-FANGAME|House,chime_dingdong,chime,name:Door bell,False,True,high
+freesound_harvest,212058,data/raw/freesound/flac/212058.flac,train,Door_bell.mp3,bell|close|closing|door|doors|gete|open|opening|ringing,not_doorbell,transport,tags:closing door,True,True,low
+freesound_harvest,72227,data/raw/freesound/flac/72227.flac,train,20090501.door.bell.02.wav,ambiance|andalusia|bell|chimes|countryside|field-recording|house|nature,chime_dingdong,chime,tags:chimes,False,True,low
+freesound_harvest,463334,data/raw/freesound/flac/463334.flac,train,Door Bell,bell|bell-set|bell-tone|bells|chime|ding|dong|ping|ring,ringing_bell_electric,ringing,tags:ring,False,True,high
+freesound_harvest,106275,data/raw/freesound/flac/106275.flac,train,door-bell_2_(sounds-AT-ermfilm_pl).wav,bell|doors,unknown,no_rule,,False,True,high
+freesound_harvest,106274,data/raw/freesound/flac/106274.flac,train,door-bell_1_(sounds-AT-ermfilm_pl).wav,bell|doors,unknown,no_rule,,False,True,high
+freesound_harvest,649135,data/raw/freesound/flac/649135.flac,train,mp_bark.wav,barking|dog|jack|russel,chime_dingdong,chime,desc:door bell,False,True,low
+freesound_harvest,879798,data/raw/freesound/flac/879798.flac,train,Wind Chimes,alert|ambience|app|bell|bells|calm|chime|chimes|chisper|dream|garden|metal|notification|phone|ring|sfx|synthesized|tinkle|tubes|ui|wind|wind-chimes|windchimes,not_doorbell,church_ship,name:Wind Chimes,True,True,low
+freesound_harvest,879806,data/raw/freesound/flac/879806.flac,train,Airplane Cabin Chime,aircraft|airplane|announcement|attention|bell|cabin|call|chime|chisper|ding|flight|intercom|plane|seatbelt|sfx|signal|synthesized|tone|two-tone,not_doorbell,aircraft,name:Airplane,True,True,low
+freesound_harvest,879801,data/raw/freesound/flac/879801.flac,train,Celesta Chime Descending,alert|app|arpeggio|bell|bells|cascade|celesta|chime|chimes|chisper|cute|descending|fairy|glockenspiel|magic|metal|notification|phone|ring|sfx|sparkle|synthesized|ui,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879797,data/raw/freesound/flac/879797.flac,train,Shine Chime,alert|app|bell|bells|bright|chime|chimes|chisper|glitter|magic|metal|notification|phone|reveal|ring|rising|sfx|shimmer|shine|sparkle|synthesized|twinkle|ui,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879791,data/raw/freesound/flac/879791.flac,train,Message Received Chime,alert|app|bell|chat|chime|chisper|ding|incoming|message|messenger|mobile|notification|phone|received|sfx|sms|soft|synthesized|text|ui,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879795,data/raw/freesound/flac/879795.flac,train,Gentle Reminder Chime,alert|app|calendar|calm|chime|chisper|event|gentle|message|mobile|notification|phone|reminder|repeat|sfx|soft|synthesized|timer|ui|vibraphone,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879793,data/raw/freesound/flac/879793.flac,train,New Email Chime,alert|app|arpeggio|bell|chime|chisper|desktop|electric-piano|email|inbox|incoming|mail|message|new-mail|notification|phone|rising|sfx|synthesized|ui,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879784,data/raw/freesound/flac/879784.flac,train,Notification Two-Tone Vibraphone,alert|app|chime|chisper|ding|interface|mallet|message|mobile|notification|notify|phone|ping|rising|sfx|synthesized|two-tone|ui|vibes|vibraphone|warm,not_doorbell,alarm_misc,name:Notification,True,True,low
+freesound_harvest,879783,data/raw/freesound/flac/879783.flac,train,Notification Ding,alert|app|bell|chime|chisper|clean|ding|glass|interface|message|mobile|notification|notify|phone|ping|positive|sfx|short|single|synthesized|ui,not_doorbell,alarm_misc,name:Notification,True,True,low
+freesound_harvest,879796,data/raw/freesound/flac/879796.flac,train,Bright Bell,alert|app|bell|bells|bright|chime|chimes|chisper|clear|ding|hall|metal|notification|phone|reverb|ring|sfx|shiny|single|strike|synthesized|ui,not_doorbell,alarm_misc,tags:notification,True,True,low
+freesound_harvest,879808,data/raw/freesound/flac/879808.flac,train,Service Bell Ding,attention|bell|bright|chime|chisper|counter|desk-bell|ding|hotel|kitchen|order|reception|ring|service-bell|sfx|signal|synthesized|tone,not_doorbell,shop_entrance,tags:reception,True,True,low
+freesound_harvest,879807,data/raw/freesound/flac/879807.flac,train,Elevator Ding,arrival|attention|bell|chime|chisper|ding|done|elevator|floor|lift|lobby|ring|sfx|signal|single|synthesized|timer|tone,not_doorbell,elevator,name:Elevator,True,True,low
+freesound_harvest,860214,data/raw/freesound/flac/860214.flac,train,ae86 trueno chime sound,ae86|initial|initiald|trueno,chime_dingdong,chime,name:chime,False,True,low
+freesound_harvest,54542,data/raw/freesound/flac/54542.flac,train,genchime.wav,chime|effect|generated|sound,not_doorbell,elevator,desc:elevator,True,True,low
+freesound_harvest,825720,data/raw/freesound/flac/825720.flac,train,Doorbell Synth,beep|bleep|blip|chirp|click|computer|electronic|game|gui|korg|microkorg|ringtone|sfx|synth|ui,electronic_melody,melody,name:Synth,False,True,high
+freesound_harvest,783758,data/raw/freesound/flac/783758.flac,train,Toronto Subway Door Chime,announcement|canada|chime|closing|door|doors|metro|station|subway|toronto|train|ttc,not_doorbell,transport,name:Subway,True,True,low
+freesound_harvest,690494,data/raw/freesound/flac/690494.flac,train,Budapest Metro chime,budapest|chime|door|doors|field-recording|hungary|metro|signal|subway|train,not_doorbell,transport,name:Metro,True,True,low
+freesound_harvest,720572,data/raw/freesound/flac/720572.flac,train,Old Toronto Subway Chime,announcement|chime|door|metro|subway|toronto|train|ttc,not_doorbell,transport,name:Subway,True,True,low
+freesound_harvest,845040,data/raw/freesound/flac/845040.flac,train,12 - F#5 739.33hz Chime,739hz|Airplane|Bus|Chime|F-Sharp|F-Sharp5|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|note|one-shot|oneshot|plane|seatbelt|signal|sine-wave|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845039,data/raw/freesound/flac/845039.flac,train,11 - F5 698.46 Chime,698hz|Airplane|Bus|Chime|F5|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|note|one-shot|oneshot|plane|seatbelt|signal|sine-wave|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845036,data/raw/freesound/flac/845036.flac,train,08 - D5 587.33hz Chime,587hz|Airplane|Bus|Chime|D5|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|one-shot|oneshot|plane|seatbelt|signal|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845030,data/raw/freesound/flac/845030.flac,train,02 - G#4 415.30hz Chime,415hz|Airplane|Bus|Chime|Fasten-seatbelt|G4|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|one-shot|oneshot|plane|seatbelt|signal|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845043,data/raw/freesound/flac/845043.flac,train,15 - A5 880hz Chime,880hz|A5|Airplane|Bus|Chime|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|note|one-shot|oneshot|plane|seatbelt|signal|sine-wave|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845042,data/raw/freesound/flac/845042.flac,train,14 - G#5 830.61hz Chime,831hz|Airplane|Bus|Chime|Fasten-seatbelt|G-Sharp5|G-sharp|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|note|one-shot|oneshot|plane|seatbelt|signal|sine-wave|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845044,data/raw/freesound/flac/845044.flac,train,16 - A#5 932.33hz Chime,932hz|A-Sharp5|A-sharp|Airplane|Bus|Chime|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|note|one-shot|oneshot|plane|seatbelt|signal|sine-wave|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,720562,data/raw/freesound/flac/720562.flac,train,Shanghai door chime,announcement|door|metro|shanghai|subway|train,not_doorbell,transport,tags:train,True,True,medium
+freesound_harvest,845032,data/raw/freesound/flac/845032.flac,train,04 - A#4 466.16hz Chime,466hz|A-Sharp|A-Sharp4|Airplane|Bus|Chime|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|one-shot|oneshot|plane|seatbelt|signal|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,845046,data/raw/freesound/flac/845046.flac,train,18 - C6 1046.5hz Chime,1046hz|Airplane|Bus|C6|Chime|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|beeping|ding|message|one-shot|oneshot|plane|seatbelt|signal|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,783756,data/raw/freesound/flac/783756.flac,train,Prague Metro Door Chime,announcement|closing|czech|czechoslovakia|door|doors|line|line-b|metro|prague|praha|station|subway|train,not_doorbell,transport,name:Metro,True,True,low
+freesound_harvest,845146,data/raw/freesound/flac/845146.flac,train,D# and F chime,Airplane|Bus|Chime|Fasten-seatbelt|Synthesized|Train|Transport|air-travel|aircraft|announcement|beep|ding|plane|seatbelt|signal|synthesize|tone|vehicle|warning,not_doorbell,aircraft,tags:Airplane,True,True,low
+freesound_harvest,783755,data/raw/freesound/flac/783755.flac,train,Montreal Metro Door Chime,announcement|canada|canadian|closing|door|doors|dou|metro|montreal|mtl|porte|quebec|station|subway|train,not_doorbell,transport,name:Metro,True,True,low
+freesound_harvest,720567,data/raw/freesound/flac/720567.flac,train,Shanghai metro chime,announcement|door|metro|shanghai|subway|train,not_doorbell,transport,name:metro,True,True,low
+freesound_harvest,720565,data/raw/freesound/flac/720565.flac,train,GO Transit Station PA chime,announcement|canada|chime|commuter|go|platform|railroad|railway|station|toronto|train|transit,not_doorbell,transport,name:Station,True,True,low
+freesound_harvest,619423,data/raw/freesound/flac/619423.flac,train,Quinn_Gayle_004_doorunlock_.wav,beeping|chiming|door,chime_dingdong,chime,desc:chimes,False,True,low
+freesound_harvest,838226,data/raw/freesound/flac/838226.flac,train,tram20,Tram|city|urban,not_doorbell,transport,tags:Tram,True,True,low
+freesound_harvest,838214,data/raw/freesound/flac/838214.flac,train,tram1,Tram|city|urban,not_doorbell,transport,tags:Tram,True,True,low
+freesound_harvest,838203,data/raw/freesound/flac/838203.flac,train,Tram Sound,15|Pro|Tram|city|iPhone|light|mics|rain,not_doorbell,transport,name:Tram,True,True,low
+freesound_harvest,668999,data/raw/freesound/flac/668999.flac,train,high ringing low humming.wav,bowl|cast|chime|clang|fantasy|humming|iron|metal|ringing|scifi|singing|tonal|vibrations,not_doorbell,not_a_bell,tags:singing,False,True,low
+freesound_harvest,17904,data/raw/freesound/flac/17904.flac,train,CHIME_16.WAV,1|chime|door,chime_dingdong,chime,name:CHIME,False,True,low
+freesound_harvest,17905,data/raw/freesound/flac/17905.flac,train,EMIHC_15.WAV,1|chime|door|reversed,chime_dingdong,chime,tags:chime,False,True,low
+freesound_harvest,212114,data/raw/freesound/flac/212114.flac,train,door_chime.mp3,chime|close|closing|door|door-chime|gate|open|opening,not_doorbell,transport,tags:closing door,True,True,low
+freesound_harvest,200290,data/raw/freesound/flac/200290.flac,train,Italian antique doorbell ringing.wav,home|jobs|office|ships,ringing_bell_electric,ringing,name:ringing,False,True,low
+freesound_harvest,438243,data/raw/freesound/flac/438243.flac,train,G20-28-Quiet Telephone Ring.wav,Bells|Optical|Rings|Telephone|Vintage,not_doorbell,phone_name,name:Telephone,True,True,low
+freesound_harvest,438245,data/raw/freesound/flac/438245.flac,train,G20-30-Bells and Buzzer.wav,Bells|Chimes|Optical|Vintage,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,438230,data/raw/freesound/flac/438230.flac,train,G20-15-Buzzer Bell.wav,Bells|Chimes|Optical|Vintage,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,698898,data/raw/freesound/flac/698898.flac,train,interphone_ring_A,bell|interphone|ring,ringing_bell_electric,ringing,name:ring,False,True,low
+freesound_harvest,333693,data/raw/freesound/flac/333693.flac,train,Thin bell ding 4,bell|chime|ding|dong|short,chime_dingdong,chime,name:ding,False,True,medium
+freesound_harvest,333696,data/raw/freesound/flac/333696.flac,train,Thin bell ding 1,bell|chime|ding|dong|short,chime_dingdong,chime,name:ding,False,True,medium
+freesound_harvest,333695,data/raw/freesound/flac/333695.flac,train,Thin bell ding 2,bell|chime|ding|dong|short,chime_dingdong,chime,name:ding,False,True,medium
+freesound_harvest,333694,data/raw/freesound/flac/333694.flac,train,Thin bell ding 3,bell|chime|ding|dong|short,chime_dingdong,chime,name:ding,False,True,medium
+freesound_harvest,439447,data/raw/freesound/flac/439447.flac,train,202D293D4D9FA1EC2D97D5.wav,bell|dang|ding|dong|ring|school,not_doorbell,school_bell,tags:school,True,True,high
+freesound_harvest,124752,data/raw/freesound/flac/124752.flac,train,mono_bell_-8_F#_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124751,data/raw/freesound/flac/124751.flac,train,mono_bell_-7_G_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124750,data/raw/freesound/flac/124750.flac,train,mono_bell_-6_G#_6sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124749,data/raw/freesound/flac/124749.flac,train,mono_bell_-6_G#_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124748,data/raw/freesound/flac/124748.flac,train,mono_bell_-5_A_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124747,data/raw/freesound/flac/124747.flac,train,mono_bell_-4_A#_18sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124746,data/raw/freesound/flac/124746.flac,train,mono_bell_-3_B_24sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124744,data/raw/freesound/flac/124744.flac,train,mono_bell_-1_C#_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124742,data/raw/freesound/flac/124742.flac,train,mono_bell_-11_D#_18sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124741,data/raw/freesound/flac/124741.flac,train,mono_bell_-10_E_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,791483,data/raw/freesound/flac/791483.flac,train,Bell 06 OS,acoustic|bell|bing|cloche|clochette|clong|ding|dong|hollow-ish|medium-pitch|metal|metallic|one-shot|oneshot|percussion|ringing,electronic_melody,melody,desc:jingle,False,True,medium
+freesound_harvest,124745,data/raw/freesound/flac/124745.flac,train,mono_bell_-2_C_18sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124743,data/raw/freesound/flac/124743.flac,train,mono_bell_-12_D8_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,124754,data/raw/freesound/flac/124754.flac,train,mono_bell_-9_F_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,562975,data/raw/freesound/flac/562975.flac,train,Serene ding ding.wav,bell|ding|dong|ring,ringing_bell_electric,ringing,tags:ring,False,True,medium
+freesound_harvest,124755,data/raw/freesound/flac/124755.flac,train,mono_bell_0_D_16sec.wav,bell|bell-set|bell-tone|bells|bong|ding|dong|ping,chime_dingdong,chime,tags:ding,False,True,high
+freesound_harvest,439444,data/raw/freesound/flac/439444.flac,train,딩동댕 상향 2번.wav,bell|dang|ding|dong|ring|school,not_doorbell,school_bell,tags:school,True,True,high
+freesound_harvest,581312,data/raw/freesound/flac/581312.flac,train,Bell Ding Dong (Out of tune - electric tension),bell|chime|church-bell|ding|dong|electric|out-of-tune|sinister|tension,not_doorbell,church_ship,tags:church,True,True,medium
+freesound_harvest,867760,data/raw/freesound/flac/867760.flac,train,bells_1,bell|bells|ding|dong|game|ring,ringing_bell_electric,ringing,tags:ring,False,True,medium
+freesound_harvest,595492,data/raw/freesound/flac/595492.flac,train,OWI_Bell Ring Deep.wav,OWI|bell|bells|cathedral|chime|church|church-bell|ding|dong|gong|ring|ringing,not_doorbell,church_ship,tags:church,True,True,medium
+freesound_harvest,442174,data/raw/freesound/flac/442174.flac,train,Bell.m4a,Big|bell|chime|ding|dong|gong|hourly|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,628641,data/raw/freesound/flac/628641.flac,train,Three Short Bell Rings,bell|bowl|chime|clanging|ding|dong|gong|meditation|metal|percussion|ring|ringing|singing-bowl|tibetan,not_doorbell,not_a_bell,tags:singing,False,True,high
+freesound_harvest,591446,data/raw/freesound/flac/591446.flac,train,bell.mp3,bell|chime|ding|dong|effect|elevator|notice|pleasant,not_doorbell,elevator,tags:elevator,True,True,medium
+freesound_harvest,867761,data/raw/freesound/flac/867761.flac,train,bells_2,bell|bell-set|bell-tone|bells|ding|dong|ring,ringing_bell_electric,ringing,tags:ring,False,True,medium
+freesound_harvest,744112,data/raw/freesound/flac/744112.flac,train,bell from towers' church,bell|ding|dong|medium|metal|ring|tower,not_doorbell,church_ship,name:church,True,True,low
+freesound_harvest,543680,data/raw/freesound/flac/543680.flac,train,BELLS - 3,bell|bells|bird|birds|church|church-bell|clock|ding|dong|ring|ringing|south-of-france,not_doorbell,clock,tags:clock,True,True,low
+freesound_harvest,265012,data/raw/freesound/flac/265012.flac,train,toaster oven ding.wav,alarm|bell|chime|clock|ding|dong|ring|ringing|short|timer,not_doorbell,clock,tags:clock,True,True,medium
+freesound_harvest,747200,data/raw/freesound/flac/747200.flac,train,ding-dong-beep-sound-small-speaker,bell|chime|ding|dong|electric|ring,ringing_bell_electric,ringing,tags:ring,False,True,medium
+freesound_harvest,562188,data/raw/freesound/flac/562188.flac,train,snd_elevator_power_down.wav,bell|chime|ding|dong|elevator|ping|ring,not_doorbell,elevator,name:elevator,True,True,high
+freesound_harvest,693580,data/raw/freesound/flac/693580.flac,train,ding-2.mp3,bell|bell-tone|ding|dong|effect|glass|ping|pitch|prop|ring,not_doorbell,not_a_bell,tags:glass,False,True,medium
+freesound_harvest,693579,data/raw/freesound/flac/693579.flac,train,ding-1.mp3,bell|bell-tone|ding|dong|effect|glass|ping|pitch|prop|ring,not_doorbell,not_a_bell,tags:glass,False,True,medium
+freesound_harvest,700979,data/raw/freesound/flac/700979.flac,train,Choirchime G#4,G-sharp-note|bell|chime|ding|dong|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700977,data/raw/freesound/flac/700977.flac,train,Choirchime F#4,F-sharp-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700974,data/raw/freesound/flac/700974.flac,train,Choirchime D#4,D-sharp-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700972,data/raw/freesound/flac/700972.flac,train,Choirchime C#4,C-sharp-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700971,data/raw/freesound/flac/700971.flac,train,Choirchime B4,B-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,high
+freesound_harvest,700970,data/raw/freesound/flac/700970.flac,train,Choirchime A4,A-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700969,data/raw/freesound/flac/700969.flac,train,Choirchime A#4,A-sharp-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,468633,data/raw/freesound/flac/468633.flac,train,019_Campana2.wav,bell|ding|dong,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,700975,data/raw/freesound/flac/700975.flac,train,Choirchime D4,D-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700978,data/raw/freesound/flac/700978.flac,train,Choirchime F4,F-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700976,data/raw/freesound/flac/700976.flac,train,Choirchime E4,E-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,685424,data/raw/freesound/flac/685424.flac,train,gong 8w.wav,Asia|Buddhism|Satan|atmosphere|bass|bell|bells|bong|calmness|chime|church-bell|clang|clanging|ding|dong|effect|fake|gong|metal|metallic|monastery|percussion|plate|ring|ringing|soothing|temple,not_doorbell,church_ship,tags:church,True,True,low
+freesound_harvest,700980,data/raw/freesound/flac/700980.flac,train,Choirchime G4,G-note|bell|chime|ding|dong|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,700973,data/raw/freesound/flac/700973.flac,train,Choirchime C4,C-note|bell|chime|ding|dong|ring|ringing,ringing_bell_electric,ringing,tags:ringing,False,True,medium
+freesound_harvest,462929,data/raw/freesound/flac/462929.flac,train,Cuckoo Clock Ticking.aif,10|Germany|Tick|bell|bells|cathedral|chime|chimes|church|church-bell|clanging|clock|cuckoo|ding|dong|grandfather|grandfather-clock|mechanic|old|pendulum|ring|ringing|tac|tic|ticking|ticks|time|wall-clock,not_doorbell,clock,name:Clock,True,True,medium
+freesound_harvest,795707,data/raw/freesound/flac/795707.flac,train,Flicking a glass bowl,bell|bowl|ding|dong|glass|ping|pong|ring,not_doorbell,not_a_bell,name:glass,False,True,high
+freesound_harvest,571513,data/raw/freesound/flac/571513.flac,train,Soft-Notifications - Bell - Ding-Dong.mp3,Bell|Notification|SFX|Soft|UI|ding,not_doorbell,alarm_misc,tags:Notification,True,True,medium
+freesound_harvest,645822,data/raw/freesound/flac/645822.flac,train,Bibia 80 mm two-tone bicycle bell,bell|bike|cycle,not_doorbell,bicycle,name:bicycle,True,True,low
+freesound_harvest,499734,data/raw/freesound/flac/499734.flac,train,Medieval Ding Dong3.wav,Carol|Christmas|Early|Music|Renaissance,electronic_melody,melody,desc:song,False,True,low
+freesound_harvest,196107,data/raw/freesound/flac/196107.flac,train,Bell ,bell|ding|dong,chime_dingdong,chime,tags:ding,False,True,medium
+freesound_harvest,681425,data/raw/freesound/flac/681425.flac,train,algerian bells.wav,algerian|bell|bells|campanology|carillon|chime|chimes|clanging|ding|dong|jingle|magical|ring|ringing|sleigh,not_doorbell,church_ship,tags:sleigh,True,True,low
+freesound_harvest,681427,data/raw/freesound/flac/681427.flac,train,afghanistan bells.wav,afghanistan|bell|bells|campanology|carillon|chime|chimes|clanging|ding|dong|jingle|magical|ring|ringing|sleigh,not_doorbell,church_ship,tags:sleigh,True,True,low
+freesound_harvest,681426,data/raw/freesound/flac/681426.flac,train,tunisia bells.wav,bell|bells|campanology|carillon|chime|chimes|clanging|ding|dong|jingle|magical|ring|ringing|sleigh|tunisia,not_doorbell,church_ship,tags:sleigh,True,True,low
+freesound_harvest,681428,data/raw/freesound/flac/681428.flac,train,Thailand bells.wav,Thailand|bell|bells|campanology|carillon|chime|chimes|clanging|ding|dong|jingle|magical|ring|ringing|sleigh|thailand,not_doorbell,church_ship,tags:sleigh,True,True,low
+freesound_harvest,848916,data/raw/freesound/flac/848916.flac,train,250704_160707_EXP19_Synthetic_bell_texture,Bang|FX|SFX|atmosphere|bell|cinematic|crystal|ding|dong|drum|eerie|experiment|experimental|gong|noise|odd|percussive|ringing|sci-fi|sound-effect|spooky|stretch|stretched|suspense|synthetic|texture|weird,not_doorbell,not_a_bell,tags:drum,False,True,medium
+freesound_harvest,641443,data/raw/freesound/flac/641443.flac,train,Steel Cow Bell - Hand Struck.wav,banging|bell|bell-set|bell-tone|bells|bong|chime|chiming|church|clang|clanging|cowbell|ding|dong|gong|hit|iron|locomotive|metal|metallic|percussion|ping|ring|ringing|steel|ting|tubular,not_doorbell,church_ship,name:Cow Bell,True,True,high
+freesound_harvest,681429,data/raw/freesound/flac/681429.flac,train,ensemble of asian bells.wav,asian|bell|bells|campanology|carillon|chime|chimes|clanging|ding|dong|ensemble|jingle|magical|ring|ringing|sleigh,not_doorbell,church_ship,tags:sleigh,True,True,low
+freesound_harvest,330906,data/raw/freesound/flac/330906.flac,train,Impact Bell Doppler.wav,bell|bell-set|bell-tone|bong|ding|dong|doppler|hit|impact|ping|ring|shift|swipe|tone|water,ringing_bell_electric,ringing,tags:ring,False,True,medium
+freesound_harvest,641444,data/raw/freesound/flac/641444.flac,train,Steel Cow Bell 2 - Contact Mic.wav,banging|bell|bell-set|bell-tone|bells|bong|chime|chiming|church|clang|clanging|clanking|cowbell|ding|dong|gong|hit|iron|locomotive|metal|metallic|percussion|ping|ring|ringing|steel|ting|tubular,not_doorbell,church_ship,name:Cow Bell,True,True,high
+freesound_harvest,330907,data/raw/freesound/flac/330907.flac,train,Bell Water Doppler.wav,bell|bell-set|bell-tone|bong|ding|dong|doppler|hit|impact|ping|ring|shift|swipe|tone|water,ringing_bell_electric,ringing,tags:ring,False,True,low
+freesound_harvest,638638,data/raw/freesound/flac/638638.flac,train,Ding.wav,bell|bing|chime|clang|ding|dinging|dong|gong|ping|pottery|ring|ringing|sound,not_doorbell,ding_generic,name:Ding,True,True,low
+freesound_harvest,591610,data/raw/freesound/flac/591610.flac,train,"Church Of Ilovik, Morning, 6x",bell|bells|cathedral|church|church-bell|clock|dawn|ding|dong|morning,not_doorbell,clock,tags:clock,True,True,low
+freesound_harvest,75321,data/raw/freesound/flac/75321.flac,train,wuc_bell_high_and_low.wav,bell|clock|high-pitched|wind-up|wind-up-clock,not_doorbell,clock,tags:clock,True,True,low
+freesound_harvest,442074,data/raw/freesound/flac/442074.flac,train,Ding-Dong suave parte 2.mp3,bell|bells|bong|ding|gond|gongo,chime_dingdong,chime,name:Ding,False,True,medium
+freesound_harvest,442077,data/raw/freesound/flac/442077.flac,train,Ding-Dong alta parte 2.mp3,bell|bells|bong|ding|gond|gongo,chime_dingdong,chime,name:Ding,False,True,medium
+freesound_harvest,442075,data/raw/freesound/flac/442075.flac,train,Ding-Dong metrico parte 2.mp3,bell|bells|bong|ding|gond|gongo,chime_dingdong,chime,name:Ding,False,True,medium
+freesound_harvest,442076,data/raw/freesound/flac/442076.flac,train,Ding-Dong media parte 2.mp3,bell|bells|bong|ding|gond|gongo,chime_dingdong,chime,name:Ding,False,True,medium
+freesound_harvest,562009,data/raw/freesound/flac/562009.flac,train,"Metalic hit, ring, bell, drinkbottle, hit_96Khz_Mono_ZoomH4n_NT5-003.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,562011,data/raw/freesound/flac/562011.flac,train,"Metalic hit, ring, bell, drinkbottle, hit_96Khz_Mono_ZoomH4n_NT5-007.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,562012,data/raw/freesound/flac/562012.flac,train,"Metalic hit, ring, bell, drinkbottle, multiple hits_96Khz_Mono_ZoomH4n_NT5.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,562008,data/raw/freesound/flac/562008.flac,train,"Metalic hit, ring, bell, drinkbottle, hit_96Khz_Mono_ZoomH4n_NT5-001.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,562010,data/raw/freesound/flac/562010.flac,train,"Metalic hit, ring, bell, drinkbottle, hit_96Khz_Mono_ZoomH4n_NT5-005.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,562013,data/raw/freesound/flac/562013.flac,train,"Metalic hit, ring, bell, drinkbottle, scrape_96Khz_Mono_ZoomH4n_NT5-002.wav",Metalic|bottle|ding|dong|drink|hit|metal|tink,ringing_bell_electric,ringing,name:ring,False,True,medium
+freesound_harvest,441904,data/raw/freesound/flac/441904.flac,train,Ding-Dong alta.mp3,Bell|Bong|Gong|Ring,ringing_bell_electric,ringing,tags:Ring,False,True,medium
+freesound_harvest,441903,data/raw/freesound/flac/441903.flac,train,Ding-Dong media.mp3,Bell|Bong|Gong|Ring,ringing_bell_electric,ringing,tags:Ring,False,True,high
+freesound_harvest,441902,data/raw/freesound/flac/441902.flac,train,Ding-Dong metrico.mp3,Bell|Bong|Gong|Ring,ringing_bell_electric,ringing,tags:Ring,False,True,medium
+freesound_harvest,441901,data/raw/freesound/flac/441901.flac,train,Ding-Dong suave.mp3,Bell|Bong|Gong|Ring,ringing_bell_electric,ringing,tags:Ring,False,True,medium
+freesound_harvest,569557,data/raw/freesound/flac/569557.flac,train,DoorbellMP3.mp3,door|hinge|squeak,chime_dingdong,chime,desc:Doorbell,False,True,low
+freesound_harvest,438249,data/raw/freesound/flac/438249.flac,train,G20-34-Warning Buzzer.wav,Bells|Buzzers|Optical|Vintage,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,438251,data/raw/freesound/flac/438251.flac,train,G20-36-Short Buzz.wav,Bells|Buzzers|Optical|Vintage,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,479992,data/raw/freesound/flac/479992.flac,train,R09-13-Apartment Buzzer.wav,Bells|Doorbells|Optical|Vintage,buzzer,buzzer,name:Buzz,False,True,high
+freesound_harvest,708640,data/raw/freesound/flac/708640.flac,train,doorbell-cat-miau-made-with-Voicemod-technology,Bell|Cat|Maow,chime_dingdong,chime,name:doorbell,False,True,high
+freesound_harvest,666783,data/raw/freesound/flac/666783.flac,train,"The Xcited Doorbell, The Last Dance",4-4|MrJimX|Sonnette|beat|bump|bumper|drums|hit|kick|loop|rave|techno|uptempo,chime_dingdong,chime,name:Doorbell,False,True,low
+freesound_harvest,367989,data/raw/freesound/flac/367989.flac,train,Doorbell Alert.wav,8-bit|alert|asset|video-game,chime_dingdong,chime,name:Doorbell,False,True,high
+freesound_harvest,666789,data/raw/freesound/flac/666789.flac,train,No Heart Failure Since Robot,4-4|Dance|Effect|Electro|Elements|FX|House|MrJimX|Rave|Riser|Techno|Trance|Whoosh|bump|effect,chime_dingdong,chime,desc:doorbell,False,True,low
+freesound_harvest,466023,data/raw/freesound/flac/466023.flac,train,ship horn,foley|homemade|horn|sea|ship|ships|water,not_doorbell,church_ship,name:ship,True,True,low
+freesound_harvest,52002,data/raw/freesound/flac/52002.flac,train,buzzer_feeback.aif,buzzer|door|feedback,buzzer,buzzer,name:buzz,False,True,low
+freesound_harvest,315927,data/raw/freesound/flac/315927.flac,train,intercom out.aiff,descending|intercom|tone|tones|two,buzzer,buzzer,name:intercom,False,True,low
+freesound_harvest,315941,data/raw/freesound/flac/315941.flac,train,intercom in.aiff,3|ascending|intercom|three|tone|tones,buzzer,buzzer,name:intercom,False,True,low
+freesound_harvest,344504,data/raw/freesound/flac/344504.flac,train,intercom01.wav,8bit|intercom|videogame,not_doorbell,alarm_misc,tags:videogame,True,True,low
+freesound_harvest,390197,data/raw/freesound/flac/390197.flac,train,"intercom, ringing, dial, beep.wav",door|intercom|ringing,buzzer,buzzer,name:intercom,False,True,low
+freesound_harvest,390196,data/raw/freesound/flac/390196.flac,train,"intercom, door, unlocked, beeps",door|intercom|unlocking,buzzer,buzzer,name:intercom,False,True,low
+freesound_harvest,575220,data/raw/freesound/flac/575220.flac,train,intercom beeps 08.wav,beep|electronic|intercom,buzzer,buzzer,name:intercom,False,True,low
+freesound_harvest,725114,data/raw/freesound/flac/725114.flac,train,landline phone 4 / video intercom,alert|cell|cell-phone|communication|digital|electronic|intercom|phone|ring|ring-alert|ring-tone|ringing|signal|sound|technology|telecommunication|telephone|tone,not_doorbell,phone_name,name:phone,True,True,low
+freesound_harvest,787639,data/raw/freesound/flac/787639.flac,train,Security clearance required,Ai|Announcer|Security|address|attention|automation|clearance|command|computer|cyborg|electronic|game|intercom|interface|machine|message|public|required|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787634,data/raw/freesound/flac/787634.flac,train,Radiation warning,Ai|Announcer|Radiation|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787630,data/raw/freesound/flac/787630.flac,train,Lockdown initiated,Ai|Announcer|Lockdown|address|attention|automation|command|computer|cyborg|electronic|game|initiated|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787628,data/raw/freesound/flac/787628.flac,train,Gravity failure,Ai|Announcer|Gravity|address|attention|automation|command|computer|cyborg|electronic|failure|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787627,data/raw/freesound/flac/787627.flac,train,Fuel levels low,Ai|Announcer|Fuel|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|levels|low|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787622,data/raw/freesound/flac/787622.flac,train,Containment failure,Ai|Announcer|Containment|address|automation|command|computer|cyborg|electronic|failure|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787620,data/raw/freesound/flac/787620.flac,train,"Breach detected, lockdown initiated",Ai|Announcer|address|automation|command|computer|cyborg|electronic|game|initiated|intercom|interface|lockdown|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787633,data/raw/freesound/flac/787633.flac,train,Power low,Ai|Announcer|Power|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|low|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787619,data/raw/freesound/flac/787619.flac,train,Attention-system malfunction,Ai|Announcer|address|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|malfunction|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787618,data/raw/freesound/flac/787618.flac,train,"Attention-low oxygen levels,oxygen mask required",Ai|Announcer|Attention|address|automation|command|computer|cyborg|electronic|game|intercom|interface|levels|machine|message|oxygen|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787644,data/raw/freesound/flac/787644.flac,train,Unauthorized entry detected,Ai|Announcer|Unauthorized|address|attention|automation|command|computer|cyborg|detected|electronic|entry|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787648,data/raw/freesound/flac/787648.flac,train,Warning-Unauthorized access detected,Ai|Announcer|Unauthorized|access|address|attention|automation|command|computer|cyborg|detected|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787652,data/raw/freesound/flac/787652.flac,train,Switches_Mechanical_Dictophone_Recording_Switch,dictophone|dieselpunk|intercom|mechanical|recording|switch|trigger,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,787625,data/raw/freesound/flac/787625.flac,train,Evacuate immediately,Ai|Announcer|Evacuate|address|automation|command|computer|cyborg|electronic|game|immediately|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787643,data/raw/freesound/flac/787643.flac,train,System offline,Ai|Announcer|System|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|offline|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787647,data/raw/freesound/flac/787647.flac,train,Warning-Engine malfunction,Ai|Announcer|Engine|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|malfunction|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787646,data/raw/freesound/flac/787646.flac,train,Warning- Critical system failure imminent,Ai|Announcer|Critical|address|attention|automation|command|computer|cyborg|electronic|failure|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787640,data/raw/freesound/flac/787640.flac,train,Shields at 50 percent,50|Ai|Announcer|Shields|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|percent|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787632,data/raw/freesound/flac/787632.flac,train,Oxygen levels critical,Ai|Announcer|Oxygen|address|attention|automation|command|computer|critical|cyborg|electronic|game|intercom|interface|levels|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787631,data/raw/freesound/flac/787631.flac,train,Overload detected,Ai|Announcer|Overload|address|attention|automation|command|computer|cyborg|detected|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787641,data/raw/freesound/flac/787641.flac,train,Shields down,Ai|Announcer|Shields|address|attention|automation|command|computer|cyborg|down|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,273724,data/raw/freesound/flac/273724.flac,train,Genòfon_Comunicació _Mina.wav,genofon|genophone|intercom|intercomunicador|mina|mine,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,787649,data/raw/freesound/flac/787649.flac,train,Caution high radiation levels detected,Ai|Announcer|address|attention|automation|command|computer|cyborg|detected|electronic|game|high|intercom|interface|levels|machine|message|public|radiation|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787635,data/raw/freesound/flac/787635.flac,train,Rebooting systems,Ai|Announcer|Rebooting|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|systems|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787642,data/raw/freesound/flac/787642.flac,train,Signal lost,Ai|Announcer|Signal|address|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|lost|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787637,data/raw/freesound/flac/787637.flac,train,Restricted area,Ai|Announcer|Restricted|address|area|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787638,data/raw/freesound/flac/787638.flac,train,Scanning complete,Ai|Announcer|Scanning|address|attention|automation|command|complete|computer|cyborg|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787629,data/raw/freesound/flac/787629.flac,train,Intruder alert,Ai|Announcer|Intruder|address|alert|attention|automation|command|computer|cyborg|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787626,data/raw/freesound/flac/787626.flac,train,Fire detected,Ai|Announcer|Fire|address|attention|automation|command|computer|cyborg|detected|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787623,data/raw/freesound/flac/787623.flac,train,Critical failure,Ai|Announcer|Critical|address|automation|command|computer|cyborg|electronic|failure|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787621,data/raw/freesound/flac/787621.flac,train,Breach detected,Ai|Announcer|Breach|address|automation|command|computer|cyborg|detected|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787617,data/raw/freesound/flac/787617.flac,train,Anomaly detected,Ai|Announcer|Anomaly|address|automation|command|computer|cyborg|detected|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,828113,data/raw/freesound/flac/828113.flac,train,building_security_dial_original.wav,apartments|beep|boop|button|click|dial|intercom,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,787645,data/raw/freesound/flac/787645.flac,train,Warning- Biohazard detected. Quarantine protocols in effect,Ai|Announcer|Biohazard|Quarantine|address|attention|automation|command|computer|cyborg|detected|effect|electronic|game|intercom|interface|machine|message|protocols|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,787616,data/raw/freesound/flac/787616.flac,train,Access denied,Access|Ai|Announcer|address|automation|command|computer|cyborg|denied|electronic|game|intercom|interface|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,low
+freesound_harvest,582031,data/raw/freesound/flac/582031.flac,train,TELEFONILLO BEEP DOOR PHONE.wav,alert|beep|cell|intercom|phone|ring|technica|telephone|tone,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,826254,data/raw/freesound/flac/826254.flac,train,building_security_dial.wav,apartments|beep|boop|button|click|dial|intercom,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,150441,data/raw/freesound/flac/150441.flac,train,Apartment Buzzer Intercom Call.wav,apartment|beep|buzzer|call|chime|intercom|new|new-york-city|nyc|ring|york,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,857358,data/raw/freesound/flac/857358.flac,train,Space-Intercom-Normal,alerts|ringtones|scifi,not_doorbell,alarm_misc,tags:ringtones,True,True,low
+freesound_harvest,857486,data/raw/freesound/flac/857486.flac,train,Space-Intercom-Emergency,alarm|alerts|ringtones|scifi,not_doorbell,alarm_misc,tags:ringtones,True,True,low
+freesound_harvest,808933,data/raw/freesound/flac/808933.flac,train,General Announcement tone,AFACS|Alert|Announcement|Audacity|Intercom|Lu-Tech|PA|System,not_doorbell,announcement,name:Announce,True,True,low
+freesound_harvest,639447,data/raw/freesound/flac/639447.flac,train,"Communication Voicelines, Woman",communication|intercom|military|radio|soldier|videogame|voice|woman,not_doorbell,alarm_misc,tags:videogame,True,True,low
+freesound_harvest,804522,data/raw/freesound/flac/804522.flac,train,SONIC DRIVE IN,drivein|intercom|sonic,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,464860,data/raw/freesound/flac/464860.flac,train,FX_OfficeCom_01.wav,buzzer|electronic|intercom|synth|synthesizer,buzzer,buzzer,tags:buzz,False,True,low
+freesound_harvest,170608,data/raw/freesound/flac/170608.flac,train,Radio Beep,beep|boop|intercom|radio|talkie|walkie,buzzer,buzzer,tags:intercom,False,True,low
+freesound_harvest,564589,data/raw/freesound/flac/564589.flac,train,10. SPACE 1999: Main Mission to Eagle Intercom (32Float Wave),Space1999|effect|electromechanics|electronics|fantasy|film|future|fx|robotics|sci-fi|science|science-fiction|sfx|space|synthetic,buzzer,buzzer,name:Intercom,False,True,low
+freesound_harvest,564624,data/raw/freesound/flac/564624.flac,train,11. SPACE 1999: Comlock & Eagle Intercom Call Buzzer (32Float Wave),computer|digital|fantasy|fiction|film|future|futuristic|robotics|sci-fi|science-fiction|space|space1999,buzzer,buzzer,name:Buzz,False,True,low
+freesound_harvest,427870,data/raw/freesound/flac/427870.flac,train,mechanical menu-button press.wav,button|click|game|gui|hi-tech|mechanical|menu|press|select|short|switch|synthetic,buzzer,buzzer,desc:intercom,False,True,low
+harvest_excluded,439423,,excluded,Elevator Ding and Door.wav,bell|door|elevator|field-recording|library|opening,not_doorbell,elevator,name:Elevator,True,True,knock_slam_openclose_only
+harvest_excluded,842380,,excluded,entrance_open1.wav,bell|chime|door|open|opening|ring,not_doorbell,shop_entrance,tags:door open,True,True,knock_slam_openclose_only
+harvest_excluded,629322,,excluded,car door open from inside with bell.wav,bell|car|chime|door|inside|interior|noise|open|warning,not_doorbell,transport,name:car,True,True,knock_slam_openclose_only
+harvest_excluded,724058,,excluded,Prague Metro Line A Chime,81-71|alert|announcement|beep|bell|chime|clock|closing|door|doors|ecs|gong|metro|prague|station|subway|tower|train,not_doorbell,clock,tags:clock,True,True,knock_slam_openclose_only
+harvest_excluded,413302,,excluded,Cardigan PEI farmers Market Door Squeak And Ring.m4a,Old|bell|door|field-recording|spring|trainstation,not_doorbell,not_a_bell,name:Squeak,False,True,knock_slam_openclose_only
+harvest_excluded,662161,,excluded,School Bell Chime (60BPM),Alarm|Antique|Bell|Close|Dial|Ding|Door|Driving|FM|Field-Recording|Fire|Interior|Noise|Old|Phone|Plate|Radio|Ring|Ringing|School|Telephone|Ting|Tune|car|ring|station,not_doorbell,school_bell,name:School,True,True,non_door_bell
+harvest_excluded,662162,,excluded,School Bell Chime,Alarm|Antique|Bell|Close|Dial|Ding|Door|Driving|FM|Field-Recording|Fire|Interior|Noise|Old|Phone|Plate|Radio|Ring|Ringing|School|Telephone|Ting|Tune|car|ring|station,not_doorbell,school_bell,name:School,True,True,non_door_bell
+harvest_excluded,613691,,excluded,Scary School Bell,Alarm|Antique|Bell|Car|Close|Dial|Ding|Door|Driving|FM|Field-Recording|Fire|Garage|Interior|Metal|Noise|Old|Phone|Plate|Radio|Ring|Ringing|School|StationSteam|Telephone|Ting|Tune|ring,not_doorbell,school_bell,name:School,True,True,non_door_bell
+harvest_excluded,613690,,excluded,School Bell,Alarm|Antique|Bell|Car|Close|Dial|Ding|Door|Driving|FM|Field-Recording|Fire|Interior|Noise|Old|Phone|Plate|Radio|Ring|Ringing|School|Station|Telephone|Ting|Tune|ring,not_doorbell,school_bell,name:School,True,True,non_door_bell
+harvest_excluded,726253,,excluded,Shop_Door_Opens_with_Bell_Rings_SFX,bell|door|shop,not_doorbell,shop_entrance,name:Shop,True,True,knock_slam_openclose_only
+harvest_excluded,764910,,excluded,BELLHand-Int_Copper bell Store1_JvZ_OwSFX,Bell|Copper|Copper-bell|Copper-handbell|Hand-Bell|OWI|Ringing|Ringing-Bell|Store-Entrance,not_doorbell,shop_entrance,tags:Store,True,True,non_door_bell
+harvest_excluded,764906,,excluded,BELLHand-Int_Brass Bell Store1_JvZ_OwSFX,Bell|Brass|Brass-bell|Brass-handbell|Hand-Bell|OWI|Ringing|Ringing-Bell|Store-Entrance,not_doorbell,shop_entrance,tags:Store,True,True,non_door_bell
+harvest_excluded,764907,,excluded,BELLHand-Int_Brass Bell Store2_JvZ_OwSFX,Bell|Brass|Brass-bell|Brass-handbell|Hand-Bell|OWI|Ringing|Ringing-Bell|Store-Entrance,not_doorbell,shop_entrance,tags:Store,True,True,non_door_bell
+harvest_excluded,764911,,excluded,BELLHand-Int_Copper bell Store2_JvZ_OwSFX,Bell|Copper|Copper-bell|Copper-handbell|Hand-Bell|OWI|Ringing|Ringing-Bell|Store-Entrance,not_doorbell,shop_entrance,tags:Store,True,True,non_door_bell
+harvest_excluded,411061,,excluded,Door Closing.wav,Close|Closing|Door|Heavy|Shut|Slam,not_doorbell,transport,name:Door Clos,True,True,knock_slam_openclose_only
+harvest_excluded,527526,,excluded,Door Squeak,2-notes|8-bit|arcade|bleep|blip|bump|cc0|door|door-open|door-squeak|half-second|low-then-high|pico-8|retro|short|silly|squeak|video-game,not_doorbell,bicycle,desc:bicycle,True,True,knock_slam_openclose_only
+harvest_excluded,449930,,excluded,Blizzard Bells.wav,Bells|Blizzard|Santa|Windy|a|against|banging|bells|day|door|exterior|glass|shut|slammed|window,not_doorbell,not_a_bell,tags:slam,False,True,knock_slam_openclose_only
+harvest_excluded,467297,,excluded,Bicycle Bell.wav,bell|bicycle|bike|ding|old|small,not_doorbell,bicycle,name:Bicycle,True,True,non_door_bell
+harvest_excluded,337850,,excluded,metal-hinges-rumble.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337845,,excluded,small-metal-hit-05.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337844,,excluded,small-metal-hit-04.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337842,,excluded,small-metal-scrape-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337846,,excluded,small-metal-scrape06.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337848,,excluded,metal-touch-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337866,,excluded,small-metal-scrape-01.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337855,,excluded,small-metal-scrape-05.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337830,,excluded,long-metal-scrape-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337831,,excluded,long-metal-hit-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337858,,excluded,med-metal-hit-05.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337856,,excluded,med-metal-hit-07.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337851,,excluded,small-metal-hit-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337863,,excluded,med-metal-hit-08.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337859,,excluded,med-metal-hit-04.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337857,,excluded,med-metal-hit-06.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337849,,excluded,metal-free-long.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337837,,excluded,med-metal-hit-03.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337872,,excluded,small-metal-hit-11.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337871,,excluded,small-metal-hit-08.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337870,,excluded,small-metal-hit-09.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337869,,excluded,small-metal-hit-06.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337867,,excluded,small-metal-hit-14.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337862,,excluded,med-metal-scrape-01.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337841,,excluded,small-metal-scrape-04.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337829,,excluded,long-metal-scrape-03.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337860,,excluded,med-metal-scrape-03.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337833,,excluded,med-metal-hit-01.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337861,,excluded,med-metal-scrape-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337836,,excluded,long-metal-scrape-04.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337852,,excluded,small-metal-hit-03.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337868,,excluded,small-metal-hit-07.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337873,,excluded,small-metal-hit-10.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337843,,excluded,small-metal-scrape-03.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337835,,excluded,long-metal-scrape-05.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337832,,excluded,long-metal-hit-01.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337864,,excluded,metal-free-long-2.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337853,,excluded,metal-touch.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337838,,excluded,med-metal-hit-02.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337865,,excluded,metal-click.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337854,,excluded,small-metal-hit-01.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,443970,,excluded,Rabbit Jingle Decor,bells|decor|door|hanger|jingle|jingling,electronic_melody,melody,name:Jingle,False,True,music_loop
+harvest_excluded,337834,,excluded,long-metal-scrape-06.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337847,,excluded,metal-open.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337875,,excluded,small-metal-hit-12.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,337874,,excluded,small-metal-hit-13.wav,bell|blacksmith|clang|factory|hammer|hit|impact|industrial|industry|iron|lock|metal|metallic|nails|percussion|pipe|rod|rumble|scrape|shield|shiny|steel|ting,not_doorbell,not_a_bell,tags:hammer,False,True,no_door_context
+harvest_excluded,506817,,excluded,door open close with bell.wav,door-close|door-open|with-bell,not_doorbell,shop_entrance,name:door open,True,True,knock_slam_openclose_only
+harvest_excluded,479988,,excluded,R04-62-Shop Bell.wav,Bells|Optical|Small|Vintage,not_doorbell,shop_entrance,name:Shop,True,True,no_door_context
+harvest_excluded,795073,,excluded,bells jingling,bells|jangle|jingle,electronic_melody,melody,tags:jingle,False,True,music_loop
+harvest_excluded,749972,,excluded,"1 O'clock Time Signal, Sheffield",1-Oclock-Time-Signal|Alarm|Alert|Klaxon|Klaxon-Duplo|Sheffield|Siren|Time|Time-signal|Timekeeping,not_doorbell,clock,name:clock,True,True,no_door_context
+harvest_excluded,734229,,excluded,JingleShut,christmas|jingle|sleigh,not_doorbell,church_ship,tags:sleigh,True,True,music_loop
+harvest_excluded,879267,,excluded,Metal Impact,boom|chisper|cinematic|clang|dramatic|epic|film|hit|impact|industrial|metal|metallic|movie|ring|sci-fi|sfx|sound-design|synthesized|trailer|trailer-hit,electronic_melody,melody,tags:synth,False,True,no_door_context
+harvest_excluded,841804,,excluded,Metallic Slam (Anvil),anvil|clang|drum|hit|industrial|large|metal|metallic|percussion|percussive|slam|twang,not_doorbell,not_a_bell,name:Slam,False,True,knock_slam_openclose_only
+harvest_excluded,482245,,excluded,DoorsBell_DoorOpener.wav,bells|different|doors|summer,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,338057,,excluded,"Kaupan ovi, kello / Front door in a shop with a bell ringing, a stringed article, wooden door open and close, old, a close sound, interior",Bell|Door|Field-Recording|Finland|Finnish-Broadcasting-Company|Kauppa|Kello|Old|Ovi|Ring|Shop|Sointi|Soundfx|Store|Suomi|Tehosteet|Twang|Vanha|Yle|Yleisradio,not_doorbell,shop_entrance,name:shop,True,True,knock_slam_openclose_only
+harvest_excluded,338058,,excluded,"Kaupan ovi, kello / Front door in a shop with a bell ringing, wooden, creaking door open and close, old, a close sound, interior",Bell|Clink|Creak|Door|Field-Recording|Finland|Finnish-Broadcasting-Company|Kauppa|Kello|Kilahdus|Kilahtaa|Narina|Narista|Old|Ovi|Ring|Shop|Soundfx|Squeak|Store|Suomi|Tehosteet|Twang|Vanha|Yle|Yleisradio,not_doorbell,shop_entrance,name:shop,True,True,knock_slam_openclose_only
+harvest_excluded,390992,,excluded,Door_Shut_Near_3.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390991,,excluded,Door_Shut_Near_4.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390989,,excluded,Door_Shut_Medium_1.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390986,,excluded,Door_Shut_Far_2.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390982,,excluded,Door_Open_Near_3.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390981,,excluded,Door_Open_Far_1.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390980,,excluded,Door_Open_Far_2.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390979,,excluded,Door_Open_Far_3.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390990,,excluded,Door_Shut_Near_1.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390978,,excluded,Door_Open_Medium_1.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390988,,excluded,Door_Shut_Medium_3.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390987,,excluded,Door_Shut_Far_1.wav,Door|H4N|Shut,unknown,no_rule,,False,True,knock_slam_openclose_only
+harvest_excluded,390983,,excluded,Door_Open_Near_2.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,390985,,excluded,Door_Open_Medium_2.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,806880,,excluded,"DOORWood-Samsung Galaxy Smartphone, CU_Shop, Open, Close, Bells Jingle_Nicholas Judy_TDC",Phone-recording|bells|close|door|foley|jingle|open|shop,not_doorbell,shop_entrance,name:Shop,True,True,knock_slam_openclose_only
+harvest_excluded,390984,,excluded,Door_Open_Near_1.wav,Door|H4N|Open,not_doorbell,shop_entrance,name:Door Open,True,True,knock_slam_openclose_only
+harvest_excluded,837145,,excluded,Door Jingle,bell|chimes|coins|fairy|jingle|magic|metalic|ring|sparkle,not_doorbell,not_a_bell,tags:coin,False,True,music_loop
+harvest_excluded,64077,,excluded,elevator_open_close.wav,bell|close|elevator|film|foley|open|ring,not_doorbell,elevator,name:elevator,True,True,no_door_context
+harvest_excluded,68121,,excluded,Horn1.wav,bell|buzz|horn|jail|school,not_doorbell,school_bell,tags:school,True,True,no_door_context
+harvest_excluded,208608,,excluded,Sonicsnaps-OM-FR-sonnette-boutique.wav,Paris|TCR|field-recording|snaps|sonic,unknown,no_rule,,False,True,no_door_context
+harvest_excluded,89516,,excluded,Bedroom_Electric Alarm Clock Bell Sound.mp3,bed|bedroom|clock|close|door|drawer|house|household|lamp|noise|ring|slam|tick|window,not_doorbell,clock,name:Clock,True,True,knock_slam_openclose_only
+harvest_excluded,879805,,excluded,Announcement Chime,airport|announcement|attention|bell|chime|chisper|four-note|intercom|jingle|pa|public-address|sfx|signal|station|synthesized|terminal|tone|train,not_doorbell,transport,tags:train,True,True,music_loop
+harvest_excluded,879799,,excluded,Music Box Chime,alert|app|baby|bell|bells|chime|chimes|chisper|cute|jingle|lullaby|melody|metal|music-box|musicbox|nostalgic|notification|phone|ring|sfx|synthesized|toy|ui,not_doorbell,alarm_misc,tags:notification,True,True,music_loop
+harvest_excluded,879789,,excluded,Kalimba Notification,alert|app|chisper|ding|friendly|interface|kalimba|mbira|message|mobile|notification|notify|organic|phone|ping|pluck|rising|sfx|synthesized|three-note|thumb-piano|ui,not_doorbell,alarm_misc,name:Notification,True,True,no_door_context
+harvest_excluded,879788,,excluded,Digital Notification Blips,alert|app|beep|bleep|blip|chisper|device|digital|ding|electronic|interface|message|mobile|notification|notify|phone|ping|sci-fi|sfx|synthesized|tech|ui,not_doorbell,alarm_misc,name:Notification,True,True,no_door_context
+harvest_excluded,879794,,excluded,Attention Alert Double Ding,alert|app|attention|beep|bell|chisper|digital|ding-ding|double|important|message|mobile|notification|phone|sfx|synthesized|ui|urgent|warning,not_doorbell,alarm_misc,tags:notification,True,True,no_door_context
+harvest_excluded,879785,,excluded,Marimba Notification,alert|app|chisper|ding|interface|mallet|marimba|melodic|message|mobile|notification|notify|phone|ping|ringtone|sfx|short|synthesized|three-note|ui|wood,not_doorbell,alarm_misc,name:Notification,True,True,no_door_context
+harvest_excluded,879786,,excluded,Glass Ping Notification,alert|app|bright|chisper|crystal|delay|ding|echo|glass|high|hint|interface|message|mobile|notification|notify|phone|ping|sfx|sparkle|synthesized|ui,not_doorbell,alarm_misc,name:Notification,True,True,no_door_context
+harvest_excluded,879787,,excluded,Soft Notification,alert|app|calm|chisper|ding|gentle|interface|mellow|message|mobile|notification|notify|phone|ping|quiet|relaxing|sfx|soft|synthesized|two-tone|ui|warm,not_doorbell,alarm_misc,name:Notification,True,True,no_door_context
+harvest_excluded,879790,,excluded,Message Pop,alert|app|bloop|bubble|chat|chisper|comment|cute|message|messenger|mobile|notification|phone|plop|pop|sfx|short|synthesized|text|ui,not_doorbell,alarm_misc,tags:notification,True,True,no_door_context
+harvest_excluded,879792,,excluded,Message Sent Swoosh,alert|app|chat|chisper|email|message|mobile|notification|outgoing|phone|pluck|rising|send|sent|sfx|submit|swoosh|synthesized|ui|whoosh,not_doorbell,alarm_misc,tags:notification,True,True,no_door_context
+harvest_excluded,879809,,excluded,Digital Phone Ring,alert|app|call|cellphone|chisper|digital|electronic|incoming-call|notification|office|phone|retro|ring|ringing|ringtone|sfx|synthesized|telephone|trill|ui|warble,not_doorbell,phone_name,name:Phone,True,True,no_door_context
+harvest_excluded,879800,,excluded,Singing Bowl Strike,bell|bowl|calm|chisper|gong|long|meditation|mindfulness|relaxing|resonance|sfx|singing-bowl|strike|synthesized|tibetan|timer|yoga|zen,not_doorbell,not_a_bell,name:Singing,False,True,non_door_bell
+harvest_excluded,724060,,excluded,Prague Metro Line C Chime,81-71|alert|announcement|beep|chime|closing|door|doors|ecs|gong|metro|prague|station|subway|train,not_doorbell,transport,name:Metro,True,True,knock_slam_openclose_only
+harvest_excluded,724059,,excluded,Prague Metro Line B Chime,81-71|alert|announcement|beep|chime|closing|door|doors|ecs|gong|metro|prague|station|subway|train,not_doorbell,transport,name:Metro,True,True,knock_slam_openclose_only
+harvest_excluded,669068,,excluded,weather station door opening and closing.wav,back|chime|clatter|door|opening|plastic|rubber|seal|wind,not_doorbell,transport,name:station,True,True,knock_slam_openclose_only
+harvest_excluded,669060,,excluded,sliding door and elevator openings.wav,chime|door|doors|grinding|opening|scrape|slide|sliding,not_doorbell,elevator,name:elevator,True,True,knock_slam_openclose_only
+harvest_excluded,669067,,excluded,sliding panel.wav,chime|door|dumb|friction|grind|metallic|opening|panel|sliding|waiter,not_doorbell,shop_entrance,name:sliding,True,True,knock_slam_openclose_only
+harvest_excluded,531792,,excluded,Elevator going down 2.WAV,Rattle|close|door|elevator|elevator-door|elevator-ride|lift|metal|open|sliding-door,not_doorbell,elevator,name:Elevator,True,True,knock_slam_openclose_only
+harvest_excluded,783757,,excluded,Saint Petersburg Metro announcement chime,UPO|announcement|closing|door|doors|leningrad|metro|petersburg|russia|saint|saint-petersburg|spb|station|subway|train,not_doorbell,transport,name:Metro,True,True,knock_slam_openclose_only
+harvest_excluded,715669,,excluded,130517 elevator door open ding talking hotel NYC,chime|ding|elevator,not_doorbell,elevator,name:elevator,True,True,knock_slam_openclose_only
+harvest_excluded,867597,,excluded,Subtle quiet elevator ride,ambience|cabin|drone|elevator|hum|interior|lift|low-frequency|modern-elevator|quiet|room-tone|smooth|soft|subtle,not_doorbell,elevator,name:elevator,True,True,no_door_context
+harvest_excluded,878606,,excluded,Task Complete Pop,bubble|checklist|chisper|complete|cozy|cute|done|game|marimba|notification|pop|positive|reward|sfx|success|synthesized|task|ui|video-game|win,not_doorbell,alarm_misc,tags:notification,True,True,no_door_context
+harvest_excluded,536748,,excluded,Phone.ogg,alert|notification|phone|xylophone,not_doorbell,phone_name,name:Phone,True,True,no_door_context
+harvest_excluded,545373,,excluded,up3.mp3,alert|clean|notification|phone|ping|short,not_doorbell,alarm_misc,tags:notification,True,True,no_door_context
+harvest_excluded,751058,,excluded,Digital smart lock Samsung door mechanical unlock and lock,Lock|Samsung|close|door|lock|mechanical|open|reverb|smart|tone|unlock|walking,not_doorbell,elevator,desc:elevator,True,True,knock_slam_openclose_only
+harvest_excluded,72228,,excluded,20090501.doorknocker.wav,ambiance|andalusia|countryside|field-recording|house|knocking,not_doorbell,not_a_bell,tags:knock,False,True,knock_slam_openclose_only
+harvest_excluded,507556,,excluded,Random loops 100bpm - variation 4,100bpm|freesound-loop-generator|loop|machine-generated|music|random,unknown,no_rule,,False,True,music_loop
+harvest_excluded,507544,,excluded,Random loops 100bpm - variation 1,100bpm|freesound-loop-generator|loop|machine-generated|music|random,unknown,no_rule,,False,True,music_loop
+harvest_excluded,507540,,excluded,Random loops 100bpm - variation 3,100bpm|freesound-loop-generator|loop|machine-generated|music|random,unknown,no_rule,,False,True,music_loop
+harvest_excluded,507539,,excluded,Random loops 100bpm - variation 2,100bpm|freesound-loop-generator|loop|machine-generated|music|random,unknown,no_rule,,False,True,music_loop
+harvest_excluded,507557,,excluded,Random loops 100bpm - variation 5,100bpm|freesound-loop-generator|loop|machine-generated|music|random,unknown,no_rule,,False,True,music_loop
+harvest_excluded,666809,,excluded,All Kinds Of Anomalies,Alternative|MrJimX|beat|break|cleaner|container|dance|drum-loop|drumroll|electro|electronic|fast|funky|groovy|hard|house|loop|percussion-loop|pipe|quantized|rave|rhythm|rhythmic|segments|stand|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666803,,excluded,4 The Shiny New Technology,MrJimX|beat|break|cleaner|dance|drum|drum-loop|drumloop|drumroll|electro|electronic|fast|groovy|hard|house|loop|percussion-loop|pipe|quantized|rave|rhythm|rhythmic|segments|stand|sticks|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666802,,excluded,You Better Not Fall 4 It,130-bpm|Alternative|MrJimX|beat|dance|drum|drum-loop|drumroll|electro|electronic|fast|groovy|hard|house|loop|percs|percussion-loop|rave|rhythm|rhythmic|segments|techno|trance,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666801,,excluded,Last Bit Of Free Game,16-bit|Alternative|MrJimX|beat|dance|drum|drum-loop|drumroll|electro|electronic|funky|groovy|hard|improvised|loop|percussion-loop|rhythm|rhythmic|segments|sticks|techno|trance,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666796,,excluded,"Come On, Heat Up Marcelle",4-4|Alternative|Madness|MrJimX|Up|bass|beat|bounce|club|dance|drum|effect|electro|electronic|hard|hardstyle|heat|hit|house|kick|loop|progression|rave|sound|synth|techno|trance|uptempo,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666794,,excluded,Hands In The Air,4-4|Alternative|Madness|MrJimX|bass|beat|bounce|club|dance|drum|effect|electro|electronic|hard|hit|house|kick|loop|progression|rave|sound|synth|techno|trance|uptempo,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666793,,excluded,All Up,4-4|Alternative|Madness|MrJimX|bass|beat|bounce|club|core|dance|drum|effect|electro|electronic|hard|hit|house|kick|loop|progression|rave|sound|synth|techno|trance|uptempo,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666795,,excluded,Hang On,4-4|Alarm|Alternative|Madness|MrJimX|bass|beat|bounce|club|dance|drum|effect|electro|electronic|hard|hit|house|kick|loop|progression|rave|sound|synth|techno|trance|uptempo,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666810,,excluded,Current Working List,Alternative|Joker|MrJimX|beat|break|container|dance|drum|drum-loop|drumroll|electro|electronic|fast|funky|groovy|hard|house|loop|percussion-loop|pipe|quantized|rave|rhythm|rhythmic|segments|stand|sticks|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666805,,excluded,Just Jokes But 4 Real,Alternative|Joker|MrJimX|beat|break|breakbeat|container|core|dance|drum-loop|drumroll|electro|electronic|fast|funky|groovy|hard|house|loop|percs|percussion-loop|pipe|quantized|rave|rhythm|rhythmic|rubbish|stand|techno|trance,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666804,,excluded,Respect The Craft,Alternative|MrJimX|beat|break|breakbeat|dance|drum|drum-loop|drumroll|electro|electronic|fast|funky|groovy|hard|house|loop|percussion-loop|pipe|rave|rhythm|rhythmic|rubbish|segments|stand|sticks|techno|trance,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666808,,excluded,And I Know There Are More,Alternative|MrJimX|beat|break|cleaner|dance|drum-loop|drumrolls|electro|electronic|fast|funky|groovy|hard|house|loop|percussion-loop|pipe|quantized|rave|rhythm|rhythmic|segments|stand|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666806,,excluded,Incoming,Alternative|MrJimX|beat|break|cleaner|container|dance|drum-loop|drumroll|electro|electronic|fast|funky|groovy|hard|house|loop|percs|percussion-loop|quantized|rave|rhythm|segments|stand|sticks|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666788,,excluded,So Convenient 2 Be A Robot,Dance|Electronic|Futuristic-Machines|Mechanical|MrJimX|Sci-Fi|Space|bounce|clapping|club|dance|electro|electronic|elements|fx|hit|house|loop|rave|robots|sfx|sound|strange|techno|trance,mechanical_handbell,handbell,tags:Mechanical,False,True,music_loop
+harvest_excluded,666797,,excluded,Ride-Youth,4-4|Alternative|Madness|MrJimX|bass|beat|bounce|club|dance|drum|drumroll|effect|electro|electronic|hard|hardstyle|hit|house|kick|loop|progression|rave|sound|synth|techno|trance|uptempo,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666784,,excluded,The Cyborg Waddles,4-4|MrJimX|bass|beat|club|dance|drum|effect|electro|electronic|frenchcore|hard|hardstyle|house|kick|loop|rave|techno|trance,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666807,,excluded,Workflow,Alternative|Elements|Joker|MrJimX|Rave|beat|break|core|dance|drum|drum-loop|drumroll|electro|electronic|fast|groovy|hard|house|loop|percussion-loop|quantized|rhythm|rhythmic|rubbish|segments|sticks|techno|trance|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,466200,,excluded,Bells Ringing,10|bell|bells|cathedral|chime|church|church-bell|clang|clanging|clock|ding|dome|dong|gong|metal|ring|ringing|strike,not_doorbell,clock,tags:clock,True,True,non_door_bell
+harvest_excluded,563885,,excluded,Ambiance_Bell_Church_x2_Stereo.wav,bell|bells|cathedral|church|church-bell|clang|clanging|clock|ding|dome|dong|gong,not_doorbell,clock,tags:clock,True,True,non_door_bell
+harvest_excluded,633208,,excluded,Old Church Bell (no noise),bell|bong|cathed|cathedral|chime|chiming|chur|church|church-bell|clang|clanging|ding|dome|dong|gong|metal|metallic|ring|ringing|steel,not_doorbell,church_ship,name:Church,True,True,non_door_bell
+harvest_excluded,582630,,excluded,Dong.wav,bell-like|ding|resonant|tonal,ringing_bell_electric,ringing,desc:ring,False,True,no_door_context
+harvest_excluded,638633,,excluded,Bicycle Bell.wav,bell|bells|bicycle|bike|bikebell|brass|chime|cycle|cycling|ding|dingger|dong|handcrafted|horn|loud|metal|ring|ringing|spurcycle,not_doorbell,bicycle,name:Bicycle,True,True,non_door_bell
+harvest_excluded,270604,,excluded,bells.WAV,bell|bell-set|bell-tone|bells|bong|cathedral|chime|church|church-bell|clang|clanging|clock|ding|dome|dong|gong|hit|metal|metallic|percussion|ping|ring|ringing|steel|strike|ting,not_doorbell,clock,tags:clock,True,True,non_door_bell
+harvest_excluded,666865,,excluded,2 Inseparable Souls,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666863,,excluded,4 Emergency Feet,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666862,,excluded,5 Fingers Of Steel,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|Minimal|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666860,,excluded,7 Skies,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666859,,excluded,8 Amazed Unicorns,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666858,,excluded,9 Spinning Tops On The Dance Floor,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666855,,excluded,1 2 3 Floor,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666854,,excluded,Are They Funny Or Not,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666853,,excluded,Look At The Dancefloor,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666852,,excluded,Tighter On The Dancefloor,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666850,,excluded,Three Seconds,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666849,,excluded,Free The Hair Ha Ha,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kicks|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666848,,excluded,Unleash The Horses,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666845,,excluded,Disco Lit,MrJimX|Rave|audio|beat|compact|cool|cuts|dance|design|disc|dreamlike|drum-loop|drums|edit|electro|enormous|evil|frontier|gigantic|groovy|huge|loop|loops|percussion-loop|pipe|psychedelic|quantized|samples|stand|sticks,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666841,,excluded,Raise Your Steel Feet,130-bpm|4-4|MrJimX|Raise|Rave|beat|drum-loop|drums|elements|fast|groovy|loop|move|now|percs|percussion-loop|pipe|quantized|rhythm|right|rubbish|stand|sticks|structure,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666838,,excluded,Choose Now,MrJimX|Rave|beat|dance|drum|drum-loop|groovy|percs|percussion-loop|pipe|quantized|rubbish|samples|sticks,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666820,,excluded,It Goes Up,4-4|Alternative|Dance|Drum|Electro|FX|House|Joker|LOFI|Loop|MrJimX|Rave|Riser|Techno|Trance|clap|drumrolls|external|groovy|kick|original|snare|sounds,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666819,,excluded,Are You Ready,4-4|Alternative|Dance|Drum|Electro|FX|House|Joker|Loop|MrJimX|Rave|Riser|Techno|Trance|clap|drumrolls|groovy|kick|original|snare|sounds,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666818,,excluded,On Horseback,4-4|Alternative|Dance|Drum|Electro|FX|House|Joker|Loop|MrJimX|Rave|Techno|contest|groovy|percussion-loop|recording,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666815,,excluded,Intergalactic Sounds,4-4|Alternative|Elements|MrJimX|ceramics|drum-loop|drums|groovy|hit|intergalactic|loops|percussion-loop|percussions|recording|structure|synth|uptempo|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666813,,excluded,So What To Do?,Alternative|Cymbal|Dance|Drum|Electro|Elements|FX|Groovy|Hard|House|Loop|MrJimX|Percussion|Percussion-Loop|Rave|Robots|Techno|jokes|stand,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666786,,excluded,Clap Their Hands Of Steel,130-bpm|MrJimX|beat|clang|container|drum-loop|groovy|industrial|iron|metal|more|percussion-loop|pipe|quantized|rave|rhythm|stand|steel|sticks|techno,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666785,,excluded,Steel Hand Strike,MrJimX|beat|clang|container|drum-loop|elements|groovy|industrial|iron|metal|more|percussion-loop|pipe|quantized|rave|rhythm|stand|steel|sticks|techno,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666792,,excluded,It's Madness,Alternative|Cymbal|Dance|Drum|Electro|FX|HiHat|House|Loop|MrJimX|Percussion|Techno|core|cyborg|groove|industrial|step,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666791,,excluded,Cyborgs Go Wild,Cymbal|Dance|Drum|Electro|FX|HiHat|Loop|MrJimX|Percussion|Techno|cyborg|groove|industrial,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666844,,excluded,Show Crazy Love!,MrJimX|Rave|audio|compact|cool|cuts|dance|design|disc|dreamlike|drums|edit|electro|enormous|evil|frontier|gigantic|huge|loops|pro|psychedelic|rubbed|stand|technica|unearthly|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666837,,excluded,Reboot Yourself,MrJimX|Rave|building-up|clap|dirty|drum|drumroll|drumset|electro|groovy|heavy|kick|kit|loop|pack|patterns|punk|raw|real|set|snare|style|techno|tom,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666851,,excluded,Three Trees Per Second,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666861,,excluded,6 Iron Ribs,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|breakdown|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666843,,excluded,A Blow Is 1 A Blow Is Z Other,130-bpm|4-4|MrJimX|Raise|Rave|Z|beat|drum-loop|drums|elements|fast|food|groovy|loop|move|now|percussion-loop|pipe|quantized|rhythm|right|rubbish|stand|sticks|structure,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666816,,excluded,Drum Rolls Of Robots,Alternative|Break|Crunch|Joker|MrJimX|audio|design|disc|dream|dreamlike|edit|enormous|evil|frontier|gigantic|group|hands|hard|huge|loops|metal|pocket|pro|psychedelic|rubbed|stand|structure|technica|tools|vibrating,not_doorbell,not_a_bell,name:Drum,False,True,music_loop
+harvest_excluded,666814,,excluded,In Order Or Out Of Order,Alternative|Drumroll|Drums|Electric-Dance-Music|Hi-Hats|House|Joker|Kick|Loop|MrJimX|Off-Shot-Records|Order|Percussion|Rave|Ride|dance-floor|fast|heat,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666787,,excluded,The New Dance Step,Bass|Beat|Club|Dance|Drum|Drums|Electro|House|Kick|Loop|MrJimX|Psytrance|Robots|Techno|Trance|elements|pipe|rave,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666839,,excluded,Machines On Deck,130-bpm|Art|Audio|Design|MrJimX|Project|Rave|Sound|beat|bit|bottle|dance|drum-loop|groovy|kick|part|percs|percussion-loop|quantized|recorded,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666821,,excluded,It Climbs The Curtains,4-4|Alternative|Dance|Drum|Drums|Electro|FX|House|Joker|LOFI|Loop|MrJimX|Rave|Riser|Techno|Trance|clap|drumrolls|external|groovy|kick|original|snare|sounds,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666857,,excluded,Total Frenzy,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666822,,excluded,Getting Hotter And Hotter,4-4|Dance|Drum|Drums|Electro|Elements|FX|House|Joker|LOFI|Loop|MrJimX|Rave|Riser|Techno|Trance|clap|drumrolls|external|groovy|kick|kit|original|snare|sounds,not_doorbell,not_a_bell,tags:Drum,False,True,music_loop
+harvest_excluded,666846,,excluded,Nightclub Open,MrJimX|Rave|audio|beat|compact|cool|cuts|dance|design|disc|dreamlike|drum-loop|drums|edit|electro|enormous|evil|frontier|gigantic|groovy|huge|loop|loops|percussion-loop|pipe|psychedelic|quantized|samples|stand|sticks,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666840,,excluded,No Turning Back,16-bit|Art|Audio|Design|MrJimX|Project|Rave|Sound|bass|buildings|dance|dirty|drum|drum-loop|groovy|heavy|kick|kit|pack|part|patterns|percussion-loop|punk|raw|real|recorded|set|snare|techno,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666842,,excluded,Raise Your Feet In Rhythm,130-bpm|4-4|Elements|MrJimX|Raise|Rave|Techno|beat|drum-loop|drums|elements|fast|groovy|loop|move|now|percs|percussion-loop|pipe|quantized|rhythm|right|rubbish|stand|sticks|structure,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666817,,excluded,Cyborgs On The Track,4-4|Alternative|Joker|MrJimX|ceramics|drum-loop|drums|groovy|hit|intergalactic|loops|percussion-loop|percussions|pocket|quantized|recording|rubbish|synth-percussions|uptempo|vacuum,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666790,,excluded,The Circle Is Complete,Ace|Alternative|Ambiance|Loop|MrJimX|Piano|Rave|Sound-Design|atmosphere|building|core|cyborg|drum|music|sample,not_doorbell,not_a_bell,tags:Piano,False,True,music_loop
+harvest_excluded,666864,,excluded,3 Redone Bodies,16-Bits|4-4|Alternative|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|core|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666866,,excluded,1 Dancing Spirit,16-Bits|4-4|Dance|Dance-floor|Electro|Elements|FX|House|Joker|Loop|MrJimX|Rave|Techno|Trance|Underground|drumrolls|drums|groovy|kit|original|set|sounds,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,666856,,excluded,The Best Sketch,4-4|MrJimX|Rave|dance|design|dirty|drum|drum-loop|drums|drumset|electro|groovy|hard|kick|kit|loop|loops|metal|pack|percussion-loop|punk|raw|set|sound|stand|sticks|techno|vibrating,not_doorbell,not_a_bell,tags:drum,False,True,music_loop
+harvest_excluded,803765,,excluded,busdoorwarning.wav,alarm|bus|buzzer|doors-closing|warning,not_doorbell,transport,tags:bus,True,True,knock_slam_openclose_only
+harvest_excluded,564721,,excluded,Bus Boarding Ambience Singapore,Bus|ambience|door|open|ride|singapore,not_doorbell,transport,name:Bus,True,True,knock_slam_openclose_only
+harvest_excluded,883505,,excluded,Access Denied Buzz,access-denied|buzz|buzzer|chisper|computer|denied|electronic|error|game|interface|locked|password|sci-fi|scifi|security|sfx|sound-effect|synth|synthesized|technology|wrong,buzzer,buzzer,name:Buzz,False,True,no_door_context
+harvest_excluded,636005,,excluded,Open Door Buzzer on 1979 Mercury Zephyr Sedan,1970s|1979|70s|antique-car|buzz|buzzer|car|cars|door|door-buzzer|mercury|mercury-zephyr|old-car|old-cars|sedan|seventies|vintage|vintage-car|zephyr,not_doorbell,transport,tags:car,True,True,knock_slam_openclose_only
+harvest_excluded,489505,,excluded,Türsummer - kurz mehrmals.wav,buzzer|door|field-recording|opening|several|short,buzzer,buzzer,tags:buzz,False,True,knock_slam_openclose_only
+harvest_excluded,489503,,excluded,Türsummer - mit Öffnen kurz.wav,buzzer|door|field-recording|opening|short,buzzer,buzzer,tags:buzz,False,True,knock_slam_openclose_only
+harvest_excluded,489504,,excluded,Türsummer - lang einmal.wav,buzzer|door|field-recording|long|opening|single,buzzer,buzzer,tags:buzz,False,True,knock_slam_openclose_only
+harvest_excluded,489507,,excluded,Türsummer - mit Öffnen lang.wav,buzzer|door|field-recording|long|opening,buzzer,buzzer,tags:buzz,False,True,knock_slam_openclose_only
+harvest_excluded,489506,,excluded,Türsummer - kurz einmal.wav,buzzer|door|field-recording|opening|short|single,buzzer,buzzer,tags:buzz,False,True,knock_slam_openclose_only
+harvest_excluded,516838,,excluded,electronic intercom,electronic-intercom|electronic-lock|intercom|intercom-selection|opening-the-door,not_doorbell,not_a_bell,tags:lock,False,True,knock_slam_openclose_only
+harvest_excluded,787624,,excluded,Door locked,Ai|Announcer|Door|address|automation|command|computer|cyborg|electronic|game|intercom|interface|locked|machine|message|public|retro|robot|robotic|sci-fi|spaceship|speech|system|vocoder|voice|warning,not_doorbell,announcement,tags:Announce,True,True,knock_slam_openclose_only
+harvest_excluded,589615,,excluded,Hang up the Intercom,answer|hang|intercom|phone|up,buzzer,buzzer,name:Intercom,False,True,no_door_context
+harvest_excluded,823090,,excluded,"""Your Shower Is Ready"" intercom voice at Truck Stop",gas-station|intercom|petrol|pre-recorded|rest-stop|shower|truck-stop|voice,not_doorbell,transport,tags:station,True,True,no_door_context
+harvest_excluded,542828,,excluded,hidden alarm sound in among us,intercom|secret|speech|voice,not_doorbell,not_a_bell,tags:speech,False,True,no_door_context
+harvest_excluded,516046,,excluded,Elevator Ride Interior Royal Hawaiian 1,elevator|hawaii|hotel|intercom|ride,not_doorbell,elevator,name:Elevator,True,True,no_door_context
+harvest_excluded,516030,,excluded,In-Flight toilet flush on Commercial Jet,airline|airplane|announcement|commercial-flight|flight|flush|fly|flying|intercom|jet|toilet|travel,not_doorbell,aircraft,name:In-Flight,True,True,no_door_context
+harvest_excluded,516026,,excluded,Commercial Aircraft In-Flight Announcement 4,airline|airplane|announcement|commercial-flight|flight|fly|flying|intercom|jet|travel,not_doorbell,aircraft,name:Aircraft,True,True,no_door_context
+harvest_excluded,668120,,excluded,Поздравление от домофона,entrance|intercom|new-year,buzzer,buzzer,tags:intercom,False,True,no_door_context
+harvest_excluded,516047,,excluded,Elevator Ride Interior Royal Hawaiian 2,elevator|hawaii|hotel|intercom|ride,not_doorbell,elevator,name:Elevator,True,True,no_door_context
+harvest_excluded,516031,,excluded,In-Flight toilet flush on Commercial Jet 2,airline|airplane|announcement|commercial-flight|flight|flush|fly|flying|intercom|jet|toilet|travel,not_doorbell,aircraft,name:In-Flight,True,True,no_door_context
+harvest_excluded,771970,,excluded,PRESSURE SEQ INITIATED VOX,ai|cinematic|computer|cortana|dialogue|gaming|intercom|pressure|robotic|scifi|spoken|voice,not_doorbell,not_a_bell,tags:voice,False,True,no_door_context
+harvest_excluded,845977,,excluded,Retro-Styled Vocal Distortions 01,anime|creepy|damaged|distorted|horror|intercom|retro|videogame|vocal|voice,not_doorbell,alarm_misc,tags:videogame,True,True,no_door_context
+harvest_excluded,650863,,excluded,Заевший домофон,crash|electronic|loop,buzzer,buzzer,desc:intercom,False,True,music_loop
+harvest_excluded,859037,,excluded,"Intercom Announcement, come to the front of the class - Realistic Nova 10 Stereo Headphones",school|speech|spoken|voice,not_doorbell,school_bell,tags:school,True,True,no_door_context
+harvest_excluded,565832,,excluded,Intercom2.mp3,Escape|School|Student,not_doorbell,school_bell,tags:School,True,True,no_door_context
+harvest_excluded,743547,,excluded,fx opening message intercom school,fx|intercom|message|opening|school,not_doorbell,school_bell,name:school,True,True,knock_slam_openclose_only
+harvest_excluded,189580,,excluded,Old intercom button press and release 2,flat|foley|house|intercom|old|sample|telephone,buzzer,buzzer,name:intercom,False,True,no_door_context
+harvest_excluded,747156,,excluded,alert 10,announcement|forGame|intercom,not_doorbell,announcement,tags:announce,True,True,no_door_context
+harvest_excluded,808936,,excluded,Special Announcement tone,AFACS|Alarm|Alert|Announcement|Audacity|Critical|Danger|Emergency|Evacuation|Intercom|Lu-Tech|PA|Special|System|Urgent|Warning,not_doorbell,announcement,name:Announce,True,True,no_door_context
+harvest_excluded,808935,,excluded,Priority Announcement tone,AFACS|Alert|Announcement|Audacity|Intercom|Loop|Lu-Tech|PA|System|Urgent|Warning,not_doorbell,announcement,name:Announce,True,True,music_loop
+harvest_excluded,808934,,excluded,Emergency Announcement tone,AFACS|Alarm|Alert|Announcement|Audacity|Emergency|Evacuation|Intercom|Loop|Lu-Tech|PA|System|Warning,not_doorbell,announcement,name:Announce,True,True,music_loop
+harvest_excluded,78328,,excluded,domofon.mp3,beeping|bleeping|code|entryphone|gate|intercom|oldtown|poznan|tenemnt,buzzer,buzzer,tags:intercom,False,True,no_door_context

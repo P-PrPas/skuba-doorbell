@@ -1,0 +1,82 @@
+/root/P/SKUBA/skuba-doorbell/scripts/curation_build.py:35: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  tab["total"] = tab.sum(1)
+subtype                     audioset_strong  buzzer  chime_dingdong  electronic_melody  mechanical_handbell  not_doorbell  ringing_bell_electric  unknown  total
+source            split                                                                                                                                         
+audioset          test                   48       0               0                  0                    0             0                      0        0     48
+                  train                 230       0               0                  0                    0             0                      0        0    230
+                  val                    15       0               0                  0                    0             0                      0        0     15
+freesound_harvest train                   0      27              59                 20                    5           138                     48        3    300
+fsd50k            drop                    0       0               0                  1                    0             2                      2        0      5
+                  test                    0       2               9                  4                    4            10                      8        0     37
+                  train                   0       0              14                 21                    2            25                     24        0     86
+                  val                     0       3               4                  0                    2             2                      3        2     16
+harvest_excluded  excluded                0      11               0                  3                    1           196                      1       14    226
+
+==== fsd50k test ====
+-- buzzer (2)
+     332563 [buzzer:name:buzz] 'buzzer.wav' tags=bell|buzzer|door|doorbell|ring|ringing
+     131560 [buzzer:name:buzz] 'door_bell_buzzer_long_vtkproductions.wav' tags=bell|buzz|buzzer|buzzing|door|film|foley
+-- chime_dingdong (9)
+     345275 [chime:name:door bell] 'door bell.wav' tags=bell|door|doorbell
+     347400 [chime:name:doorbell] 'doorbell.wav' tags=bell|door|doorbell|house
+      53268 [chime:name:door bell] 'door bell.wav' tags=bell|close|door|doorbell|doorclose|effects|file|fx|hit|noise|open|reco
+     119958 [chime:name:doorbell] 'doorbell for unwelcome visitors #2.flac' tags=bell|bing|bing-bong|bong|comedy|ding-dong|door|doorbell|gun|jehovahs-w
+     131641 [chime:name:Chime] 'Doorbell Chime Single.aif' tags=bell|chime|doorbell|glockenspiel|tubular|two-tone
+     131642 [chime:name:Chime] 'Door Bell Chime slow.aif' tags=bell|chime|doorbell|glockenspiel|tubular|two-tone
+     131643 [chime:name:Chime] 'Door Bell Chime fast.aif' tags=bell|chime|doorbell|glockenspiel|tubular|two-tone
+     168028 [chime:name:Doorbell] 'Doorbell 2' tags=Doorbell|apartment|bell|door|entering|entrance|hallway|house|housing|o
+     168029 [chime:name:Doorbell] 'Doorbell 1' tags=Doorbell|apartment|bell|door|entering|entrance|hallway|house|housing|o
+-- electronic_melody (4)
+     365575 [melody:tags:ELECTRONIC] 'ELECTRONlC DOORBELL.wav' tags=ALERT|BELL|DOOR|DOORBELL|ELECTRONIC|GATE|OUTDOOR|OWI
+     410384 [melody:tags:electronic] 'Doorbell.' tags=R16|Sennheiser|Zoom|Zoom-R16|call|cell|compact|converters|door|doorbel
+     317330 [melody:tags:electronic] 'electric_doorbel.wav' tags=bell|ding-dong|doorbell|electronic
+     393333 [melody:desc:Synth] 'Doorbell' tags=48kHz|Doorbell|bell|chime|door|h4n|ringing
+-- mechanical_handbell (4)
+      69384 [handbell:desc:mechanical] 'doorbell1.wav' tags=bell|door|door-bell|doorbell|home|house|ring
+     397621 [handbell:tags:Servant] 'Old Style Door Bell.flac' tags=Bell|Bells|Ding|Hand-Bell|Old-Fashion-Doorbell|Servant-Bell|Small
+      69385 [handbell:desc:mechanical] 'doorbell2.wav' tags=bell|door|door-bell|doorbell|home|house|ring
+      81065 [handbell:desc:old fashioned] 'Tuerglocke4.mp3' tags=apartment|bell|continuum-4|doorbell|house|ring|signal|sound-museum
+-- not_doorbell (10)
+     417608 [transport:name:Doors Clos] 'Ding Dong Doors Closing.wav' tags=CTA|Chicago|city|city-sounds|closing|ding|dong|doors|el|el-train|field
+     403213 [not_a_bell:name:Writing] 'Escribiendo en papel (Writing on paper).wav' tags=effect|paper|writing
+      57771 [transport:tags:train] 'ding_dong_ding.wav' tags=announcement|central|chord|ding|dong|dutch|rotterdam|signal|station|tr
+     342654 [bicycle:name:bicycle] 'bicycle at yard.mp3' tags=bicycle|dor|keys|yard
+     131989 [bicycle:name:Bicycle] 'Bicycle bell' tags=bell|bicycle|bicycle-bell|field-recording|ring-ring
+     400695 [bicycle:name:Bike] "Pashley 'Ding Dong' type Bike bell.WAV" tags=Bell|Bicycle|Ding|Dong|Vintage|bell
+     399092 [shop_entrance:name:Sliding] "7'11 Sliding Door" tags=automatic-door|bell|chime|ding|door|enter|ring|shop|sliding-door|store
+     331680 [aircraft:name:Airplane] 'Airplane Seat belt Chime' tags=aircraft|airplane|bell|chime|ding|dong|turbulence
+     348322 [shop_entrance:tags:shop] 'DoorBell.wav' tags=Doorbell|bell|door|entering|entrance|mall|opening|ring|shop|welcome
+     426594 [not_a_bell:tags:doorknob] 'ding.wav' tags=ding|doorknob|hammer
+-- ringing_bell_electric (8)
+      31775 [ringing:tags:ring] 'Sonouvre.wav' tags=2|bell|bells|door|ring
+     330400 [ringing:tags:Ringing] 'Doorbell harsh' tags=Antique|Bell|Doorbell|Harsh|Ringing|T|Telephone|rglocke
+     263078 [ringing:tags:ringing] 'Doorbell' tags=bell|chime|doorbell|ring|ringing
+     397919 [ringing:desc:bell in my home, but it's loud and has an alarm] 'Door Bell' tags=Alarm|Bell|Door
+       2539 [ringing:desc:ring] 'bel1.aif' tags=bell|doorbell
+     118101 [ringing:name:Ringing] 'Doorbell Ringing With Three Dogs Barking -- Poodle, Chihuahu' tags=barking|chihuahua|chinese|crested|dogs|doorbell|poodle|powderpuff|ring
+      69386 [ringing:tags:ring] 'doorbell_distant.wav' tags=bell|door|door-bell|doorbell|home|house|ring
+     106270 [ringing:tags:rings] 'Apartment doorbell x 2.wav' tags=apartment|doorbell|rings|twice
+
+==== fsd50k val ====
+-- buzzer (3)
+      21986 [buzzer:tags:intercom] '2006-04-18 12_03_07.flac' tags=bell|binaural|doorbell|environmental-sounds-research|home|intercom|pho
+     407637 [buzzer:name:Buzz] 'Vintage Doorbell Buzz' tags=annoying|bell|doorbell|electric|old|ringing|vintage
+      21985 [buzzer:tags:intercom] '2006-04-18 12_03_06.flac' tags=bell|binaural|doorbell|environmental-sounds-research|home|intercom|pho
+-- chime_dingdong (4)
+     361564 [chime:name:Ding] 'Ding Dong' tags=Bell|Ding|Dong
+     417858 [chime:name:DOORBELL] 'SFX_DOORBELL_EXT.wav' tags=416|633|Bell|Doorbell|Exterier|Field-recording|Gate|door
+     331569 [chime:tags:ding] 'Bell2.wav' tags=bell|bells|chime|ding
+     415164 [chime:name:doorbell] "doorbell 80's-1.wav" tags=80s|dingdong|doorbell
+-- mechanical_handbell (2)
+      77892 [handbell:tags:mechanical] 'Ding-dong-ding-dong.wav' tags=bells|ding-dong|gears|mechanical
+     123350 [handbell:name:mechanical] 'mechanical doorbell edited.wav' tags=doorbell|mechanical|twist
+-- not_doorbell (2)
+     192761 [shop_entrance:name:shop] 'Ryuuzan_shop_door_bell00.wav' tags=bell|ding|door|shop
+     243607 [clock:name:CLOCK] 'CLOCK_DING-DONG_bright.aiff' tags=chime|chiming|clock|dong|hour
+-- ringing_bell_electric (3)
+     275629 [ringing:tags:ringing] 'Doorbell apartment front door' tags=apartment|bell|door|doorbell|front|ring|ringing
+      70102 [ringing:tags:ring] 'large_doorbell.wav' tags=bell|big|ding|dong|door|doorbell|large|ring
+     383976 [ringing:desc:ringing] 'Doorbell.wav' tags=Doorbell|Tuerklingel|flat|inside
+-- unknown (2)
+     268074 [missing_metadata:] 'nan' tags=nan
+     268076 [missing_metadata:] 'nan' tags=nan
