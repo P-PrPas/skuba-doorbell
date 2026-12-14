@@ -8,6 +8,8 @@ dependencies = [
   "pyyaml", "tabulate", "soxr", "huggingface_hub", "pyarrow", "matplotlib",
   # Phase 3 pretrained taggers (torch 2.11.0+cu126 / torchvision 0.26.0 / torchaudio 2.11.0 from https://download.pytorch.org/whl/cu126; source scripts/gpu_env.sh for libcuda)
   "transformers", "safetensors", "torch==2.11.0", "torchvision==0.26.0", "torchaudio==2.11.0", "torchlibrosa", "tensorflow-cpu", "tf_keras", "h5py",
+  # Trial 6 ONNX export + parity
+  "onnx", "onnxruntime", "onnxscript",
 ]
 
 [build-system]
