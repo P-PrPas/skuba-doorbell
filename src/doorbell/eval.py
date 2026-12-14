@@ -224,25 +224,26 @@ def real_mask(ev):
     return (~ev.source.astype(str).str.startswith("synth")).values
 
 
-def evaluate_pp(scores, ev, hop_s, k, thr, hours, ign=None):
+def evaluate_pp(scores, ev, hop_s, k, thr, hours, ign=None, tune_mask=None):
     d = detect(smooth(scores, k), thr, hop_s)
     hit, lat, fa = match(d, ev.on_g.values, ev.off_g.values, ign=ign)
     rm = real_mask(ev)
     rec_all = float(hit.mean()); rec_real = float(hit[rm].mean()) if rm.any() else float("nan"); rec_syn = float(hit[~rm].mean()) if (~rm).any() else float("nan")
-    return dict(k=int(k), thr=float(thr), recall=rec_real if TUNE_ON_REAL else rec_all, recall_all=rec_all, recall_real=rec_real, recall_synth=rec_syn,
+    rec_tune = float(hit[tune_mask].mean()) if tune_mask is not None and tune_mask.any() else None  # Trial 5: curated tuning (mask over events)
+    return dict(k=int(k), thr=float(thr), recall=rec_tune if rec_tune is not None else (rec_real if TUNE_ON_REAL else rec_all), recall_all=rec_all, recall_real=rec_real, recall_synth=rec_syn,
                 fa=int(fa), fa_per_h=fa / hours,
                 lat_median=float(np.nanmedian(lat)) if hit.any() else float("nan"),
                 lat_p90=float(np.nanpercentile(lat, 90)) if hit.any() else float("nan"), n_events=len(ev), hit=hit)
 
 
-def grid_search(scores, ev, hop_s, hours, ks=(1, 2, 3, 5, 8, 12, 20, 30), max_fa_h=1.0, ign=None):
+def grid_search(scores, ev, hop_s, hours, ks=(1, 2, 3, 5, 8, 12, 20, 30), max_fa_h=1.0, ign=None, tune_mask=None):
     best = None
     for k in ks:
         s = smooth(scores, k)
         qs = 1 - np.logspace(-6, -0.5, 140)
         cands = np.unique(np.r_[np.quantile(s, qs), np.linspace(s.min(), s.max(), 60)[1:-1]])
         for thr in cands:
-            r = evaluate_pp(scores, ev, hop_s, k, thr, hours, ign)
+            r = evaluate_pp(scores, ev, hop_s, k, thr, hours, ign, tune_mask)
             if r["fa_per_h"] > max_fa_h:
                 continue
             key = (r["recall"], -r["fa_per_h"], -(r["lat_median"] if r["lat_median"] == r["lat_median"] else 99), -k)

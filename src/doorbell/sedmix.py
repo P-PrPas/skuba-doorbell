@@ -44,7 +44,11 @@ def event_mask(x, rel_db=-25.0, abs_db=-80.0):
 
 
 class SedMix:
-    def __init__(self, seed=1234):
+    def __init__(self, seed=1234, curated=None):
+        """curated (default: env DOORBELL_CURATED=1): Trial 5 metadata curation of the FSD50K/Freesound train positives (configs/doorbell_curation.yaml):
+        not_doorbell items leave the positive pools (bell-like ones become train hard negatives, class `curated_bell`), mechanical_handbell positives get weight x0.5."""
+        import os
+        self.curated = (os.environ.get("DOORBELL_CURATED", "0") == "1") if curated is None else curated
         self.seed = seed
         a = load_assignment(); a = a[a.split == "train"]
         self.pool = BGPool("train", a)
@@ -54,6 +58,15 @@ class SedMix:
         fs = pd.read_csv(ROOT / "data/raw/freesound/freesound_doorbells.csv"); fs = fs[fs.split == "train"].copy()
         fs["w"] = fs.train_quality.map(FS_W).fillna(0.3)
         self.pos["freesound"] = fs.reset_index(drop=True)
+        self.pos["fsd"] = self.pos["fsd"].assign(w=1.0)
+        if self.curated:
+            from .curation import train_map, curated_train_negatives, HANDBELL_W
+            tm = train_map()
+            for k in ("fsd", "freesound"):
+                d = self.pos[k]; sub = d.path.map(lambda q: tm.get(q, ("", False))[0])
+                d = d[sub != "not_doorbell"].copy(); d["w"] = d.w * np.where(sub[d.index] == "mechanical_handbell", HANDBELL_W, 1.0)
+                self.pos[k] = d.reset_index(drop=True)
+            self._curated_bell = curated_train_negatives()
         self.neg = {}
         for role, nrole in (("hard", "hard_negative"), ("knock", "knock"), ("general", "general_negative")):
             d = a[a.role == nrole].reset_index(drop=True); d["cls"] = d.labels.astype(str).str.split(",").str[0]
@@ -62,6 +75,8 @@ class SedMix:
         fh = pd.read_csv(ROOT / "data/raw/freesound/freesound_hardnegs.csv")
         fh = fh[(fh.split == "train") & (~fh.ambiguous.astype(bool)) & (fh["class"] != "elevator_ambiguous")].reset_index(drop=True)
         fh["cls"] = fh["class"]
+        if self.curated:
+            fh = pd.concat([fh, pd.DataFrame(dict(path=self._curated_bell.path.values, cls="curated_bell"))], ignore_index=True)
         cls = fh.cls.value_counts(); w = np.sqrt(cls.values.astype(float)); w /= w.sum()
         self.neg["fs_hard"] = (fh, list(cls.index), w, {c: np.flatnonzero(fh.cls.values == c) for c in cls.index})
 
@@ -104,7 +119,7 @@ class SedMix:
             x = load_16k_mono(ROOT / r.path).astype(np.float64)
             if k == "audioset" and r.label_quality == "strong" and not pd.isna(r.crop_start_s):
                 x = x[int(r.crop_start_s * SR):int(np.ceil(r.crop_end_s * SR))]
-            w = float(r.w) if k != "fsd" else 1.0
+            w = float(r.w)
             if len(x) < 1600 or np.abs(x).max() < 1e-4:
                 continue
             return self._crop_around_active(x, 8.0, rng), r.path, w

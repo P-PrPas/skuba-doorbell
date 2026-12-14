@@ -19,18 +19,28 @@ ROOT = Path(__file__).resolve().parents[2]
 BEATS = CACHE_ROOT / "beats_w2"
 
 
-def load_base():
+def load_base(curated=False):
     from .headtrain import load_train
     Em, _, M = load_train("data/cache/trainmix_beats_w2")
-    return Em, M.label.values.astype(np.float32), M.role.values.astype(str), np.ones(len(M), np.float32)
+    y, w, role = M.label.values.astype(np.float32), np.ones(len(M), np.float32), M.role.values.astype(str)
+    if curated:  # Trial 5: metadata curation of the FSD50K train positives (not_doorbell -> hard negative / dropped, mechanical handbell weight 0.5)
+        from .curation import relabel_windows
+        y, w, keep, st = relabel_windows(y, w, M.src.fillna("").values); print("curation base:", st, flush=True)
+        Em, y, role, w = Em[keep], y[keep], role[keep], w[keep]
+    return Em, y, role, w
 
 
-def load_extra(d="data/cache/t4_trainwin_beats_w2"):
+def load_extra(d="data/cache/t4_trainwin_beats_w2", curated=False):
     Es, Ms = [], []
     for f in sorted(glob.glob(str(ROOT / d / "shard_*.npz"))):
         z = np.load(f); Es.append(z["emb"]); Ms.append(pd.read_json(io.StringIO(str(z["meta"]))))
-    M = pd.concat(Ms, ignore_index=True)
-    return np.concatenate(Es), M.label.values.astype(np.float32), ("x_" + M.role).values.astype(str), M.w.values.astype(np.float32), M
+    M = pd.concat(Ms, ignore_index=True); Ee = np.concatenate(Es)
+    y, w = M.label.values.astype(np.float32), M.w.values.astype(np.float32)
+    if curated:
+        from .curation import relabel_windows
+        y, w, keep, st = relabel_windows(y, w, M.src.fillna("").values); print("curation extra:", st, flush=True)
+        Ee, y, w, M = Ee[keep], y[keep], w[keep], M[keep].reset_index(drop=True)
+    return Ee, y, ("x_" + M.role).values.astype(str), w, M
 
 
 def train_head(E_tr, y, w, device="cuda:1", seed=0, hidden=512, drop=0.5, in_drop=0.2, wd=1e-2, lr=1e-3, bs=512, epochs=12, topk_frac=0.0, topk_lam=0.0, mu_sd=None):
@@ -83,16 +93,18 @@ class ValUnion:
         self.sc = pd.read_csv(BENCH / "val_long/stream/scenes.csv"); s2 = pd.read_csv(BENCH / "val_long2/stream/scenes.csv"); s2["start_s"] += E.UNION_SHIFT_S
         self.scenes = pd.concat([self.sc, s2], ignore_index=True)
         self.emb = np.concatenate([np.load(BEATS / "val_long_stream_emb.npy"), np.load(BEATS / "val_long2_stream_emb.npy")])
-        self.rm = E.real_mask(self.ev); self.hours = len(self.emb) / 3600
+        self.rm = E.real_mask(self.ev)
+        from .curation import curated_mask
+        self.cm = curated_mask(self.ev); self.hours = len(self.emb) / 3600
 
-    def select(self, scores, hop=1.0):
+    def select(self, scores, hop=1.0, curated=False):
         """-> dict(best op with recall_real at <=1 FA/h on the 36 h union, FA classes)"""
-        b = E.grid_search(scores, self.ev, hop, len(scores) * hop / 3600, ign=self.ign)
+        b = E.grid_search(scores, self.ev, hop, len(scores) * hop / 3600, ign=self.ign, tune_mask=self.cm if curated else None)
         d = E.detect(E.smooth(scores, b["k"]), b["thr"], hop)
         hit, lat, fa, used = E.match(d, self.ev.on_g.values, self.ev.off_g.values, ign=self.ign, return_used=True)
         seg1 = self.ev.part.values == "val_long"
         b = {k: v for k, v in b.items() if k != "hit"}
-        b["recall_real_val_long"] = float(hit[self.rm & seg1].mean()); b["recall_real_val_long2"] = float(hit[self.rm & ~seg1].mean())
+        b["recall_cur"] = float(hit[self.cm].mean()); b["recall_real_val_long"] = float(hit[self.rm & seg1].mean()); b["recall_real_val_long2"] = float(hit[self.rm & ~seg1].mean())
         b["fa_classes"] = self.fa_classes(d[~used])
         return b
 
