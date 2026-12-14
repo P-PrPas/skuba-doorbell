@@ -67,8 +67,14 @@ if __name__ == "__main__":
     if a.nchunks: files = files[: a.nchunks]
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True); t0 = time.time(); E, L = [], []
     rd = lambda f: sf.read(str(f), dtype="float32")[0]
+    def prefetch(fs, n=3):  # bounded read-ahead (ex.map would load the whole stream into RAM)
+        futs = [ex.submit(rd, f) for f in fs[:n]]
+        for j in range(len(fs)):
+            x = futs[j].result(); futs[j] = None
+            if j + n < len(fs): futs.append(ex.submit(rd, fs[j + n]))
+            yield x
     with ThreadPoolExecutor(2) as ex:
-        for i, x in enumerate(ex.map(rd, files)):
+        for i, x in enumerate(prefetch(files)):
             e, l = embed_wave(feats, x, win_s, hop_s, bs); E.append(e.astype(np.float16)); L.append(l.astype(np.float16))
             if i % 10 == 0: print(i, len(files), f"{time.time()-t0:.0f}s", flush=True)
     E, L = np.concatenate(E), np.concatenate(L)
