@@ -23,13 +23,16 @@ for s in sys.argv[1:]:
     d = ROOT / "data/mining" / s / "stream"; paths = set()
     for f, cols in (("scenes.csv", ["source"]), ("distractors.csv", ["source_path"]), ("events.csv", ["source"])):
         if (d / f).exists():
-            x = pd.read_csv(d / f)
+            try: x = pd.read_csv(d / f)
+            except pd.errors.EmptyDataError: continue
             for c in cols:
                 if c not in x: continue
                 for v in x[c].dropna().astype(str):
-                    for t in re.split(r"&|\(\+\d+ tonal clips\)", v):
+                    for t in re.split(r"[&|]|\(\+\d+ tonal clips\)", v):
                         t = t.strip().removeprefix("audioset:").removeprefix("fsd50k:")
                         if t.startswith("data/"): paths.add(t)
     unk = [p for p in paths if p not in split]; nontrain = [p for p in paths if split.get(p) not in (None, "train")]
     g = {str(grp[p]) for p in paths if p in grp}
     print(f"{s}: {len(paths)} distinct recorded source files, {len(g)} groups; not found in any manifest: {len(unk)} (e.g. {unk[:2]}); non-train rows: {len(nontrain)}; groups in val/test: {len(g & vt)}")
+x = trg & vt
+if x: print("overlapping groups (train∩val/test):", list(x)[:5], [ (df.name if hasattr(df,'name') else '', ) for df in ()])
