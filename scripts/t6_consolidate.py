@@ -1,9 +1,9 @@
 #!/usr/bin/env python
 """Merge data/distill/{mix,mine}/shard_*.npz into data/distill/audio.npy (int16 memmap [N,160000]) + labels.npz (gt uint8 [N,250], w, tz [N,10], tparts, kind, meta). Idempotent."""
-import json, sys, glob
+import json, sys, glob, os
 from pathlib import Path
 import numpy as np
-ROOT = Path(__file__).resolve().parents[1]; D = ROOT / "data/distill"
+ROOT = Path(__file__).resolve().parents[1]; D = ROOT / os.environ.get("DISTILL_DIR", "data/distill")
 files = sorted(glob.glob(str(D / "mix/shard_*.npz"))) + sorted(glob.glob(str(D / "mine/shard_*.npz")))
 sizes = []
 for f in files:

@@ -22,7 +22,7 @@ ap.add_argument("--init", default="", help="continue from a student checkpoint")
 a = ap.parse_args()
 OUT = ROOT / "data/students" / a.name; OUT.mkdir(parents=True, exist_ok=True); json.dump(vars(a), open(OUT / "args.json", "w"))
 torch.manual_seed(a.seed); np.random.seed(a.seed); dev = torch.device(a.device)
-D = ROOT / "data/distill"; L = np.load(D / "labels.npz"); gt, wq, tz, kind = L["gt"], L["w"], L["tz"], L["kind"]; N = len(tz)
+D = ROOT / os.environ.get("DISTILL_DIR", "data/distill"); L = np.load(D / "labels.npz"); gt, wq, tz, kind = L["gt"], L["w"], L["tz"], L["kind"]; N = len(tz)
 sw = np.ones(N); sw[kind == "mine_top"] = a.w_top; sw[kind == "mine_mid"] = a.w_mid
 print(f"windows {N}; sampling weights: mix {np.sum(sw[~np.char.startswith(kind.astype(str), 'mine')]):.0f} mine {np.sum(sw[np.char.startswith(kind.astype(str), 'mine')]):.0f}", flush=True)
 
