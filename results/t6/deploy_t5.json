@@ -1,0 +1,34 @@
+{
+ "what": "teacher",
+ "params": {
+  "beats_head": 91110783,
+  "fpasst": 89109118,
+  "cnn14": 81033231
+ },
+ "params_total": 261253132,
+ "gpu_ms": {
+  "beats_head": 21.890942938625813,
+  "fpasst": 11.654727160930634,
+  "cnn14_fp32": 4.569857381284237
+ },
+ "vram_mb_members_fp16_beats_fpasst": 556.68505859375,
+ "note": "CNN14 fp32 (BatchNorm/logmel fp32 path) not included in the fp16 numbers; see cnn14_fp32",
+ "gpu_ms_total": 38.11552748084068,
+ "weights_mb_fp16": 498.3008041381836,
+ "rtx3050_est_ms_total": [
+  114.34658244252205,
+  152.46210992336273
+ ],
+ "cpu_ms_1t": 1366.1081846803427,
+ "cpu_ms_1t_members": {
+  "beats_head": 348.5262282192707,
+  "fpasst": 786.9649827480316,
+  "cnn14": 230.61697371304035
+ },
+ "cpu_ms_4t": 496.4794013649225,
+ "cpu_ms_4t_members": {
+  "beats_head": 156.731765717268,
+  "fpasst": 270.83535492420197,
+  "cnn14": 68.91228072345257
+ }
+}

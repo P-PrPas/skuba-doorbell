@@ -17,13 +17,13 @@ ap.add_argument("--name", required=True); ap.add_argument("--key", default="fram
 ap.add_argument("--bs", type=int, default=64); ap.add_argument("--lr", type=float, default=1e-3); ap.add_argument("--lr-head", type=float, default=0.0, help="0: same as --lr"); ap.add_argument("--wd", type=float, default=0.01); ap.add_argument("--warmup", type=int, default=300)
 ap.add_argument("--lam-gt", type=float, default=0.5); ap.add_argument("--alpha", type=float, default=1.0); ap.add_argument("--tau", type=float, default=1.0); ap.add_argument("--beta", type=float, default=0.05)
 ap.add_argument("--gamma", type=float, default=4.0); ap.add_argument("--lam-aud", type=float, default=0.02); ap.add_argument("--p-crop", type=float, default=0.5)
-ap.add_argument("--w-top", type=float, default=3.0); ap.add_argument("--w-mid", type=float, default=1.5); ap.add_argument("--workers", type=int, default=3); ap.add_argument("--save-every", type=int, default=2000); ap.add_argument("--seed", type=int, default=1)
+ap.add_argument("--w-top", type=float, default=3.0); ap.add_argument("--w-mid", type=float, default=1.5); ap.add_argument("--w-s", type=float, default=2.0); ap.add_argument("--workers", type=int, default=3); ap.add_argument("--save-every", type=int, default=2000); ap.add_argument("--seed", type=int, default=1)
 ap.add_argument("--init", default="", help="continue from a student checkpoint"); ap.add_argument("--gain-db", type=float, default=4.0)
 a = ap.parse_args()
 OUT = ROOT / "data/students" / a.name; OUT.mkdir(parents=True, exist_ok=True); json.dump(vars(a), open(OUT / "args.json", "w"))
 torch.manual_seed(a.seed); np.random.seed(a.seed); dev = torch.device(a.device)
 D = ROOT / os.environ.get("DISTILL_DIR", "data/distill"); L = np.load(D / "labels.npz"); gt, wq, tz, kind = L["gt"], L["w"], L["tz"], L["kind"]; N = len(tz)
-sw = np.ones(N); sw[kind == "mine_top"] = a.w_top; sw[kind == "mine_mid"] = a.w_mid
+sw = np.ones(N); sw[kind == "mine_top"] = a.w_top; sw[kind == "mine_mid"] = a.w_mid; sw[(kind == "mine_s_top") | (kind == "mine_s_gap")] = a.w_s
 print(f"windows {N}; sampling weights: mix {np.sum(sw[~np.char.startswith(kind.astype(str), 'mine')]):.0f} mine {np.sum(sw[np.char.startswith(kind.astype(str), 'mine')]):.0f}", flush=True)
 
 class DS(Dataset):

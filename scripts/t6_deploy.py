@@ -49,27 +49,20 @@ if a.what == "student":
         with torch.inference_mode(): res[f"cpu_ms_{th}t"] = float(np.median(_time(lambda: net(x), 30, 5, False)))
     torch.set_num_threads(1)
     if dev.type == "cuda":
-        torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats(dev); base = torch.cuda.memory_allocated(dev)
-        net = net.half().to(dev); xg = x.half().to(dev) if False else x.to(dev)
-        # fp16 net, fp32 mel -> run mel in fp32 then cast: emulate deployment with autocast
-        def step():
-            with torch.inference_mode(), torch.autocast("cuda", dtype=torch.float16): return net.float()(xg) if False else net(xg)
-        net = net.float()   # keep weights fp32 for the front end; conv net runs in fp16 autocast (deployed weights = fp16: counted below)
-        step(); torch.cuda.synchronize(); res["vram_mb_autocast_fp32_weights"] = torch.cuda.max_memory_allocated(dev) / 2 ** 20
-        # true fp16 weights: halve everything except the mel basis path
-        net.half(); net.S.mel.float(); 
+        torch.zeros(1, device=dev); torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats(dev)
+        net = net.to(dev); net.S.m.half(); net.half(); net.S.mel.float(); xg = x.to(dev)   # fp16 weights; fp32 mel front end (basis/mel bank), activations fp16 after the mel
         class H(torch.nn.Module):
             def __init__(s, n): super().__init__(); s.n = n
             def forward(s, x):
                 mel = s.n.S.mel(x); h = s.n.S.m.model(mel.half())[:, -25:]; return torch.logsumexp(h @ s.n.W.T + s.n.b, -1).max(1).values.float()
-        hn = H(net).eval(); torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats(dev)
+        hn = H(net).eval()
         with torch.inference_mode(): hn(xg)
-        torch.cuda.synchronize(); res["vram_mb"] = torch.cuda.max_memory_allocated(dev) / 2 ** 20; res["weights_mb_fp16"] = sum(p.numel() * p.element_size() for p in net.parameters()) / 2 ** 20; res["ctx_mb_nvsmi"] = ctx_mb()
+        torch.cuda.synchronize(); res["vram_mb"] = torch.cuda.max_memory_allocated(dev) / 2 ** 20; res["weights_mb"] = sum(p.numel() * p.element_size() for p in net.parameters()) / 2 ** 20; res["ctx_mb_nvsmi"] = ctx_mb()
         f = lambda: hn(xg)
         with torch.inference_mode():
             res["gpu_ms_eager"] = float(np.median(_time(f, 200, 50, True)))
-            g = torch.cuda.CUDAGraph(); s = torch.cuda.Stream()
-            with torch.cuda.stream(s):
+            g = torch.cuda.CUDAGraph(); st = torch.cuda.Stream()
+            with torch.cuda.stream(st):
                 for _ in range(3): f()
             torch.cuda.synchronize()
             with torch.cuda.graph(g): out = f()
