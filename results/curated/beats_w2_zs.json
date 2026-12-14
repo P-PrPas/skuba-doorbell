@@ -1,0 +1,657 @@
+{
+ "model": "beats_w2_zs",
+ "tune": "val_union",
+ "hop": 1.0,
+ "n_real_test": 248,
+ "n_cur_test": 217,
+ "n_real_val": 398,
+ "n_cur_val": 365,
+ "official": {
+  "k": 1,
+  "thr": 0.5143454074859619,
+  "val_recall_in_sample": 0.36180904522613067,
+  "val_fa_h": 0.9166666666666666,
+  "fa": 12,
+  "fa_h": 0.5,
+  "fa_h_ci": [
+   0.25835729619675907,
+   0.8733993770073734
+  ],
+  "real_recall": 0.3870967741935484,
+  "real_ci": [
+   0.2969383498420137,
+   0.4745114656031904
+  ],
+  "cur_recall": 0.4377880184331797,
+  "cur_ci": [
+   0.34090654300856094,
+   0.5341911764705882
+  ],
+  "lat_median": 1.2502190249506384,
+  "by_subtype": {
+   "chime_dingdong": {
+    "recall": 0.5,
+    "n_events": 22,
+    "n_sources": 8,
+    "n_hit": 11
+   },
+   "electronic_melody": {
+    "recall": 0.6923076923076923,
+    "n_events": 13,
+    "n_sources": 4,
+    "n_hit": 9
+   },
+   "ringing_bell_electric": {
+    "recall": 0.2692307692307692,
+    "n_events": 26,
+    "n_sources": 6,
+    "n_hit": 7
+   },
+   "buzzer": {
+    "recall": 0.0,
+    "n_events": 8,
+    "n_sources": 2,
+    "n_hit": 0
+   },
+   "mechanical_handbell": {
+    "recall": 0.5,
+    "n_events": 14,
+    "n_sources": 4,
+    "n_hit": 7
+   },
+   "audioset_strong": {
+    "recall": 0.4552238805970149,
+    "n_events": 134,
+    "n_sources": 46,
+    "n_hit": 61
+   },
+   "not_doorbell": {
+    "recall": 0.03225806451612903,
+    "n_events": 31,
+    "n_sources": 10,
+    "n_hit": 1
+   },
+   "synthetic": {
+    "recall": 0.05555555555555555,
+    "n_events": 270,
+    "n_sources": 132,
+    "n_hit": 15
+   }
+  },
+  "never_detected_sources": [
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/24Y8aIUFepo.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/5frU7dK3VSw.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/9DJVHVONlao.flac",
+    "st": "audioset_strong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/EbI0_rtgvXw.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/FwlNz4gc9s0.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/INZwiQGobsQ.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/PB3VhxPnYIQ.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/UCsiHG_4wkk.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/UbyMM3iddJA.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/WTyKu3_Fc0I.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/Wtcq4hUciM0.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/_Uf47SnKl5Q.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/b5CyS0QqX3o.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/gCjsKL1Mqjk.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/gWWts-XQiTI.flac",
+    "st": "audioset_strong",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/kDwLN8_XS4Y.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/kzB1fnjEX0I.flac",
+    "st": "audioset_strong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/qCMCR45l55c.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/tEFlN-xm9Rs.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/uA3bpAQV_hE.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/131560.wav",
+    "st": "buzzer",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/131989.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/168029.wav",
+    "st": "chime_dingdong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/2539.wav",
+    "st": "ringing_bell_electric",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/263078.wav",
+    "st": "ringing_bell_electric",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/317330.wav",
+    "st": "electronic_melody",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/330400.wav",
+    "st": "ringing_bell_electric",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/331680.wav",
+    "st": "not_doorbell",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/332563.wav",
+    "st": "buzzer",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/342654.wav",
+    "st": "not_doorbell",
+    "n": 6,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/345275.wav",
+    "st": "chime_dingdong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/347400.wav",
+    "st": "chime_dingdong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/348322.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/397621.wav",
+    "st": "mechanical_handbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/397919.wav",
+    "st": "ringing_bell_electric",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/399092.wav",
+    "st": "not_doorbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/400695.wav",
+    "st": "not_doorbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/403213.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/426594.wav",
+    "st": "not_doorbell",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/57771.wav",
+    "st": "not_doorbell",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/81065.wav",
+    "st": "mechanical_handbell",
+    "n": 4,
+    "n_hit": 0
+   }
+  ],
+  "n_sources_real": 80,
+  "n_sources_curated": 70
+ },
+ "curated": {
+  "k": 1,
+  "thr": 0.5143454074859619,
+  "val_recall_in_sample": 0.3917808219178082,
+  "val_fa_h": 0.9166666666666666,
+  "fa": 12,
+  "fa_h": 0.5,
+  "fa_h_ci": [
+   0.25835729619675907,
+   0.8733993770073734
+  ],
+  "real_recall": 0.3870967741935484,
+  "real_ci": [
+   0.2969383498420137,
+   0.4745114656031904
+  ],
+  "cur_recall": 0.4377880184331797,
+  "cur_ci": [
+   0.34090654300856094,
+   0.5341911764705882
+  ],
+  "lat_median": 1.2502190249506384,
+  "by_subtype": {
+   "chime_dingdong": {
+    "recall": 0.5,
+    "n_events": 22,
+    "n_sources": 8,
+    "n_hit": 11
+   },
+   "electronic_melody": {
+    "recall": 0.6923076923076923,
+    "n_events": 13,
+    "n_sources": 4,
+    "n_hit": 9
+   },
+   "ringing_bell_electric": {
+    "recall": 0.2692307692307692,
+    "n_events": 26,
+    "n_sources": 6,
+    "n_hit": 7
+   },
+   "buzzer": {
+    "recall": 0.0,
+    "n_events": 8,
+    "n_sources": 2,
+    "n_hit": 0
+   },
+   "mechanical_handbell": {
+    "recall": 0.5,
+    "n_events": 14,
+    "n_sources": 4,
+    "n_hit": 7
+   },
+   "audioset_strong": {
+    "recall": 0.4552238805970149,
+    "n_events": 134,
+    "n_sources": 46,
+    "n_hit": 61
+   },
+   "not_doorbell": {
+    "recall": 0.03225806451612903,
+    "n_events": 31,
+    "n_sources": 10,
+    "n_hit": 1
+   },
+   "synthetic": {
+    "recall": 0.05555555555555555,
+    "n_events": 270,
+    "n_sources": 132,
+    "n_hit": 15
+   }
+  },
+  "never_detected_sources": [
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/24Y8aIUFepo.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/5frU7dK3VSw.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/9DJVHVONlao.flac",
+    "st": "audioset_strong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/EbI0_rtgvXw.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/FwlNz4gc9s0.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/INZwiQGobsQ.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/PB3VhxPnYIQ.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/UCsiHG_4wkk.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/UbyMM3iddJA.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/WTyKu3_Fc0I.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/Wtcq4hUciM0.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/_Uf47SnKl5Q.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/b5CyS0QqX3o.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/gCjsKL1Mqjk.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/gWWts-XQiTI.flac",
+    "st": "audioset_strong",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/kDwLN8_XS4Y.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/kzB1fnjEX0I.flac",
+    "st": "audioset_strong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/qCMCR45l55c.flac",
+    "st": "audioset_strong",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/tEFlN-xm9Rs.flac",
+    "st": "audioset_strong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "audioset:data/raw/audioset/audio/eval/uA3bpAQV_hE.flac",
+    "st": "audioset_strong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/131560.wav",
+    "st": "buzzer",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/131989.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/168029.wav",
+    "st": "chime_dingdong",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/2539.wav",
+    "st": "ringing_bell_electric",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/263078.wav",
+    "st": "ringing_bell_electric",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/317330.wav",
+    "st": "electronic_melody",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/330400.wav",
+    "st": "ringing_bell_electric",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/331680.wav",
+    "st": "not_doorbell",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/332563.wav",
+    "st": "buzzer",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/342654.wav",
+    "st": "not_doorbell",
+    "n": 6,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/345275.wav",
+    "st": "chime_dingdong",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/347400.wav",
+    "st": "chime_dingdong",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/348322.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/397621.wav",
+    "st": "mechanical_handbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/397919.wav",
+    "st": "ringing_bell_electric",
+    "n": 5,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/399092.wav",
+    "st": "not_doorbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/400695.wav",
+    "st": "not_doorbell",
+    "n": 3,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/403213.wav",
+    "st": "not_doorbell",
+    "n": 2,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/426594.wav",
+    "st": "not_doorbell",
+    "n": 1,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/57771.wav",
+    "st": "not_doorbell",
+    "n": 4,
+    "n_hit": 0
+   },
+   {
+    "src": "fsd50k:data/raw/fsd50k/FSD50K.eval_audio/81065.wav",
+    "st": "mechanical_handbell",
+    "n": 4,
+    "n_hit": 0
+   }
+  ],
+  "n_sources_real": 80,
+  "n_sources_curated": 70
+ },
+ "label": "[T3] BEATs AS2M zero-shot (2s/1s)",
+ "commit": "d582bac"
+}

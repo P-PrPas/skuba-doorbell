@@ -1,5 +1,11 @@
 # Leaderboard Trial 4 (SKUBA-DB-Bench v2; post-processing tuned on val_long + val_long2 = 36 h)
 
+> **Trial 5 addendum (curated headline, parallel to the official one).** The official headline column below is UNCHANGED. A second, *curated* headline is reported in
+> `results/LEADERBOARD_v2_curated.md` (computed from the same saved scores, no re-inference): real events whose Freesound metadata subtype (rules in `configs/doorbell_curation.yaml`,
+> output `results/curation/doorbell_subtypes.csv`) is not `not_doorbell` (bicycle bells, clocks, airplane chimes, train/PA chimes, shop-door bells ... ). `not_doorbell` events stay in the stream
+> (a detection inside one is neither a hit nor a FA) and are not turned into negatives. Post-processing for the curated column is tuned on CURATED val events. Recall per subtype is listed there too.
+> Curation uses human metadata only, never model scores.
+
 | date | model | commit | **real stream recall @<=1FA/h, val_union(36h)-tuned [95% CI by source]** | test FA/h [Poisson 95% CI] | val_union real recall (in-sample) / val FA/h | oracle real recall @0.5/1/2 FA/h | all-events recall | synth-event recall | median latency (s) | near-arena: real recall SNR>=5 [CI] | near-arena: FA/h excl tonal+crowd music [CI] | recall@snr0 (clip) | clip AUPRC (hard) | recall speaker | recall synth-unseen | knock FPR clip / stream | k, thr |
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 | 2026-12-14 | [T3] PANNs CNN14 zero-shot | d582bac | **0.302** [0.23, 0.38] | 0.92 [0.57, 1.39] | 0.284 / 0.89 | 0.26 / 0.30 / 0.38 | 0.199 | 0.104 | 1.50 | 0.396 [0.29, 0.50] | 1.03 [0.61, 1.62] | 0.179 | 0.747 | 0.289 | 0.139 | 0.000 / 0.000 | 3, 0.484 |
@@ -15,3 +21,4 @@
 | 2026-12-14 | [T4b] SED fPaSST FT n4 + mined windows, round 1 (6k steps) | d582bac | **0.411** [0.32, 0.50] | 0.75 [0.44, 1.19] | 0.276 / 1.00 | 0.34 / 0.45 / 0.50 | 0.230 | 0.063 | 1.27 | 0.490 [0.38, 0.60] | 0.91 [0.52, 1.48] | 0.306 | 0.852 | 0.323 | 0.159 | 0.000 / 0.000 | 1, 0.845 |
 | 2026-12-14 | [T4-ens] val-selected: 0.6 BEATs-MLP(mined r3) + 0.2 SED FT(mined r1) + 0.2 CNN14 zs (logit mean) | bb2f1a9 | **0.488** [0.39, 0.58] | 0.88 [0.54, 1.34] | 0.425 / 0.97 | 0.44 / 0.49 / 0.51 | 0.288 | 0.104 | 1.25 | 0.564 [0.45, 0.68] | 0.74 [0.39, 1.27] | 0.268 | 0.832 | 0.315 | 0.118 | 0.000 / 0.013 | 1, 0.396 |
 | 2026-12-14 | [T4b-control] SED fPaSST FT n4 continued 6k steps, NO mined windows | bb2f1a9 | **0.347** [0.26, 0.43] | 0.21 [0.07, 0.49] | 0.239 / 0.94 | 0.36 / 0.44 / 0.48 | 0.180 | 0.026 | 1.28 | 0.389 [0.29, 0.49] | 0.11 [0.01, 0.41] | 0.281 | 0.831 | 0.302 | 0.118 | 0.000 / 0.000 | 1, 0.973 |
+| 2026-12-14 | [T5a] BEATs w2 + MLP, CURATED labels, mined round 1 (D config) | c2e7175 | **0.371** [0.28, 0.46] | 0.38 [0.17, 0.71] | 0.327 / 0.92 | 0.38 / 0.44 / 0.48 | 0.208 | 0.059 | 1.39 | 0.463 [0.35, 0.58] | 0.29 [0.09, 0.67] | 0.230 | 0.767 | 0.208 | 0.096 | 0.000 / 0.013 | 1, 0.569 |
