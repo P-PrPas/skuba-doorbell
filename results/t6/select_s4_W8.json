@@ -1,0 +1,38 @@
+[
+ {
+  "k": 1,
+  "thr": 0.4453415870666504,
+  "recall": 0.3835616438356164,
+  "recall_all": 0.29081632653061223,
+  "recall_real": 0.35175879396984927,
+  "recall_synth": 0.22797927461139897,
+  "fa": 32,
+  "fa_per_h": 0.8888888888888888,
+  "lat_median": 1.2421854594836077,
+  "lat_p90": 2.4004312647273776,
+  "n_events": 784,
+  "recall_cur": 0.3835616438356164,
+  "recall_real_val_long": 0.366412213740458,
+  "recall_real_val_long2": 0.3445692883895131,
+  "fa_classes": {
+   "Ringtone": 9,
+   "bg:tonal_music": 6,
+   "Tubular bells": 5,
+   "bg:household": 3,
+   "bg:speech": 1,
+   "Ding": 1,
+   "Music": 1,
+   "Fire alarm": 1,
+   "Alarm clock": 1,
+   "bg:quiet": 1,
+   "Cowbell": 1,
+   "Bell": 1,
+   "Reversing beeps": 1
+  },
+  "ckpt": "data/students/s4_mn10_it2b/step8000.pt",
+  "W": 8,
+  "auprc_hard_real": 0.7852007664356764,
+  "auprc_hard": 0.934988318538367,
+  "secs": 227.95923614501953
+ }
+]
