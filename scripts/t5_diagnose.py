@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Trial 5 diagnostics for one scored row (results/scores_v2/NAME) at the CURATED val_union-tuned operating point (test only for reporting):
 per-subtype recall, curated sources never detected (Freesound name / AudioSet ytid, subtype, #events, SNR range), stream recall by SNR bucket (real, curated).
-usage: DOORBELL_BENCH=v2 t5_diagnose.py NAME [--out results/t5/diag_NAME.md]"""
+usage: DOORBELL_BENCH=v2 t5_diagnose.py NAME [--out results/trials/t5/diag_NAME.md]"""
 import argparse, sys, json
 from pathlib import Path
 import numpy as np, pandas as pd

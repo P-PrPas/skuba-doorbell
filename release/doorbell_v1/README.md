@@ -72,7 +72,7 @@ done: 600 s of audio
 
 เลือก (k, threshold) จาก **val_union 36 ชม. ด้วย curated events** (131 real / 122 curated events) โดย harness grid search → recall สูงสุดภายใต้งบ FA/h ของ preset นั้น; cooldown 3 s ทุก preset.
 ค่า TEST (24 ชม., 248 real / 217 curated events, frozen benchmark) ใช้ **รายงานเท่านั้น** ไม่ได้ใช้เลือก; CI = bootstrap ตาม source (recall), Poisson (FA/h).
-Near-arena = real events ที่ SNR ≥ 5 dB. ข้อมูลทั้งหมดอยู่ใน `presets.json` (รายละเอียดมากขึ้น: `results/t7/presets.json`)
+Near-arena = real events ที่ SNR ≥ 5 dB. ข้อมูลทั้งหมดอยู่ใน `presets.json` (รายละเอียดมากขึ้น: `results/trials/t7/presets.json`)
 
 | preset | k, thr | val curated recall | val FA/h | TEST curated recall [CI] | TEST official recall [CI] | TEST FA/h [CI] | near-arena recall [CI] | FA/h นอกฉากดนตรี |
 |--|--|--|--|--|--|--|--|--|
@@ -110,7 +110,7 @@ batch 1, 1 hop = 1 inference ของ window 4 s (`bench_latency.py`, median / 
 
 ## ผลการประเมิน (SKUBA-DB-Bench v2 test, frozen, 24 ชม. synthetic-scene stream)
 
-Operating point = `balanced` (thr จาก val_union; ยืนยันตรงกับ `results/LEADERBOARD_v2_curated.md` แถว "[RELEASE CANDIDATE]"). ตัวเลขทั้งหมดเป็น event-level recall ใน stream, tolerance ตาม harness (detection ใน [onset, offset+1 s]).
+Operating point = `balanced` (thr จาก val_union; ยืนยันตรงกับ `results/leaderboards/v2_curated.md` แถว "[RELEASE CANDIDATE]"). ตัวเลขทั้งหมดเป็น event-level recall ใน stream, tolerance ตาม harness (detection ใน [onset, offset+1 s]).
 
 | metric | ค่า |
 |--|--|
@@ -138,7 +138,7 @@ Operating point = `balanced` (thr จาก val_union; ยืนยันตร�
 |--|--|--|--|--|--|
 | real recall (n) | 0.294 (51) | 0.354 (48) | 0.462 (52) | 0.619 (42) | 0.618 (55) |
 
-ตัวเลข condition/SNR ของ preset อื่นอยู่ใน `results/t7/presets.json`. CI ของตัวเลขย่อย (n ต่ำ) กว้างมาก อ่านเป็นแนวโน้มเท่านั้น.
+ตัวเลข condition/SNR ของ preset อื่นอยู่ใน `results/trials/t7/presets.json`. CI ของตัวเลขย่อย (n ต่ำ) กว้างมาก อ่านเป็นแนวโน้มเท่านั้น.
 
 ## ข้อจำกัดที่ทราบ (Known limitations)
 
@@ -184,15 +184,15 @@ CPU-only: 10 passed, 1 skipped (CUDA).
 
 ## สร้างมาอย่างไร (how it was built)
 
-1. Benchmark: SKUBA-DB-Bench v2 (แยก split ตาม source group, test frozen, threshold เลือกบน val เท่านั้น) — `PLAN.md`, `results/bench_v2.md`, `results/curation/summary.md` (นิยาม curated / subtype)
-2. Teacher ensemble T4 (261 M params): 0.6 × BEATs+MLP head (mined hard negatives) + 0.2 × fPaSST SED fine-tuned + 0.2 × PANNs CNN14 zero-shot — `results/trial4_summary.md`, `results/LEADERBOARD_v2_curated.md`
+1. Benchmark: SKUBA-DB-Bench v2 (แยก split ตาม source group, test frozen, threshold เลือกบน val เท่านั้น) — `PLAN.md`, `results/benchmark/bench_v2.md`, `results/curation/summary.md` (นิยาม curated / subtype)
+2. Teacher ensemble T4 (261 M params): 0.6 × BEATs+MLP head (mined hard negatives) + 0.2 × fPaSST SED fine-tuned + 0.2 × PANNs CNN14 zero-shot — `results/trials/t4/summary.md`, `results/leaderboards/v2_curated.md`
 3. Distillation เข้า student `frame_mn10` (PretrainedSED AudioSet-strong init): ข้อมูล train split เท่านั้น — curated SedMix mixtures 110 k windows + 18 k windows ที่ mine จาก 48 ชม. negative stream + 11 k windows ที่ mine จาก student เอง,
-   target = GT frame labels + soft/logit ของ teacher; เลือก checkpoint (s4 step 8000) และ window W = 4 s จาก val เท่านั้น — `results/trial6_summary.md`, `results/t6/select_*.json`, `src/doorbell/student.py`, `scripts/t6_*.py`
-4. Export ONNX (mel front end เขียนใหม่ด้วย conv1d/matmul, ตรวจ parity กับ torch max |Δ| 2.4e-6) — `scripts/t6_onnx.py`, `student_frame_mn10_W4.parity.json`; presets — `scripts/t7_presets.py`, `results/t7/presets.md`
+   target = GT frame labels + soft/logit ของ teacher; เลือก checkpoint (s4 step 8000) และ window W = 4 s จาก val เท่านั้น — `results/trials/t6/summary.md`, `results/trials/t6/select_*.json`, `src/doorbell/student.py`, `scripts/t6_*.py`
+4. Export ONNX (mel front end เขียนใหม่ด้วย conv1d/matmul, ตรวจ parity กับ torch max |Δ| 2.4e-6) — `scripts/t6_onnx.py`, `student_frame_mn10_W4.parity.json`; presets — `scripts/t7_presets.py`, `results/trials/t7/presets.md`
 
 ## ข้อมูล / ลิขสิทธิ์ / attribution
 
-- Freesound clips ที่เราดึงเอง (train) เป็น CC0 หรือ CC BY — รายการ attribution ของ CC BY: `results/freesound_attribution.md`
+- Freesound clips ที่เราดึงเอง (train) เป็น CC0 หรือ CC BY — รายการ attribution ของ CC BY: `results/benchmark/freesound_attribution.md`
 - AudioSet: annotation ภายใต้ CC BY 4.0 (เสียงมาจาก YouTube); FSD50K: license แยกรายคลิป (CC0 / CC BY / CC BY-NC / CC Sampling+) ตามไฟล์ metadata ของ FSD50K
 - PretrainedSED (weights เริ่มต้นของ student): MIT. ครู (BEATs, fPaSST, PANNs) ใช้เพื่อสร้าง soft target ตอน train เท่านั้น ไม่รวมอยู่ใน release; ตรวจ license ของแต่ละ repo ต้นทางก่อนใช้เชิงพาณิชย์
 - weights ใน release นี้ได้มาจากข้อมูลที่มี license ผสม (FSD50K มีคลิป CC BY-NC / Sampling+ ปนอยู่ได้) → ตรวจสอบเงื่อนไขก่อนนำไปใช้เชิงพาณิชย์ นอกงานแข่ง/วิจัย

@@ -3,7 +3,7 @@
 Output: data/bench_v2/positives.csv  (split_assignment rows with role==doorbell and split in train/val/test, + label_quality, crop_start_s, crop_end_s, n_strong_seg)
   label_quality: strong (AudioSet strong Doorbell/Ding-dong segment, cropped to the union span +0.2 s) | fsd_verified (FSD50K, human verified) | weak (AudioSet train clip not in strong set)
 Rules: AudioSet clip in strong set w/o doorbell segment -> dropped everywhere; not in strong set -> dropped in val/test, kept as 'weak' in train.
-Split membership = v1 split_assignment.csv (unchanged). Counts -> results/bench_v2_positives.md"""
+Split membership = v1 split_assignment.csv (unchanged). Counts -> results/benchmark/bench_v2_positives.md"""
 import sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -73,7 +73,7 @@ def main():
          f"segments per clip median {cs.n_strong_seg.median():.0f}.", "",
          f"Cross-check vs eval framed_posneg (clips with PRESENT doorbell/ding-dong frames): strong-kept eval-test clips flagged present in framed file: {int(cs[cs.split=='test'].strong_in_framed.sum())} / {int((cs.split=='test').sum())}.", "",
          "Leakage check passed: no source group in more than one split among kept positives; no train positive group is assigned to test."]
-    (ROOT / "results/bench_v2_positives.md").write_text("\n".join(L)); print("\n".join(L))
+    (ROOT / "results/benchmark/bench_v2_positives.md").write_text("\n".join(L)); print("\n".join(L))
 
 if __name__ == "__main__":
     main()

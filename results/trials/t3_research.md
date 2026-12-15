@@ -67,7 +67,7 @@ Frame-level suitability:
 Doorbell-class AP:
 - I found no published per-class AP for Doorbell or Ding-dong for PANNs, AST or BEATs (search found only aggregate numbers). **Unverified/unavailable.**
 - Compute it ourselves from the zero-shot scores. The project already has the 85 eval doorbell clips and the label-audit CSV; with the strong labels these can be re-scored on the doorbell segment only.
-- Project data point (`results/label_audit.md`): median max(Doorbell, Ding-dong) on test source clips is 0.43 (BEATs), 0.25 (AST), 0.40 (PANNs). 26-30% of source clips score under 0.05, which is itself a symptom of the label noise.
+- Project data point (`results/benchmark/label_audit.md`): median max(Doorbell, Ding-dong) on test source clips is 0.43 (BEATs), 0.25 (AST), 0.40 (PANNs). 26-30% of source clips score under 0.05, which is itself a symptom of the label noise.
 
 CPU inference cost (my estimate, not measured): ViT-B models (BEATs, EAT, Dasheng-base) on a 2 s window have about 100-200 tokens, roughly 15-30 GFLOPs. That is on the order of 0.1-0.3 s per window on 8 cores. Real-time streaming is therefore easy, and about 100k windows take a few hours. The MobileNet/CED-Tiny family is roughly 10-50x cheaper (unverified). The project already tried EfficientAT mn10 and dymn10: `effat_mn10` gave 4.67 FA/h at recall 0.12, so a small tagger alone is not enough here.
 
@@ -146,7 +146,7 @@ One-class and OOD rejection of tonal music:
   - Eval: Doorbell 62 events in 41 clips (149 s); Ding-dong 49 events in 35 clips (110 s).
 - The eval "framed posneg" file has 270 PRESENT and 2,529 NOT_PRESENT 960 ms frames for these two classes. The NOT_PRESENT frames were chosen to prefer confusable clips, so they are annotator-confirmed hard negatives. Useful for benchmark v2.
 - Strong labels have 456 distinct labels but **no instrument-level music labels** ("such sounds were simply labeled as music"). So they cannot supply confirmed "marimba/glockenspiel" negatives; they do have Bell (1,245 clips), Church bell (423), Bicycle bell (189), Chime (93), Wind chime (239), Ding (365), Telephone bell ringing (548), Alarm clock (447), Knock (166) (computed).
-- Local cross-check (computed, `results/label_audit.csv` against the strong TSVs):
+- Local cross-check (computed, `results/benchmark/label_audit.csv` against the strong TSVs):
 
   | Local AudioSet doorbell clips | n | in strong set | have Doorbell/Ding-dong strong label |
   |--|--|--|--|

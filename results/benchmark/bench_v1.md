@@ -1,6 +1,6 @@
 # SKUBA-DB-Bench v1 — design notes (read first)
 
-**What it is.** Frozen val + test benchmark for "is a doorbell sounding now?" on 16 kHz mono audio. Two parts: (A) 10 s *clip* items (val 3882, test 8395) and (B) *continuous streams* (val 3 h, test 6 h, 600 s FLAC chunks + `events.csv`, `distractors.csv`, `scenes.csv`). Split assignment: `results/splits.md`. Harness: `scripts/evaluate.py` (+ `src/doorbell/eval.py`). Leaderboard: `results/LEADERBOARD.md`.
+**What it is.** Frozen val + test benchmark for "is a doorbell sounding now?" on 16 kHz mono audio. Two parts: (A) 10 s *clip* items (val 3882, test 8395) and (B) *continuous streams* (val 3 h, test 6 h, 600 s FLAC chunks + `events.csv`, `distractors.csv`, `scenes.csv`). Split assignment: `results/benchmark/splits.md`. Harness: `scripts/evaluate.py` (+ `src/doorbell/eval.py`). Leaderboard: `results/leaderboards/v1.md`.
 
 ## Design decisions
 - **Splits by source group** (FSD50K uploader, AudioSet ytid, ESC-50 freesound id, MUSAN file, DEMAND environment, RIR room). Test noise/speech/music/RIR pools are disjoint from val/train pools. Thresholds/post-processing are chosen on val only.
@@ -195,4 +195,4 @@ Distractors by role: {"hard_negative": 343, "knock": 15}; per hour: 59.7
 Scenes: {"household": 64, "babble": 61, "music": 59, "crowd_music": 48, "quiet": 36, "speech": 34}
 
 ## Splits / dedup summary
-See `results/splits.md`. Near-duplicate positives: 45 cross-split pairs above 0.95 (log-mel patch cross-correlation) -> 26 train/val clips removed; 9 pairs inside test kept (info only).
+See `results/benchmark/splits.md`. Near-duplicate positives: 45 cross-split pairs above 0.95 (log-mel patch cross-correlation) -> 26 train/val clips removed; 9 pairs inside test kept (info only).

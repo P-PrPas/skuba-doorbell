@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Trial 4: how much do the rankings of the existing rows change between the 12 h val_long and the 36 h val_long + val_long2 tuning stream?
 For each score dir: best real-event recall at <=1 FA/h (post-processing grid as in the harness) on val_long (12 h), val_long2 (24 h) and the union (36 h), plus the val_long2 recall of the val_long-tuned
-operating point (out-of-sample transfer: recall and FA/h).  Writes results/t4/rank_compare.json and prints a table + Spearman/Kendall between the 12 h and 36 h rankings.
+operating point (out-of-sample transfer: recall and FA/h).  Writes results/trials/t4/rank_compare.json and prints a table + Spearman/Kendall between the 12 h and 36 h rankings.
 usage: DOORBELL_BENCH=v2 t4_rank_compare.py NAME[:hop] ..."""
 import sys, json
 from pathlib import Path
@@ -24,4 +24,4 @@ for spec in sys.argv[1:]:
 d = pd.DataFrame(rows); d["rank12"] = d.r12.rank(ascending=False, method="min"); d["rank36"] = d.r36.rank(ascending=False, method="min"); d["rank_vl2"] = d.r_vl2.rank(ascending=False, method="min")
 print(d.round(3).to_string())
 print("Spearman 12h vs 36h", spearmanr(d.r12, d.r36)[0], "Kendall", kendalltau(d.r12, d.r36)[0], "| 12h vs val_long2", spearmanr(d.r12, d.r_vl2)[0], "| val_long2 vs 36h", spearmanr(d.r_vl2, d.r36)[0])
-d.to_csv(ROOT / "results/t4/rank_compare.csv", index=False)
+d.to_csv(ROOT / "results/trials/t4/rank_compare.csv", index=False)

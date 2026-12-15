@@ -51,4 +51,4 @@ for r in range(a.rounds + 1):
     sel = VU.select(sc, curated=a.curated)
     info.update(name=name, val=sel, mine_fa_per_h_at_val_thr=float((T.score(head, M, a.device) >= sel["thr"]).sum() / hours_m), secs=time.time() - t0)
     print(f"[r{r}] {name}: val_union curated recall {sel['recall_cur']:.3f} real {sel['recall_real']:.3f} (long {sel['recall_real_val_long']:.3f} / long2 {sel['recall_real_val_long2']:.3f}) k={sel['k']} thr={sel['thr']:.4f} FA/h {sel['fa_per_h']:.2f}  FA classes {sel['fa_classes']}  {time.time()-t0:.0f}s", flush=True)
-    res.append(info); json.dump(res, open(ROOT / f"results/t4/heads_{a.tag}.json", "w"), indent=1, default=float)
+    res.append(info); json.dump(res, open(ROOT / f"results/trials/t4/heads_{a.tag}.json", "w"), indent=1, default=float)

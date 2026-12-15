@@ -1,5 +1,5 @@
 #!/bin/bash
-# Recompute the 5 first v2 rows under the real-only headline from saved scores (no inference). Rewrites results/LEADERBOARD_v2.md rows.
+# Recompute the 5 first v2 rows under the real-only headline from saved scores (no inference). Rewrites results/leaderboards/v2_official.md rows.
 cd "$(dirname "$0")/.."
 export DOORBELL_BENCH=v2
 P=".venv/bin/python scripts/evaluate.py --reuse-scores"

@@ -70,8 +70,8 @@ def write_summary(inv_dir=ROOT / "data" / "inventory"):
     bad = df[df.duration_s.isna()]
     out += [f"Unreadable/unprobed files: {len(bad)}", ""]
     (inv_dir / "SUMMARY.md").write_text("\n".join(out))
-    res = ROOT / "results"
-    res.mkdir(exist_ok=True)
+    res = ROOT / "results" / "benchmark"
+    res.mkdir(parents=True, exist_ok=True)
     (res / "data_inventory.md").write_text("\n".join(out))
     print("\n".join(out))
 

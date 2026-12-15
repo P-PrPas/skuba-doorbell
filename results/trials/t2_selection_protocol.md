@@ -12,7 +12,7 @@
    real set, is why Trial-1 val did not predict test.
 3. **selection_score = mean(CV AUPRC_real, val AUPRC_sel).** `orig` (zero-shot classifier, no training) is always included as the reference.
 
-## Sanity check on Trial 1 (CNN14 embeddings, same trainmix v1) - results/trial2_cv_panns.csv
+## Sanity check on Trial 1 (CNN14 embeddings, same trainmix v1) - results/trials/t2_cv_panns.csv
 
 | config | CV AUPRC real (sd over folds) | val AUPRC old (all pos) | val AUPRC sel | selection | test clip AUPRC hard | test stream recall@val-tuned |
 |--|--|--|--|--|--|--|
@@ -25,6 +25,6 @@ Old val protocol ranked mlp_1 >> lr_emb >> baseline (0.905 / 0.865 / 0.770). The
 with the baseline not worse than the heads - consistent with test (stream recall baseline 0.321 > heads 0.25; clip AUPRC all within 0.011) and it ranks mlp_1 last,
 like the stream test. It cannot resolve differences < ~0.01-0.02 AUPRC.
 
-## BEATs (win 2 s, trainmix v1 windows) grid - results/trial2_cv_beats_w2.csv
+## BEATs (win 2 s, trainmix v1 windows) grid - results/trials/t2_cv_beats_w2.csv
 Top: mlp_res_hn 0.8227, mlp_res_hn2 0.8220, mlp_0 0.8212, mlp_hn_ls 0.8208 ... orig 0.7963; residual/low-lr linear variants and `lr_res*` fall below zero-shot (0.75-0.78).
 Evaluated on the full benchmark: mlp_res_hn (protocol winner) and mlp_0 (best CV real AUPRC 0.837 vs zero-shot 0.821).

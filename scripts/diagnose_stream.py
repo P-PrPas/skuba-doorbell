@@ -7,7 +7,7 @@ import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "src"))
 from doorbell import eval as E
 name, hop = sys.argv[1], float(sys.argv[2]); split = sys.argv[3] if len(sys.argv) > 3 else "test"
-rep = json.load(open(ROOT / "results" / name / "report.json"))["stream"]["chosen_on_val"]
+rep = json.load(open(ROOT / "results" / "v1" / name / "report.json"))["stream"]["chosen_on_val"]
 sc = np.load(ROOT / "results/scores" / name / f"{split}_stream.npy")
 ev = E.load_events(split); hours = len(sc) * hop / 3600
 d = E.detect(E.smooth(sc, rep["k"]), rep["thr"], hop)

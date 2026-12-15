@@ -69,6 +69,6 @@ md = ["# SKUBA-DB-Bench v1 splits", "", "Assignment by **source_group** (FSD50K 
       "", "## Log", *[f"- {l}" for l in log], "", "## Counts per role x split", "", t.to_markdown(), "",
       "Dropped rows: " + str(df[df.split == 'drop'].drop_reason.value_counts().to_dict())]
 (out / "SPLITS.md").write_text("\n".join(md))
-(ROOT / "results").mkdir(exist_ok=True)
-(ROOT / "results/splits.md").write_text("\n".join(md))
+(ROOT / "results/benchmark").mkdir(parents=True, exist_ok=True)
+(ROOT / "results/benchmark/splits.md").write_text("\n".join(md))
 print("\n".join(md))

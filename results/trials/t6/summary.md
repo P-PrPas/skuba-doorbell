@@ -1,9 +1,9 @@
 # Trial 6: distillation of the ensemble into one small causal student
 
-Constraint: one model, <=300 MB VRAM, <=15 ms GPU per 1 s hop (streaming, causal), CPU fallback. Code: `src/doorbell/{teacher,student}.py`, `scripts/t6_*.py`, `scripts/run_t6_eval.sh`. Rows: `results/LEADERBOARD_v2_curated.md` (curated headline + deploy columns), `results/LEADERBOARD_v2_t4.md` (official), reports `results/v2/t6_*_t4/`, diagnostics `results/t6/diag_*.md`, selection logs `results/t6/select_*.json`. Release candidate: `data/release_candidate/` (gitignored).
+Constraint: one model, <=300 MB VRAM, <=15 ms GPU per 1 s hop (streaming, causal), CPU fallback. Code: `src/doorbell/{teacher,student}.py`, `scripts/t6_*.py`, `scripts/run_t6_eval.sh`. Rows: `results/leaderboards/v2_curated.md` (curated headline + deploy columns), `results/leaderboards/v2_t4_runs.md` (official), reports `results/v2/t6_*_t4/`, diagnostics `results/trials/t6/diag_*.md`, selection logs `results/trials/t6/select_*.json`. Release candidate: `data/release_candidate/` (gitignored).
 
 ## Teacher
-Chosen by val_union (36 h) curated recall at <=1 FA/h (`results/t6/teacher_select.json`): T4 ensemble 0.463 vs T5 curated ensemble 0.436 (val-only searches over mixed T4/T5 members gave 0.449-0.479, within noise, and need 2 fPaSST checkpoints) -> **T4-ens = 0.6 BEATs-MLP(D_r3) + 0.2 fPaSST FT(mined r1) + 0.2 CNN14 zs, logit mean**. `Teacher` wrapper: exact stream parity with the saved scores (max |dp| 1e-4); 261 M params.
+Chosen by val_union (36 h) curated recall at <=1 FA/h (`results/trials/t6/teacher_select.json`): T4 ensemble 0.463 vs T5 curated ensemble 0.436 (val-only searches over mixed T4/T5 members gave 0.449-0.479, within noise, and need 2 fPaSST checkpoints) -> **T4-ens = 0.6 BEATs-MLP(D_r3) + 0.2 fPaSST FT(mined r1) + 0.2 CNN14 zs, logit mean**. `Teacher` wrapper: exact stream parity with the saved scores (max |dp| 1e-4); 261 M params.
 
 ## Distillation data (TRAIN split only), teacher compute
 | part | windows | teacher | time |
@@ -39,10 +39,10 @@ Window length (s4 8k): W=2 0.419, 3 0.436, **4 0.438**, 5 0.433, 6 0.419, 8 0.38
 | student mn10 s3-12k, W=10 | 2.97 M | 0.507 [0.41, 0.60] @0.71 | 0.448 [0.35, 0.54] @0.71 | 0.537 | 0.264 | 0.000 / 0.013 |
 | student mn10 s4-16k, W=10 | 2.97 M | 0.512 [0.41, 0.61] @0.83 | 0.456 [0.36, 0.55] @0.83 | 0.557 | 0.302 | 0.000 / 0.000 |
 | student mn06 s2-16k, W=10 | 1.10 M | 0.493 [0.40, 0.59] @0.71 | 0.435 [0.34, 0.53] @0.71 | 0.537 | 0.332 | 0.000 / 0.000 |
-Release candidate per subtype (hit/n events): chime_dingdong 15/22, electronic_melody 11/13, ringing_bell_electric 7/26, buzzer 0/8, mechanical_handbell 5/14, audioset_strong 74/134 (teacher: 16/22, 10/13, 7/26, 0/8, 7/14, 78/134). Same weaknesses as the teacher (buzzers 0/8, ringing_bell 27 %); the student does not fix them and the test CIs of student and teacher overlap completely. Full per-condition numbers: `results/v2/t6_s4_mn10_it2b_8k_W4_t4/report.md`, diagnostics `results/t6/diag_t6_s4_mn10_it2b_8k_W4.md`.
+Release candidate per subtype (hit/n events): chime_dingdong 15/22, electronic_melody 11/13, ringing_bell_electric 7/26, buzzer 0/8, mechanical_handbell 5/14, audioset_strong 74/134 (teacher: 16/22, 10/13, 7/26, 0/8, 7/14, 78/134). Same weaknesses as the teacher (buzzers 0/8, ringing_bell 27 %); the student does not fix them and the test CIs of student and teacher overlap completely. Full per-condition numbers: `results/v2/t6_s4_mn10_it2b_8k_W4_t4/report.md`, diagnostics `results/trials/t6/diag_t6_s4_mn10_it2b_8k_W4.md`.
 Iteration 2 vs run 1 on test is not distinguishable (0.49-0.52 vs 0.50); the large effect is the streaming window length, not more data/mining.
 
-## Deployability (V100, fp16, batch 1, median of 200 after 50 warm-up; `results/t6/deploy_*.json`)
+## Deployability (V100, fp16, batch 1, median of 200 after 50 warm-up; `results/trials/t6/deploy_*.json`)
 | model | params | VRAM peak (weights+act, no CUDA ctx) | V100 ms / hop | RTX 3050 est. (x3-4) | CPU ms/hop 1 thr / 4 thr |
 |--|--|--|--|--|--|
 | teacher T4/T5 ensemble | 261 M | ~560 MB (BEATs+fPaSST) + CNN14 ~155 MB fp16 weights | 38.5 eager (BEATs 22.1, fPaSST 11.9, CNN14 4.5) | 116-154 | 1365 / 489 |

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Checkpoint selection for distilled students on VAL only: val_union (36 h) curated real-event recall at <=1 FA/h (harness post-processing grid), tie-break val clip AUPRC (hard negatives, real positives).
-usage: t6_student_select.py --ckpts data/students/s1/step4000.pt data/students/s1/step8000.pt ... --key frame_mn10 --out results/t6/select_s1.json [--W 10 --device cuda:0 --teacher-name t4_ens_a_b_c]"""
+usage: t6_student_select.py --ckpts data/students/s1/step4000.pt data/students/s1/step8000.pt ... --key frame_mn10 --out results/trials/t6/select_s1.json [--W 10 --device cuda:0 --teacher-name t4_ens_a_b_c]"""
 import argparse, json, sys, os, time
 from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf

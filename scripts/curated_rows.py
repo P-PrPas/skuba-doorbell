@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Recompute leaderboard rows with the curated headline from saved scores. usage: DOORBELL_BENCH=v2 curated_rows.py  (registry below; extra rows via --extra name=label=commit[=tune])
-Writes results/curated/NAME.json and results/LEADERBOARD_v2_curated.md."""
+Writes results/curated/NAME.json and results/leaderboards/v2_curated.md."""
 import argparse, json, sys, subprocess
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "src"))
@@ -27,7 +27,7 @@ REG = [  # (scores dir, label, commit of the evaluated scores, tuning stream)
     ("sed_beats_zs_w10", "[T3] SED BEATs zero-shot (val_long-tuned, 12 h)", "d696567", "val_long"),
     ("sed_m2d_zs_w10", "[T3] SED M2D zero-shot (val_long-tuned, 12 h)", "d696567", "val_long"),
 ]
-ap = argparse.ArgumentParser(); ap.add_argument("--extra", nargs="*", default=[]); ap.add_argument("--only-extra", action="store_true"); ap.add_argument("--out", default="results/LEADERBOARD_v2_curated.md")
+ap = argparse.ArgumentParser(); ap.add_argument("--extra", nargs="*", default=[]); ap.add_argument("--only-extra", action="store_true"); ap.add_argument("--out", default="results/leaderboards/v2_curated.md")
 a = ap.parse_args()
 reg = [] if a.only_extra else list(REG)
 for e in a.extra:

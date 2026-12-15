@@ -76,7 +76,7 @@ def main():
               "Per-condition AUROC of loudness features (rms = final clip RMS dBFS (post-normalisation); st_max = max 400 ms loudness; pre_norm_dbfs = RMS before normalisation, NOT available to a model):", "",
               pd.DataFrame(pc).T.to_markdown(), "",
               "Loudness (final clip RMS dBFS) mean/std per label: " + json.dumps(m.groupby("label").rms.agg(["mean", "std"]).round(2).to_dict()), ""]
-    json.dump(out, open(ROOT / ("results/bench_sanity_v2.json" if V2 else "results/bench_sanity.json"), "w"), indent=1)
+    json.dump(out, open(ROOT / ("results/benchmark/bench_sanity_v2.json" if V2 else "results/benchmark/bench_sanity_v1.json"), "w"), indent=1)
     # ---- stream stats
     for split in STREAMS:
         ev = pd.read_csv(B / split / "stream/events.csv"); ds = pd.read_csv(B / split / "stream/distractors.csv"); sc = pd.read_csv(B / split / "stream/scenes.csv")

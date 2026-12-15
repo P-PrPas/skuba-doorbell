@@ -35,7 +35,7 @@ ex.to_csv(f"{D}/freesound_excluded_possible_hardnegs.csv", index=False)
 
 # attribution
 by = pd.concat([k, neg]); by = by[by.license_short == "CC-BY"].sort_values("id")
-with open("results/freesound_attribution.md", "w") as f:
+with open("results/benchmark/freesound_attribution.md", "w") as f:
     f.write("# Freesound attribution (CC-BY items used for training)\n\nCC0 items need no attribution and are not listed. Preview-quality MP3s were downscaled to 16 kHz mono FLAC (a modification). Licence URL as returned by the Freesound API.\n\n")
     for r in by.itertuples():
         f.write(f'- "{r.name}" by {r.uploader}, https://freesound.org/s/{r.id}/, {r.license} ({"doorbell" if r.group=="doorbell" else "hard negative: "+r.category})\n')
@@ -76,5 +76,5 @@ u = k.groupby("uploader").agg(n=("id", "count"), minutes=("duration", lambda s: 
 L.append(u.to_markdown(index=False) + "\n\nTraining weight per clip = min(1, 40 / n_uploader_clips), column `weight` in the CSV.\n")
 L.append("\nTotals (doorbell + hard negatives): " + f"{(k.duration.sum()+neg.duration.sum())/60:.1f} minutes, {pd.concat([k.uploader, neg.uploader]).nunique()} unique uploaders, CC-BY attributions: {len(by)}.\n")
 L.append(f"\nOther excluded doorbell-query hits kept as possible hard negatives (not downloaded): {len(ex)} in `freesound_excluded_possible_hardnegs.csv`, by reason: {ex.reason.value_counts().to_dict()}.\n")
-open("results/freesound_harvest.md", "w").write("\n".join(L))
+open("results/benchmark/freesound_harvest.md", "w").write("\n".join(L))
 print("\n".join(L))

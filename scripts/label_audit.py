@@ -1,8 +1,8 @@
 #!/usr/bin/env python
 """Label audit of benchmark real positives (val + test): score each *source* doorbell clip (clean, unmixed, full length) with several AudioSet
 taggers; flag clips on which all taggers give < --flag-thr to both Doorbell and Ding-dong (candidates for human listening). Does NOT change the benchmark.
-usage: label_audit.py --taggers beats ast panns [--flag-thr 0.05] [--out results/label_audit.csv] [--diag-scores results/scores/panns_cnn14_vl ...]
-Outputs the CSV + results/label_audit.md (counts, recall of reference models with/without the flagged clips)."""
+usage: label_audit.py --taggers beats ast panns [--flag-thr 0.05] [--out results/benchmark/label_audit.csv] [--diag-scores results/scores/panns_cnn14_vl ...]
+Outputs the CSV + results/benchmark/label_audit.md (counts, recall of reference models with/without the flagged clips)."""
 import argparse, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd, soundfile as sf
@@ -12,7 +12,7 @@ from doorbell import eval as E
 ap = argparse.ArgumentParser()
 ap.add_argument("--taggers", nargs="+", default=["beats", "ast", "panns"]); ap.add_argument("--flag-thr", type=float, default=0.05)
 ap.add_argument("--flag-on", nargs="+", default=None, help="taggers that must ALL be below thr (default: all taggers)")
-ap.add_argument("--out", default="results/label_audit.csv"); ap.add_argument("--diag-scores", nargs="*", default=["results/scores/panns_cnn14_vl"])
+ap.add_argument("--out", default="results/benchmark/label_audit.csv"); ap.add_argument("--diag-scores", nargs="*", default=["results/scores/panns_cnn14_vl"])
 ap.add_argument("--threads", type=int, default=8)
 a = ap.parse_args()
 
@@ -72,4 +72,4 @@ for d in a.diag_scores:
     allr = t.hit.mean(); keep = t[~t.flagged]
     L.append(f"{d}: real clip recall@val-FPR1% = {allr:.3f} (n={len(t)}); excluding flagged: {keep.hit.mean():.3f} (n={len(keep)}); flagged-only recall {t[t.flagged].hit.mean():.3f}")
     cl = t[t.condition == "clean"]; L.append(f"   clean only: all {cl.hit.mean():.3f}, excluding flagged {cl[~cl.flagged].hit.mean():.3f}")
-(ROOT / "results/label_audit.md").write_text("\n".join(L)); print("\n".join(L))
+(ROOT / "results/benchmark/label_audit.md").write_text("\n".join(L)); print("\n".join(L))

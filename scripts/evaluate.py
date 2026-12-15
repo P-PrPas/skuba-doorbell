@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Evaluate a model on SKUBA-DB-Bench v1 (default) or v2 (env DOORBELL_BENCH=v2: data/bench_v2, cache data/cache/v2, scores results/scores_v2, reports results/v2/NAME, results/LEADERBOARD_v2.md).
+"""Evaluate a model on SKUBA-DB-Bench v1 (default) or v2 (env DOORBELL_BENCH=v2: data/bench_v2, cache data/cache/v2, scores results/scores_v2, reports results/v2/NAME, results/leaderboards/v2_official.md).
 usage: evaluate.py --model NAME [--factory pkg.mod:fn | --head head.npz|orig] [--reuse-scores] [--no-stream] [--no-clips]
        [--tune-stream val_long|val] [--label LEADERBOARD_NAME]
 --head: head on cached PANNs CNN14 features (data/cache/panns, see extract_panns_embeddings.py); 'orig' = original classifier.
@@ -138,7 +138,7 @@ LB_TOP = """# Leaderboard (SKUBA-DB-Bench v2)
 event recall over events whose source is a real recording (fsd_verified + strong; 248 of 518 test events, 131 of 259 val_long events) at the val-tuned operating
 point (post-processing k, threshold chosen on val_long to maximise REAL-event recall at <= 1 FA/h). FA/h is still counted over the whole 24 h stream (FAs do not depend on
 event type; the 270 synthetic events still count as events a detection can fall in, so they are never FAs). The all-events recall and the synthetic-event recall are kept as
-diagnostic columns, and an all-events recall tuned on all events (the old headline) is archived in `results/LEADERBOARD_v2_old_headline.md`. Oracle columns are real-event recall on
+diagnostic columns, and an all-events recall tuned on all events (the old headline) is archived in `results/leaderboards/v2_official.md`. Oracle columns are real-event recall on
 the test curve (diagnostic only). CIs: bootstrap by positive source (2000 reps); FA/h exact Poisson.
 All rows below are recomputed/evaluated under the new tuning (the 5 first rows re-scored from saved scores, no re-inference).
 Stream: test 24 h; post-processing tuned on val_long (12 h).

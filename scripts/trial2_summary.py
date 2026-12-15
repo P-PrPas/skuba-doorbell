@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Collect Trial 2 test results into results/trial2_summary.md (tables from results/*/report.json)."""
+"""Collect Trial 2 test results into results/trials/t2_summary.md (tables from results/*/report.json)."""
 import json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -9,10 +9,10 @@ M = [("panns_cnn14_vl", "CNN14 zero-shot (baseline)"), ("trial1_lr_emb_2", "CNN1
      ("trial2_ens_cnn14_mlp_0", "ens CNN14 zs + BEATs mlp_0"), ("trial2_ens_cnn14_mlp_res_hn", "ens CNN14 zs + BEATs mlp_res_hn")]
 rows, rc, rf = [], [], []
 for d, nm in M:
-    p = ROOT / "results" / d / "report.json"
+    p = ROOT / "results" / "v1" / d / "report.json"
     if not p.exists(): continue
     r = json.load(open(p)); c, s = r["clip"], r["stream"]; t = s["test"]
-    cv = json.load(open(ROOT / "results" / d / "recall_vs_fa.json"))["test"]; pt = np.array(cv)
+    cv = json.load(open(ROOT / "results" / "v1" / d / "recall_vs_fa.json"))["test"]; pt = np.array(cv)
     rows.append(dict(model=nm, stream_recall=round(t["recall"], 3), test_FA_h=round(t["fa_per_h"], 2), lat_med=round(t["lat_median"], 2),
                      rec_at_le1FAh_oracle=round(float(pt[pt[:, 0] <= 1][:, 1].max()) if (pt[:, 0] <= 1).any() else 0, 3),
                      rec_at_le2FAh_oracle=round(float(pt[pt[:, 0] <= 2][:, 1].max()), 3), stream_real=s["recall_by_source"].get("real"), stream_synth_unseen=s["recall_by_source"].get("synthetic_unseen"),
@@ -22,4 +22,4 @@ for d, nm in M:
     rf.append(dict(model=nm, worst_neg=json.dumps(dict(list(c["fpr_by_negative_class_top"].items())[:6])), hard_neg_fpr=c["fpr_by_negative_role"].get("hard_negative")))
 L = ["# Trial 2 summary (test; thresholds from val)", "", pd.DataFrame(rows).to_markdown(index=False), "", "## Clip recall by condition (FPR 1% threshold from val)", "",
      pd.DataFrame(rc).to_markdown(index=False), "", "## Worst negative classes (clip FPR at that threshold)", "", pd.DataFrame(rf).to_markdown(index=False), ""]
-(ROOT / "results/trial2_summary.md").write_text("\n".join(L)); print("\n".join(L))
+(ROOT / "results/trials/t2_summary.md").write_text("\n".join(L)); print("\n".join(L))

@@ -1,7 +1,7 @@
 # Leaderboard Trial 4 (SKUBA-DB-Bench v2; post-processing tuned on val_long + val_long2 = 36 h)
 
 > **Trial 5 addendum (curated headline, parallel to the official one).** The official headline column below is UNCHANGED. A second, *curated* headline is reported in
-> `results/LEADERBOARD_v2_curated.md` (computed from the same saved scores, no re-inference): real events whose Freesound metadata subtype (rules in `configs/doorbell_curation.yaml`,
+> `results/leaderboards/v2_curated.md` (computed from the same saved scores, no re-inference): real events whose Freesound metadata subtype (rules in `configs/doorbell_curation.yaml`,
 > output `results/curation/doorbell_subtypes.csv`) is not `not_doorbell` (bicycle bells, clocks, airplane chimes, train/PA chimes, shop-door bells ... ). `not_doorbell` events stay in the stream
 > (a detection inside one is neither a hit nor a FA) and are not turned into negatives. Post-processing for the curated column is tuned on CURATED val events. Recall per subtype is listed there too.
 > Curation uses human metadata only, never model scores.

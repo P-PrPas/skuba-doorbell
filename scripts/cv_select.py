@@ -3,7 +3,7 @@
 For each head config: train K times on the windows of the other folds (fixed epoch budget, no early stopping on held-out data), score the held-out
 fold windows (real full positives vs hard/knock negatives, per-fold AUPRC/recall@1%FPR averaged), then train once on all windows and score the
 val clips (AUPRC vs hard negatives, positives = real + unseen-family synth). selection_score = mean(CV AUPRC real-hard, val AUPRC sel).
-usage: cv_select.py --backbone panns|beats|ast --train-dir data/cache/trainmix/v1 --configs lr_emb mlp_1 ... [--out results/trial2_cv_panns.csv] [--save-full]
+usage: cv_select.py --backbone panns|beats|ast --train-dir data/cache/trainmix/v1 --configs lr_emb mlp_1 ... [--out results/trials/t2_cv_panns.csv] [--save-full]
 Config names are defined in CONFIGS below ('orig' = zero-shot classifier, no training)."""
 import argparse, json, sys, time
 from pathlib import Path

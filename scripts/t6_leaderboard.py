@@ -1,10 +1,10 @@
 #!/usr/bin/env python
-"""Trial 6: append the T6 rows (results/t6/_row_*.md) to results/LEADERBOARD_v2_curated.md and add deployability columns (params / VRAM / V100 ms per 1 s hop / RTX 3050 laptop estimate / CPU ms) from results/t6/deploy_*.json.
+"""Trial 6: append the T6 rows (results/trials/t6/_row_*.md) to results/leaderboards/v2_curated.md and add deployability columns (params / VRAM / V100 ms per 1 s hop / RTX 3050 laptop estimate / CPU ms) from results/trials/t6/deploy_*.json.
 Idempotent (strips earlier T6 rows and the deploy columns first)."""
 import json, re
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]
-P = R / "results/LEADERBOARD_v2_curated.md"; L = P.read_text().rstrip("\n").split("\n")
+P = R / "results/leaderboards/v2_curated.md"; L = P.read_text().rstrip("\n").split("\n")
 hdr = next(i for i, l in enumerate(L) if l.startswith("| model |"))
 head, rows = L[:hdr], [l for l in L[hdr + 2:] if l.startswith("|") and "[T6]" not in l]
 cut = lambda l: l.split(" | ")[: 17] if False else l
@@ -14,10 +14,10 @@ def strip(l):
 rows = ["|" + strip(l) + "|" for l in rows]; hdrline = "|" + strip(L[hdr]) + "|"
 t6 = []
 for f in ["t6_s1_mn10", "t6_s2_mn06", "t6_s3_mn10_it2_12k", "t6_s4_mn10_it2b_8k", "t6_s4_mn10_it2b_16k", "t6_s4_mn10_it2b_8k_W4"]:
-    p = R / f"results/t6/_row_{f}.md"
+    p = R / f"results/trials/t6/_row_{f}.md"
     if p.exists(): t6 += [l for l in p.read_text().split("\n") if l.startswith("| [T6]")]
 rows = rows[:next(i for i, l in enumerate(rows) if "[T5-ens]" in l) + 1] + t6 + rows[next(i for i, l in enumerate(rows) if "[T5-ens]" in l) + 1:]
-J = lambda n: json.load(open(R / f"results/t6/deploy_{n}.json"))
+J = lambda n: json.load(open(R / f"results/trials/t6/deploy_{n}.json"))
 te = J("t4"); tm = te["params"]; M = dict(beats=(tm["beats_head"], te["gpu_ms"]["beats_head"], te["cpu_ms_1t_members"]["beats_head"], te["cpu_ms_4t_members"]["beats_head"]),
     fp=(tm["fpasst"], te["gpu_ms"]["fpasst"], te["cpu_ms_1t_members"]["fpasst"], te["cpu_ms_4t_members"]["fpasst"]), cnn=(tm["cnn14"], te["gpu_ms"]["cnn14_fp32"], te["cpu_ms_1t_members"]["cnn14"], te["cpu_ms_4t_members"]["cnn14"]))
 def comp(keys):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Trial 4: summary statistics of the new streams (val_long2, mine_neg, mine_pos if present) -> results/t4/stream_stats.md"""
+"""Trial 4: summary statistics of the new streams (val_long2, mine_neg, mine_pos if present) -> results/trials/t4/stream_stats.md"""
 from pathlib import Path
 import pandas as pd, numpy as np
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,4 +16,4 @@ for name, d in (("val_long (reference)", "data/bench_v2/val_long/stream"), ("val
         real = ~ev.source.astype(str).str.startswith("synth")
         L += [f"events: real {int(real.sum())} / synthetic {int((~real).sum())}; by condition {ev.condition.value_counts().to_dict()}; distinct real sources {ev.source[real].nunique()}; SNR range {ev.snr_db.min():.1f}..{ev.snr_db.max():.1f}"]
     L.append("")
-(ROOT / "results/t4/stream_stats.md").write_text("\n".join(L)); print("\n".join(L))
+(ROOT / "results/trials/t4/stream_stats.md").write_text("\n".join(L)); print("\n".join(L))

@@ -55,7 +55,7 @@ Philosophy: if a model passes this, it should work in a noisy RoboCup arena with
 4. Training: frozen-embedding heads → augmentation-heavy training → fine-tuning / distillation; iterate
 5. If 2–3 trials stall: literature/SOTA research, then continue
 
-Results log: `results/LEADERBOARD.md` (one row per experiment, newest last, with git commit hash).
+Results log: `results/leaderboards/v1.md` (one row per experiment, newest last, with git commit hash).
 
 ## Hardware update (2026-12-13)
 2x V100 GPU available (32 GB at 03:00.0, 16 GB at 82:00.0; driver 580.95.05); use GPU for all model inference/training once usable.

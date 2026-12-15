@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Zero-shot clip-level comparison of cached taggers on val/test clips (optionally the common subset when a cache was built with --stride).
-usage: zeroshot_clips.py beats ast panns [--out results/trial2_zeroshot.md]
+usage: zeroshot_clips.py beats ast panns [--out results/trials/t2_zeroshot_clips.md]
 Score = max over frames of max(P[Doorbell], P[Ding-dong]) from cached logits; threshold = FPR 1% over all val negatives (as the harness)."""
 import argparse, json, sys
 from pathlib import Path

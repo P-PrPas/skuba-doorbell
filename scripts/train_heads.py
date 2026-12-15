@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Train heads on cached PANNs CNN14 features of the training mixture (data/cache/trainmix/v1); model selection on val *clips* only
-(AUPRC vs hard negatives, then recall@1%FPR vs hard negatives). Never touches test. Heads -> data/heads/NAME.npz, table -> results/trial1_val_heads.md.
+(AUPRC vs hard negatives, then recall@1%FPR vs hard negatives). Never touches test. Heads -> data/heads/NAME.npz, table -> results/trials/t1_val_heads.md.
 usage: train_heads.py [--data data/cache/trainmix/v1] [--only lr_emb lr_emb_logit mlp mlp_hn] [--threads 4]"""
 import argparse, glob, io, json, sys, time
 from pathlib import Path
@@ -115,5 +115,5 @@ for fam, cfgs in CFG.items():
     for j, c in enumerate(cfgs):
         rows.append(dict(family=fam, **train(f"{fam}_{j}", **c)))
 df = pd.DataFrame(rows)
-df.to_csv(ROOT / "results/trial1_val_heads.csv", index=False)
+df.to_csv(ROOT / "results/trials/t1_val_heads.csv", index=False)
 print(df.to_string())

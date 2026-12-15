@@ -1,13 +1,13 @@
 #!/usr/bin/env python
 """Trial 4: select a logit-mean ensemble on val_long + val_long2 only (real recall @<=1 FA/h, harness post-processing grid).
 usage: DOORBELL_BENCH=v2 t4_ens_select.py --members a=DIR b=DIR c=DIR:hop05 --combos "a:.75,b:.25" "a:.5,c:.5" ...  [--save NAME_OF_BEST_COMBO_DIR]
-A member directory with suffix ':hop05' (hop 0.5 s score files, e.g. cnn14_zs) is subsampled [1::2] to hop 1 s.  Prints one line per combo; writes results/t4/ens_select.json."""
+A member directory with suffix ':hop05' (hop 0.5 s score files, e.g. cnn14_zs) is subsampled [1::2] to hop 1 s.  Prints one line per combo; writes results/trials/t4/ens_select.json."""
 import argparse, json, sys
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "src"))
 from doorbell import t4heads as T
-ap = argparse.ArgumentParser(); ap.add_argument("--members", nargs="+", required=True); ap.add_argument("--combos", nargs="+", required=True); ap.add_argument("--out", default="results/t4/ens_select.json"); ap.add_argument("--curated", action="store_true", help="select on CURATED val_union recall (Trial 5)")
+ap = argparse.ArgumentParser(); ap.add_argument("--members", nargs="+", required=True); ap.add_argument("--combos", nargs="+", required=True); ap.add_argument("--out", default="results/trials/t4/ens_select.json"); ap.add_argument("--curated", action="store_true", help="select on CURATED val_union recall (Trial 5)")
 a = ap.parse_args()
 lg = lambda p: np.log(np.clip(p, 1e-6, 1 - 1e-6) / (1 - np.clip(p, 1e-6, 1 - 1e-6)))
 M = {}

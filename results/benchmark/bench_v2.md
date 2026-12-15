@@ -1,6 +1,6 @@
 # SKUBA-DB-Bench v2 (design, sizes, results)
 
-v1 (`data/bench`, `results/bench_v1.md`, `results/LEADERBOARD.md`) is untouched. v2 lives in `data/bench_v2/`; checksums in `data/bench_v2/CHECKSUMS.txt`; full generated stats in `results/bench_v2_generated.md`.
+v1 (`data/bench`, `results/benchmark/bench_v1.md`, `results/leaderboards/v1.md`) is untouched. v2 lives in `data/bench_v2/`; checksums in `data/bench_v2/CHECKSUMS.txt`; full generated stats in `results/benchmark/bench_v2_generated.md`.
 Build: `scripts/prep_bench_v2.sh` -> `DOORBELL_BENCH=v2 scripts/build_bench_clips.py {val,test}` -> `DOORBELL_BENCH=v2 scripts/build_bench_stream.py {val_long,test}` -> `DOORBELL_BENCH=v2 scripts/bench_report.py`; embeddings `scripts/run_v2_extract.sh`; eval `scripts/run_v2_eval.sh`. Code is shared with v1 via the `DOORBELL_BENCH` env switch (`src/doorbell/benchver.py`).
 
 ## What changed vs v1

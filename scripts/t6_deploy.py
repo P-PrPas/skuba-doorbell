@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Deployability metrics (Trial 6).  usage: t6_deploy.py student --key frame_mn10 [--ckpt X] --W 10 | teacher --spec t4  -> JSON line on stdout and results/t6/deploy_<tag>.json
+"""Deployability metrics (Trial 6).  usage: t6_deploy.py student --key frame_mn10 [--ckpt X] --W 10 | teacher --spec t4  -> JSON line on stdout and results/trials/t6/deploy_<tag>.json
  params           : total / deployed (student: the strong head is sliced to the 2 rows Doorbell+Ding-dong)
  vram_mb          : torch.cuda.max_memory_allocated after loading the fp16 weights fresh + one streaming step (batch 1), i.e. weights + activations (CUDA context NOT included); ctx_mb: nvidia-smi process memory incl. context
  gpu_ms           : median of 200 batch-1 steps (50 warm-up), fp16, eager (python dispatch) and CUDA-graph replay (pure GPU time); RTX 3050 laptop estimate = V100 x 3.5 (assumption, range 3-4)
@@ -113,4 +113,4 @@ else:
             if Tc.cnn is not None: d["cnn14"] = float(np.median(_time(lambda: Tc._cnn_p(xc["w2"]), 5, 1, False)))
         res[f"cpu_ms_{th}t"] = sum(d.values()); res[f"cpu_ms_{th}t_members"] = d
 tag = a.tag or (a.key + f"_W{a.W}" if a.what == "student" else a.spec)
-(ROOT / "results/t6").mkdir(exist_ok=True); json.dump(res, open(ROOT / f"results/t6/deploy_{tag}.json", "w"), indent=1); print(json.dumps(res))
+(ROOT / "results/trials/t6").mkdir(exist_ok=True); json.dump(res, open(ROOT / f"results/trials/t6/deploy_{tag}.json", "w"), indent=1); print(json.dumps(res))

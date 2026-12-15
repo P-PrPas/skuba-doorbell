@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Clip-level screening of cached PretrainedSED models (+ reference rows from saved v2 scores) with the v2 harness clip_report.
 Score per 1 s bin = sigmoid(max over frames in the bin of max(Doorbell, Ding-dong) logit) ('fmax') or sigmoid(max of bin-mean logits) ('bmean'); clip score = max over bins.
-usage: DOORBELL_BENCH=v2 sed_screen.py MODEL[:tag] ... [--ref] [--out results/trial3_sed_screening.md]"""
+usage: DOORBELL_BENCH=v2 sed_screen.py MODEL[:tag] ... [--ref] [--out results/trials/t3_sed_screening.md]"""
 import argparse, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd

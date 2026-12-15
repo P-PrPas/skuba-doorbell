@@ -10,5 +10,5 @@ V2 = VERSION == "v2"
 BENCH = ROOT / ("data/bench_v2" if V2 else "data/bench")
 CACHE_ROOT = ROOT / ("data/cache/v2" if V2 else "data/cache")
 SCORES = ROOT / ("results/scores_v2" if V2 else "results/scores")
-RESULTS = ROOT / ("results/v2" if V2 else "results")
-LEADERBOARD = ROOT / ("results/LEADERBOARD_v2.md" if V2 else "results/LEADERBOARD.md")
+RESULTS = ROOT / ("results/v2" if V2 else "results/v1")
+LEADERBOARD = ROOT / ("results/leaderboards/v2_official.md" if V2 else "results/leaderboards/v1.md")

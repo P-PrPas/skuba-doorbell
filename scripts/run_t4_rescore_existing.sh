@@ -1,5 +1,5 @@
 #!/bin/bash
-# Trial 4: existing rows re-tuned on val_long + val_long2 (36 h) from saved scores; rows -> results/LEADERBOARD_v2_t4.md, reports results/v2/NAME_t4
+# Trial 4: existing rows re-tuned on val_long + val_long2 (36 h) from saved scores; rows -> results/leaderboards/v2_t4_runs.md, reports results/v2/NAME_t4
 cd "$(dirname "$0")/.."; export DOORBELL_BENCH=v2
 P=".venv/bin/python scripts/evaluate.py --tune-stream val_union"
 $P --model cnn14_zs --head orig --backbone panns --label "[T3] PANNs CNN14 zero-shot" > logs/t4_re_cnn14.log 2>&1
