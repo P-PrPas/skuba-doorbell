@@ -184,7 +184,7 @@ CPU-only: 10 passed, 1 skipped (CUDA).
 
 ## สร้างมาอย่างไร (how it was built)
 
-1. Benchmark: SKUBA-DB-Bench v2 (แยก split ตาม source group, test frozen, threshold เลือกบน val เท่านั้น) — `PLAN.md`, `results/benchmark/bench_v2.md`, `results/curation/summary.md` (นิยาม curated / subtype)
+1. Benchmark: SKUBA-DB-Bench v2 (แยก split ตาม source group, test frozen, threshold เลือกบน val เท่านั้น) — `docs/PLAN.md`, `results/benchmark/bench_v2.md`, `results/curation/summary.md` (นิยาม curated / subtype)
 2. Teacher ensemble T4 (261 M params): 0.6 × BEATs+MLP head (mined hard negatives) + 0.2 × fPaSST SED fine-tuned + 0.2 × PANNs CNN14 zero-shot — `results/trials/t4/summary.md`, `results/leaderboards/v2_curated.md`
 3. Distillation เข้า student `frame_mn10` (PretrainedSED AudioSet-strong init): ข้อมูล train split เท่านั้น — curated SedMix mixtures 110 k windows + 18 k windows ที่ mine จาก 48 ชม. negative stream + 11 k windows ที่ mine จาก student เอง,
    target = GT frame labels + soft/logit ของ teacher; เลือก checkpoint (s4 step 8000) และ window W = 4 s จาก val เท่านั้น — `results/trials/t6/summary.md`, `results/trials/t6/select_*.json`, `src/doorbell/student.py`, `scripts/t6_*.py`

@@ -1,4 +1,4 @@
-/root/P/SKUBA/skuba-doorbell/scripts/curation_build.py:35: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+scripts/curation_build.py:35: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
   tab["total"] = tab.sum(1)
 subtype                     audioset_strong  buzzer  chime_dingdong  electronic_melody  mechanical_handbell  not_doorbell  ringing_bell_electric  unknown  total
 source            split                                                                                                                                         

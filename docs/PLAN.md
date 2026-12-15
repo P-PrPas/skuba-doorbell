@@ -59,4 +59,4 @@ Results log: `results/leaderboards/v1.md` (one row per experiment, newest last, 
 
 ## Hardware update (2026-12-13)
 2x V100 GPU available (32 GB at 03:00.0, 16 GB at 82:00.0; driver 580.95.05); use GPU for all model inference/training once usable.
-STATUS (resolved): GPU works via the user-space runtime extracted at /root/P/SKUBA/fast-bag/.runtime/nvidia-580.95.05 (read-only, process-local). `source scripts/gpu_env.sh` (sets LD_LIBRARY_PATH, CUDA_DEVICE_ORDER=PCI_BUS_ID, $NVSMI) before any GPU job. torch 2.11.0+cu126 in .venv. cuda:0 = V100 32 GB (03:00.0), cuda:1 = V100 16 GB (82:00.0). Check `$NVSMI` for free memory first; other projects share the machine.
+STATUS (resolved): GPU works via a user-space NVIDIA runtime (`NVIDIA_RUNTIME_DIR`, read-only, process-local). `source scripts/gpu_env.sh` (sets LD_LIBRARY_PATH, CUDA_DEVICE_ORDER=PCI_BUS_ID, $NVSMI) before any GPU job. torch 2.11.0+cu126 in .venv. cuda:0 = V100 32 GB (03:00.0), cuda:1 = V100 16 GB (82:00.0). Check `$NVSMI` for free memory first; other projects share the machine.
