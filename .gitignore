@@ -12,6 +12,7 @@
 !/data/bench_v2/*/synth_manifest.csv
 !/data/bench_v2/*/stream/*.csv
 !/data/raw/freesound/freesound_*.csv
+/data/pretrained/
 .venv/
 __pycache__/
 *.pyc
