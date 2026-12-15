@@ -1,0 +1,723 @@
+file,chunk_idx,onset_s,offset_s,source_path,role,source_class,snr_db
+chunk_000.flac,0,44.91500971677298,54.910009716772976,data/raw/audioset/audio/bal_train/EuqI6x0mf6Q.flac,hard_negative,Jingle,6.839827844319881
+chunk_000.flac,0,95.10121718183663,105.31621718183663,data/raw/audioset/audio/bal_train/i2q8NtmtkKY.flac,hard_negative,Jingle,7.698060203899873
+chunk_000.flac,0,151.70825870771915,158.91325870771917,data/raw/audioset/audio/bal_train/weEe4V0Ot2Y.flac,hard_negative,Beep,1.9327793127682749
+chunk_000.flac,0,222.78495166560307,232.87995166560307,data/raw/audioset/audio/bal_train/-7z662AsuTE.flac,hard_negative,Gong,-1.1515344392941724
+chunk_000.flac,0,301.67936331669705,310.80436331669705,data/raw/audioset/audio/bal_train/mglgm-Pa1uk.flac,hard_negative,Ding,1.1274010474670937
+chunk_000.flac,0,381.4787588597036,391.4737588597036,data/raw/audioset/audio/bal_train/i2q8NtmtkKY.flac,hard_negative,Jingle,7.454889496865864
+chunk_000.flac,0,442.2692795899479,452.26427958994793,data/raw/audioset/audio/bal_train/7WR-hMV2RKs.flac,hard_negative,Drum,6.272079880819408
+chunk_000.flac,0,496.2186738019917,506.94367380199174,data/raw/audioset/audio/bal_train/MvvZ2akuEKU.flac,hard_negative,Ambulance (siren),-0.7973359217289455
+chunk_000.flac,0,558.8503240873765,568.8453240873765,data/raw/audioset/audio/bal_train/0E8p38QTjgI.flac,hard_negative,Dishes,5.313879769783995
+chunk_001.flac,1,1.4757313317960552,11.410731331796114,data/raw/audioset/audio/bal_train/ldPcujHM1RQ.flac,hard_negative,Ambulance (siren),4.115022521584189
+chunk_001.flac,1,62.05362862366417,71.70862862366414,data/raw/audioset/audio/bal_train/r6UrMCaZ34A.flac,hard_negative,Beep,9.734917836871212
+chunk_001.flac,1,138.91011316719153,148.90511316719153,data/raw/audioset/audio/bal_train/IigiZ3ss6HE.flac,hard_negative,Ringtone,2.3059959441319595
+chunk_001.flac,1,189.77399743586057,199.76899743586057,data/raw/audioset/audio/bal_train/3FLt0ldJWAc.flac,hard_negative,Jingle bell,14.757685208531566
+chunk_001.flac,1,249.57320518652648,259.5682051865265,data/raw/audioset/audio/bal_train/-_dElQcyJnA.flac,hard_negative,Ambulance (siren),1.7345321683882804
+chunk_001.flac,1,328.68888868863246,338.71388868863244,data/raw/audioset/audio/bal_train/RcysC_NPdyg.flac,hard_negative,Music,0.8180386238749198
+chunk_001.flac,1,389.49593130960716,398.9709313096072,data/raw/fsd50k/FSD50K.dev_audio/62878.wav,hard_negative,Motor_vehicle_(road),9.112244868223634
+chunk_001.flac,1,465.1492373590993,475.1442373590992,data/raw/audioset/audio/bal_train/SQQgQ8wVfF0.flac,hard_negative,Fire alarm,8.696619638599508
+chunk_001.flac,1,522.144173882205,532.039173882205,data/raw/audioset/audio/bal_train/NuZqqcO2_Ok.flac,hard_negative,Ambulance (siren),14.749189932307452
+chunk_002.flac,2,7.727560151036414,17.722560151036305,data/raw/fsd50k/FSD50K.dev_audio/97758.wav,hard_negative,Conversation,7.737165477530512
+chunk_002.flac,2,50.5882424719116,60.65324247191165,data/raw/audioset/audio/bal_train/efNuSjIANlc.flac,hard_negative,Ringtone,1.4353701276528628
+chunk_002.flac,2,105.84062390694794,115.83562390694783,data/raw/audioset/audio/bal_train/ZfomwmZ7_Kk.flac,hard_negative,Change ringing (campanology),2.355610773931751
+chunk_002.flac,2,159.33616533993404,169.3811653399341,data/raw/audioset/audio/bal_train/Uy9EgFy6NBg.flac,hard_negative,Gong,14.2430347740064
+chunk_002.flac,2,226.32850191733928,237.48350191733925,data/raw/audioset/audio/bal_train/hZr2vG9w2x4.flac,hard_negative,Cowbell,0.9479011574014296
+chunk_002.flac,2,300.58323588808867,309.4082358880887,data/raw/audioset/audio/bal_train/7Hcizjr7zB8.flac,hard_negative,Police car (siren),6.61774686458855
+chunk_002.flac,2,342.9453776734608,352.75037767346066,data/raw/audioset/audio/bal_train/QoZynUVXz08.flac,hard_negative,Alarm,5.35527826141887
+chunk_002.flac,2,399.4954686783169,406.0204686783168,data/raw/audioset/audio/bal_train/grIP4c56AsM.flac,hard_negative,Silence,14.30573948913527
+chunk_002.flac,2,470.8663492256917,471.6513492256918,data/raw/fsd50k/FSD50K.dev_audio/352656.wav,hard_negative,Ringtone,8.791880952900144
+chunk_002.flac,2,526.2202471353862,535.2452471353861,data/raw/fsd50k/FSD50K.dev_audio/418196.wav,hard_negative,Microwave_oven,0.6309041381780345
+chunk_002.flac,2,583.8253557831331,593.820355783133,data/raw/audioset/audio/bal_train/03NLMEMi8-I.flac,hard_negative,Siren,-1.27175094614597
+chunk_003.flac,3,29.869025679558717,38.42402567955878,data/raw/audioset/audio/bal_train/li8pHbE1o_g.flac,hard_negative,Ringtone,8.925582466852202
+chunk_003.flac,3,83.1874839250429,93.14248392504282,data/raw/audioset/audio/bal_train/2nd27vVGg8k.flac,hard_negative,Ding,3.555703728510589
+chunk_003.flac,3,127.22326357154179,137.21826357154168,data/raw/audioset/audio/bal_train/O5v_nm-Q3Hw.flac,hard_negative,Gong,-0.5685913010130883
+chunk_003.flac,3,177.04452847940365,186.8795284794037,data/raw/audioset/audio/bal_train/TdMn-iVWc40.flac,hard_negative,Music,12.165063273774987
+chunk_003.flac,3,242.70049418469284,252.69549418469296,data/raw/audioset/audio/bal_train/Fr8ZMXkLM5Y.flac,hard_negative,Change ringing (campanology),2.3212448337447027
+chunk_003.flac,3,298.05037803981486,301.72537803981504,data/raw/fsd50k/FSD50K.dev_audio/110413.wav,hard_negative,Church_bell,1.9111454316794108
+chunk_003.flac,3,355.86550759768306,363.070507597683,data/raw/audioset/audio/bal_train/sQVqtm6RKQ0.flac,hard_negative,Busy signal,10.891614647360406
+chunk_003.flac,3,396.9069796987833,406.9019796987832,data/raw/fsd50k/FSD50K.dev_audio/273320.wav,hard_negative,Alarm,-0.004200846848993578
+chunk_003.flac,3,461.8609410826266,471.0159410826268,data/raw/audioset/audio/bal_train/IEafMECPYqY.flac,hard_negative,Gong,6.900203648904199
+chunk_003.flac,3,534.4618687542202,544.4268687542203,data/raw/audioset/audio/bal_train/ZZqAZTti_hI.flac,hard_negative,Marimba,6.830563833915448
+chunk_004.flac,4,9.968705865941502,21.29370586594132,data/raw/audioset/audio/bal_train/ca4mVsLKFi0.flac,hard_negative,Bicycle bell,10.25423001662523
+chunk_004.flac,4,53.5556445782845,63.55064457828439,data/raw/fsd50k/FSD50K.dev_audio/246390.wav,hard_negative,Ringtone,11.137195555585773
+chunk_004.flac,4,118.80826049591133,128.80326049591122,data/raw/fsd50k/FSD50K.dev_audio/178137.wav,hard_negative,Ringtone,8.645207727919724
+chunk_004.flac,4,185.05619041940145,192.06119041940156,data/raw/audioset/audio/bal_train/fKuBzxi548k.flac,hard_negative,Jingle,11.535247954728627
+chunk_004.flac,4,232.1015665973805,239.99656659738093,data/raw/audioset/audio/bal_train/PcMzz3hn9Oc.flac,hard_negative,Wind chime,0.8117889668707035
+chunk_004.flac,4,272.2771689184451,281.7621689184448,data/raw/audioset/audio/bal_train/a9i5yixsJbk.flac,hard_negative,Beep,1.0152387709981538
+chunk_004.flac,4,350.4006410661227,351.43564106612257,data/raw/fsd50k/FSD50K.dev_audio/352663.wav,hard_negative,Ringtone,7.752814637822352
+chunk_004.flac,4,424.90845434098264,435.04345434098286,data/raw/audioset/audio/bal_train/twHoHA1a6x8.flac,hard_negative,Telephone,4.846000893075535
+chunk_004.flac,4,481.83416567198174,491.8291656719816,data/raw/audioset/audio/bal_train/JE4NSmjqTUw.flac,hard_negative,Jingle,7.054370412784321
+chunk_004.flac,4,523.1516230621978,533.1466230621977,data/raw/fsd50k/FSD50K.dev_audio/178137.wav,hard_negative,Ringtone,6.806601859453751
+chunk_004.flac,4,568.1218521239543,578.1168521239542,data/raw/audioset/audio/bal_train/zrOLxh8GuCU.flac,hard_negative,Smoke detector,2.2824002899742766
+chunk_005.flac,5,26.432629242485746,36.42762924248564,data/raw/audioset/audio/bal_train/4q-bJgKlVI0.flac,hard_negative,Speech,10.874839897084422
+chunk_005.flac,5,94.4506579773606,104.38565797736055,data/raw/audioset/audio/bal_train/ldPcujHM1RQ.flac,hard_negative,Ambulance (siren),2.686105750715771
+chunk_005.flac,5,139.20106446789578,148.2560644678956,data/raw/audioset/audio/bal_train/JXfP_NbUaRE.flac,hard_negative,Alarm clock,14.4487681491151
+chunk_005.flac,5,184.14034862705694,194.13534862705683,data/raw/audioset/audio/bal_train/HDQyCmiloQQ.flac,hard_negative,Fire engine,7.889398063612596
+chunk_005.flac,5,248.01323604046684,250.97823604046698,data/raw/audioset/audio/bal_train/XgzRQ8OD8TE.flac,hard_negative,Fire alarm,8.734661269247631
+chunk_005.flac,5,322.0230725922297,332.0180725922296,data/raw/audioset/audio/bal_train/ktY0KVOJAU8.flac,hard_negative,Gong,-1.7280610503171578
+chunk_005.flac,5,379.8157612679379,389.8107612679378,data/raw/audioset/audio/bal_train/QhcCWOVWino.flac,hard_negative,Music,1.2309969792283044
+chunk_005.flac,5,438.50973758927967,448.66473758927987,data/raw/audioset/audio/bal_train/HDQyCmiloQQ.flac,hard_negative,Fire engine,-0.797010900958643
+chunk_005.flac,5,512.135389328776,522.3903893287761,data/raw/audioset/audio/bal_train/ROY9GRcZbG4.flac,hard_negative,Music,11.467440831656006
+chunk_005.flac,5,575.2489954529256,585.2439954529254,data/raw/audioset/audio/bal_train/45MeR1d_qck.flac,hard_negative,Reversing beeps,3.9743396978572907
+chunk_006.flac,6,37.86220839288217,44.10720839288206,data/raw/audioset/audio/bal_train/Jz3aX3q3_is.flac,knock,Silence,6.607943737752322
+chunk_006.flac,6,80.81410958922788,90.80910958922777,data/raw/audioset/audio/bal_train/bBxTn25o-LQ.flac,hard_negative,Music,-1.5423286657920292
+chunk_006.flac,6,158.64876202497408,168.64376202497397,data/raw/audioset/audio/bal_train/GbjvRZg8fMo.flac,hard_negative,Noise,12.380609643786654
+chunk_006.flac,6,227.67767201697552,238.5426720169753,data/raw/audioset/audio/bal_train/SJZv8sIIZpc.flac,hard_negative,Music,-0.953986501923255
+chunk_006.flac,6,276.95968845414336,286.92468845414305,data/raw/audioset/audio/bal_train/JiU9J-oQipU.flac,hard_negative,Wind chime,10.036199474598334
+chunk_006.flac,6,346.19786035798234,353.70286035798244,data/raw/audioset/audio/bal_train/k9YfSvMiUX0.flac,hard_negative,Smoke detector,6.114032945401997
+chunk_006.flac,6,412.106365728288,421.7613657282877,data/raw/audioset/audio/bal_train/Ln-XrbuS4ok.flac,hard_negative,Dial tone,5.922646344686184
+chunk_006.flac,6,454.17634333568776,464.2513433356876,data/raw/audioset/audio/bal_train/4a004hkTGM0.flac,hard_negative,Reversing beeps,9.73200582706388
+chunk_006.flac,6,496.5635119083872,506.2385119083874,data/raw/fsd50k/FSD50K.dev_audio/34733.wav,hard_negative,Siren,11.407800638663437
+chunk_006.flac,6,545.7877803525589,546.4927803525588,data/raw/fsd50k/FSD50K.dev_audio/268221.wav,hard_negative,Motor_vehicle_(road),13.539392543514062
+chunk_007.flac,7,8.24916660114468,9.074166601144498,data/raw/fsd50k/FSD50K.dev_audio/352661.wav,hard_negative,Ringtone,9.959394224573332
+chunk_007.flac,7,63.85140035844324,73.84640035844313,data/raw/audioset/audio/bal_train/7LWGx05RgDE.flac,hard_negative,Wind chime,11.236688379248175
+chunk_007.flac,7,111.73200447299496,121.71700447299463,data/raw/audioset/audio/bal_train/8SK90vtLvSE.flac,hard_negative,Music,5.352065500040281
+chunk_007.flac,7,174.85936267250509,184.85436267250498,data/raw/audioset/audio/bal_train/KdGHXLe3C9E.flac,hard_negative,Fire engine,4.631916881180095
+chunk_007.flac,7,223.35926373639995,233.35426373639984,data/raw/audioset/audio/bal_train/ilynOETO0OA.flac,hard_negative,Ding,8.165261117089399
+chunk_007.flac,7,264.32483111565216,266.7798311156521,data/raw/fsd50k/FSD50K.dev_audio/219939.wav,hard_negative,Gong,10.366581197501628
+chunk_007.flac,7,310.1965578676818,321.55155786768137,data/raw/audioset/audio/bal_train/HHmElVHmIIs.flac,hard_negative,Motor vehicle (road),12.605684930995919
+chunk_007.flac,7,362.2811334803355,372.4261334803359,data/raw/audioset/audio/bal_train/6lhRhz7Ki_0.flac,hard_negative,Wind chime,4.776882053862729
+chunk_007.flac,7,432.03683370198996,432.5618337019896,data/raw/fsd50k/FSD50K.dev_audio/179198.wav,hard_negative,Microwave_oven,11.91254801323932
+chunk_007.flac,7,497.60488034672653,507.5998803467264,data/raw/audioset/audio/bal_train/vmD-9_ZifB8.flac,hard_negative,Marimba,10.212625026923408
+chunk_007.flac,7,538.2126010505363,548.2076010505361,data/raw/audioset/audio/bal_train/45MeR1d_qck.flac,hard_negative,Reversing beeps,11.576995628484188
+chunk_007.flac,7,589.3547578886419,596.5197578886418,data/raw/fsd50k/FSD50K.dev_audio/77929.wav,hard_negative,Ringtone,10.461478114836488
+chunk_008.flac,8,68.84301550977216,78.83801550977205,data/raw/audioset/audio/bal_train/Gpk-aZXZN10.flac,hard_negative,Alarm,12.073749769431245
+chunk_008.flac,8,123.00603077416599,133.00103077416588,data/raw/audioset/audio/bal_train/XT7uJhsKW8U.flac,hard_negative,Music,3.3254293110150943
+chunk_008.flac,8,186.52997340378806,196.28497340378817,data/raw/audioset/audio/bal_train/-7z662AsuTE.flac,hard_negative,Gong,1.0579736883389441
+chunk_008.flac,8,250.7535272314517,260.7585272314518,data/raw/audioset/audio/bal_train/oz9ENig8OPU.flac,hard_negative,Music,-0.7074026096924411
+chunk_008.flac,8,320.42746265825645,330.42246265825634,data/raw/audioset/audio/bal_train/apaH7oczgoA.flac,hard_negative,Car alarm,14.675336449283218
+chunk_008.flac,8,396.21018081078364,396.9251808107838,data/raw/fsd50k/FSD50K.dev_audio/151088.wav,knock,Knock,12.993337350311805
+chunk_008.flac,8,470.1478524360082,476.5828524360086,data/raw/audioset/audio/bal_train/qMfUjwlKKH0.flac,hard_negative,Cowbell,10.599521969689663
+chunk_008.flac,8,529.2518359094647,537.7768359094653,data/raw/audioset/audio/bal_train/ACWpfJFrNJE.flac,hard_negative,Wind chime,4.833423005741833
+chunk_008.flac,8,570.8530214004204,580.8480214004203,data/raw/audioset/audio/bal_train/15htpcg-ii4.flac,hard_negative,Music,10.961570665512534
+chunk_009.flac,9,12.198803900659186,21.92380390065955,data/raw/audioset/audio/bal_train/0ZdquGB7riA.flac,hard_negative,Ringtone,3.004273621374093
+chunk_009.flac,9,77.93504830425718,82.23004830425725,data/raw/fsd50k/FSD50K.dev_audio/110404.wav,hard_negative,Church_bell,3.0280091691415087
+chunk_009.flac,9,146.12961314537642,155.31461314537592,data/raw/audioset/audio/bal_train/CJkSwnfNQeA.flac,hard_negative,Microwave oven,7.241793257292427
+chunk_009.flac,9,209.29113059797237,219.09613059797266,data/raw/audioset/audio/bal_train/QoZynUVXz08.flac,hard_negative,Alarm,10.448074960854225
+chunk_009.flac,9,255.9689520646889,256.6539520646884,data/raw/fsd50k/FSD50K.dev_audio/2937.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,6.589473342154692
+chunk_009.flac,9,312.1067408568888,321.6617408568891,data/raw/audioset/audio/bal_train/rh45WRp3Ff8.flac,hard_negative,Music,8.417900370398383
+chunk_009.flac,9,367.1936062829154,372.1886062829153,data/raw/esc50/ESC-50-master/audio/4-125825-A-46.wav,hard_negative,church_bells,3.0975011700612374
+chunk_009.flac,9,430.509691979506,440.37469197950577,data/raw/audioset/audio/bal_train/fsDLR7pK3bs.flac,hard_negative,Cowbell,-0.9303877818182587
+chunk_009.flac,9,504.96715097251763,514.9621509725175,data/raw/audioset/audio/bal_train/qNaBj5cNMng.flac,hard_negative,Music,12.439908979776542
+chunk_009.flac,9,548.0821550032624,558.0571550032619,data/raw/audioset/audio/bal_train/-4RWqM0UCCY.flac,hard_negative,Ambulance (siren),-1.6178470185949492
+chunk_010.flac,10,24.278944172106094,34.273944172105985,data/raw/audioset/audio/bal_train/pJRAWkLM7UE.flac,hard_negative,Church bell,5.48698475327398
+chunk_010.flac,10,85.75061154778541,95.61561154778519,data/raw/audioset/audio/bal_train/KNqoXUYBxZ0.flac,hard_negative,Car alarm,8.948282146616085
+chunk_010.flac,10,155.20407777997298,165.19907777997287,data/raw/audioset/audio/bal_train/RU0V9LTH0SI.flac,hard_negative,Buzzer,1.2022988159694243
+chunk_010.flac,10,207.1598140540882,213.4048140540881,data/raw/fsd50k/FSD50K.dev_audio/33497.wav,hard_negative,Alarm,10.316978435435113
+chunk_010.flac,10,257.58045958614184,267.57545958614173,data/raw/audioset/audio/bal_train/IYrVF4tHN08.flac,hard_negative,Alarm,-1.1406458735394582
+chunk_010.flac,10,301.7083048545428,311.7033048545427,data/raw/audioset/audio/bal_train/AVbNj9FigS8.flac,hard_negative,Jingle bell,1.379349824020819
+chunk_010.flac,10,358.0392635340204,366.94426353402014,data/raw/audioset/audio/bal_train/Bc62sOnGG3Q.flac,knock,Knock,5.057533256585984
+chunk_010.flac,10,407.0512787205562,413.1862787205564,data/raw/audioset/audio/bal_train/ACWpfJFrNJE.flac,hard_negative,Wind chime,5.870048810579807
+chunk_010.flac,10,457.2306752012082,466.94567520120836,data/raw/audioset/audio/bal_train/2QcOD8uCu0E.flac,hard_negative,Telephone bell ringing,2.3192197582880736
+chunk_010.flac,10,522.4598080038531,529.494808003853,data/raw/audioset/audio/bal_train/ZJ2AHS3pVro.flac,hard_negative,Alarm clock,9.18881640180405
+chunk_011.flac,11,1.1158034039290214,11.170803403929312,data/raw/audioset/audio/bal_train/ktY0KVOJAU8.flac,hard_negative,Gong,8.277047568509165
+chunk_011.flac,11,74.77361609629224,82.82861609629254,data/raw/audioset/audio/bal_train/kVtDjNkOY-c.flac,hard_negative,Ping,-1.535393277155292
+chunk_011.flac,11,128.19343722760095,133.18843722760084,data/raw/esc50/ESC-50-master/audio/4-121532-A-42.wav,hard_negative,siren,14.369172707736993
+chunk_011.flac,11,177.42071040405608,178.79571040405608,data/raw/fsd50k/FSD50K.dev_audio/138272.wav,hard_negative,Ringtone,7.080875805390907
+chunk_011.flac,11,246.44479331819002,256.4397933181899,data/raw/audioset/audio/bal_train/bDNz4NDWzaM.flac,hard_negative,Fire engine,2.921778940913165
+chunk_011.flac,11,323.30195357603407,332.6969535760336,data/raw/audioset/audio/bal_train/6z4HD7Dw7i8.flac,hard_negative,Smoke detector,13.610641647297825
+chunk_011.flac,11,383.62756998646637,393.2825699864661,data/raw/audioset/audio/bal_train/gE-k8wLw6cc.flac,hard_negative,Zipper (clothing),11.597116928190749
+chunk_011.flac,11,433.680725078003,443.67572507800287,data/raw/audioset/audio/bal_train/0vjJHHSeCqM.flac,hard_negative,Telephone bell ringing,1.2627278030293252
+chunk_011.flac,11,497.4518797243654,506.266879724365,data/raw/audioset/audio/bal_train/7Hcizjr7zB8.flac,hard_negative,Police car (siren),8.289162866725892
+chunk_011.flac,11,537.7661609131956,546.8311609131952,data/raw/audioset/audio/bal_train/KSLSsWlbZYk.flac,hard_negative,Siren,10.358137984282635
+chunk_011.flac,11,586.6012672448405,596.5962672448404,data/raw/audioset/audio/bal_train/VYu0OLR-eVM.flac,hard_negative,Music,14.579034478787115
+chunk_012.flac,12,54.853034828568525,64.84803482856842,data/raw/audioset/audio/bal_train/Fr8ZMXkLM5Y.flac,hard_negative,Change ringing (campanology),5.274454257401039
+chunk_012.flac,12,109.64835280628176,119.7933528062822,data/raw/audioset/audio/bal_train/2w6tV5kDGWo.flac,hard_negative,Tubular bells,3.2169334619384244
+chunk_012.flac,12,185.71117152137867,195.70617152137856,data/raw/audioset/audio/bal_train/-Y1qiiugnk8.flac,hard_negative,Ambulance (siren),-0.006016563092538396
+chunk_012.flac,12,251.84618682673772,262.04118682673743,data/raw/fsd50k/FSD50K.dev_audio/181601.wav,hard_negative,Motor_vehicle_(road),10.748058475659098
+chunk_012.flac,12,305.1218899805481,311.0568899805485,data/raw/audioset/audio/bal_train/Bvxvfq5GUI4.flac,hard_negative,Alarm,8.829665136067378
+chunk_012.flac,12,353.0157621709386,363.0107621709385,data/raw/audioset/audio/bal_train/_J0wHlXPe34.flac,hard_negative,Music,12.62151585431005
+chunk_012.flac,12,420.39114948247607,430.11614948247643,data/raw/audioset/audio/bal_train/oz9ENig8OPU.flac,hard_negative,Music,6.775672203300143
+chunk_012.flac,12,473.09144192516396,483.2264419251642,data/raw/audioset/audio/bal_train/8pl1D6oG38k.flac,hard_negative,Ringtone,11.867410941142289
+chunk_012.flac,12,543.4473834629871,544.2623834629876,data/raw/fsd50k/FSD50K.dev_audio/66586.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,12.726817223601277
+chunk_013.flac,13,20.54929945789081,30.544299457890702,data/raw/audioset/audio/bal_train/KIe-ytHHf5g.flac,hard_negative,Gong,8.38877824126899
+chunk_013.flac,13,93.11622828347481,103.1112282834747,data/raw/audioset/audio/bal_train/8sqewUGPr-w.flac,hard_negative,Reversing beeps,5.630298560566685
+chunk_013.flac,13,155.32270363709813,165.31770363709802,data/raw/fsd50k/FSD50K.dev_audio/201591.wav,hard_negative,Typewriter,3.2193989920365285
+chunk_013.flac,13,212.6086403490017,222.60364034900158,data/raw/audioset/audio/bal_train/U0xhbrULfNY.flac,hard_negative,Bell,-0.38851555549210204
+chunk_013.flac,13,258.04975162721894,267.9647516272189,data/raw/audioset/audio/bal_train/i6pBBhEa8OY.flac,hard_negative,Telephone dialing,-0.702409648024652
+chunk_013.flac,13,315.12087537539173,324.57587537539166,data/raw/audioset/audio/bal_train/EX-5P7YdWsc.flac,hard_negative,Alarm,12.218828774764516
+chunk_013.flac,13,390.4507923624642,400.445792362465,data/raw/audioset/audio/bal_train/_RbYie-Fxo4.flac,hard_negative,Wind chime,11.243754153176708
+chunk_013.flac,13,444.08893328500017,454.27393328499966,data/raw/audioset/audio/bal_train/k5fSlpfV2wM.flac,hard_negative,Ping,7.813731642367856
+chunk_013.flac,13,497.92735011927834,500.3223501192788,data/raw/fsd50k/FSD50K.dev_audio/418706.wav,hard_negative,Car_passing_by,13.818171558520694
+chunk_013.flac,13,556.2328692988322,566.227869298833,data/raw/audioset/audio/bal_train/E6cHQmSGeqM.flac,hard_negative,Jingle bell,13.947707563270436
+chunk_014.flac,14,16.82732406528521,26.82232406528601,data/raw/audioset/audio/bal_train/FGdecHU2ms8.flac,hard_negative,Change ringing (campanology),13.19192946673868
+chunk_014.flac,14,71.83474108369956,81.74974108370043,data/raw/audioset/audio/bal_train/swvFoTHcPE4.flac,hard_negative,Cowbell,0.8553638822163903
+chunk_014.flac,14,113.25001302961937,123.24501302962017,data/raw/audioset/audio/bal_train/TP1cBAI6qZ0.flac,hard_negative,Gong,7.0314631433796535
+chunk_014.flac,14,163.3336325724249,172.80863257242527,data/raw/fsd50k/FSD50K.dev_audio/256512.wav,knock,Knock,8.69785752155752
+chunk_014.flac,14,241.43543000404134,246.43043000404214,data/raw/esc50/ESC-50-master/audio/4-147657-A-46.wav,hard_negative,church_bells,2.304056088991709
+chunk_014.flac,14,292.0270892704684,301.5620892704701,data/raw/audioset/audio/bal_train/0ZdquGB7riA.flac,hard_negative,Ringtone,0.7179578125678345
+chunk_014.flac,14,354.5470406481545,363.87204064815523,data/raw/audioset/audio/bal_train/WWYNTS4vBbc.flac,hard_negative,Busy signal,-0.596770655741673
+chunk_014.flac,14,410.9004521715906,420.8954521715914,data/raw/audioset/audio/bal_train/gGyO6Isb6U4.flac,hard_negative,Music,0.596672251944538
+chunk_014.flac,14,472.10286328298935,479.3078632829893,data/raw/fsd50k/FSD50K.dev_audio/262601.wav,hard_negative,Microwave_oven,4.608300153702357
+chunk_014.flac,14,520.0758111754949,530.0708111754957,data/raw/audioset/audio/bal_train/cURcd2_w-rg.flac,hard_negative,Siren,6.258906647380421
+chunk_015.flac,15,1.8793189586685912,11.874318958669392,data/raw/audioset/audio/bal_train/42JYnpJ0ag4.flac,hard_negative,Cowbell,5.711967538016861
+chunk_015.flac,15,63.92023661691019,73.8552366169115,data/raw/audioset/audio/bal_train/SgPuBUVHHv8.flac,hard_negative,Music,-1.853696938411771
+chunk_015.flac,15,130.6498618480946,140.55486184809524,data/raw/audioset/audio/bal_train/0eAbf3x4foY.flac,hard_negative,Ding,2.4999763174340917
+chunk_015.flac,15,202.46063970822797,203.74563970822783,data/raw/fsd50k/FSD50K.dev_audio/68702.wav,knock,Knock,5.793464419742111
+chunk_015.flac,15,269.5422037603712,271.2272037603707,data/raw/audioset/audio/bal_train/LPvP5Cu4FwY.flac,hard_negative,Alarm,6.515841015445181
+chunk_015.flac,15,309.5828911264434,319.77789112644314,data/raw/audioset/audio/bal_train/ZZKEEh0Zrpg.flac,hard_negative,Jingle,-1.73837501538417
+chunk_015.flac,15,361.045237430053,370.7802374300536,data/raw/fsd50k/FSD50K.dev_audio/207352.wav,hard_negative,Telephone,13.351178739868367
+chunk_015.flac,15,415.1638285290337,415.94882852903356,data/raw/fsd50k/FSD50K.dev_audio/352656.wav,hard_negative,Ringtone,6.519459197808018
+chunk_015.flac,15,470.799968322377,479.674968322377,data/raw/audioset/audio/bal_train/8guASCeupec.flac,hard_negative,Smoke detector,14.86911571722592
+chunk_015.flac,15,533.8839681378249,543.9089681378246,data/raw/audioset/audio/bal_train/l3M_6Ofd5_Q.flac,hard_negative,Gong,7.428697783397903
+chunk_015.flac,15,576.9527854057178,586.6477854057193,data/raw/audioset/audio/bal_train/6scK5HLdh1o.flac,hard_negative,Jingle bell,0.3408628146355621
+chunk_016.flac,16,49.3393017649214,59.3343017649222,data/raw/audioset/audio/bal_train/A5HWgcz4RaA.flac,hard_negative,Jingle bell,10.394524782644996
+chunk_016.flac,16,100.67552097882253,109.73052097882282,data/raw/audioset/audio/bal_train/u4VxZR2PSKs.flac,hard_negative,Music,0.5626353184642383
+chunk_016.flac,16,143.34883881484166,153.34383881484246,data/raw/audioset/audio/bal_train/RaRfHrgcDcs.flac,hard_negative,Wind chime,14.150999567971091
+chunk_016.flac,16,193.37894855023296,203.37394855023376,data/raw/audioset/audio/bal_train/cMatnDQqzjw.flac,hard_negative,Car alarm,8.729747644915573
+chunk_016.flac,16,257.0766472511841,266.8616472511858,data/raw/audioset/audio/bal_train/RQeDG6hDGl0.flac,hard_negative,Ambulance (siren),13.100708121822551
+chunk_016.flac,16,297.8231253927697,307.8881253927684,data/raw/audioset/audio/bal_train/QoZynUVXz08.flac,hard_negative,Alarm,13.590823380948011
+chunk_016.flac,16,377.7950927200236,387.4100927200252,data/raw/audioset/audio/bal_train/2QcOD8uCu0E.flac,hard_negative,Telephone bell ringing,9.321855965758864
+chunk_016.flac,16,430.7532941148165,440.83829411481565,data/raw/audioset/audio/bal_train/0vjJHHSeCqM.flac,hard_negative,Telephone bell ringing,13.588651110496212
+chunk_016.flac,16,498.44274626158403,508.43774626158483,data/raw/audioset/audio/bal_train/fKBY2_IG86g.flac,hard_negative,Fire engine,3.058267272276556
+chunk_016.flac,16,542.8768164380472,544.5518164380483,data/raw/audioset/audio/bal_train/A1ak2lKtjTk.flac,hard_negative,Tubular bells,13.065384283840254
+chunk_017.flac,17,7.639590400856832,17.634590400857633,data/raw/audioset/audio/bal_train/inua1iZ3BxY.flac,hard_negative,Change ringing (campanology),14.34858768499858
+chunk_017.flac,17,78.371019139895,88.53601913989587,data/raw/audioset/audio/bal_train/HFpfDaLZtzQ.flac,hard_negative,Smoke detector,5.0762887742533085
+chunk_017.flac,17,122.88466451257045,132.87966451257125,data/raw/audioset/audio/bal_train/ESk8cW3VRKE.flac,hard_negative,Ringtone,2.0655748350348038
+chunk_017.flac,17,169.92316332978226,179.91816332978306,data/raw/audioset/audio/bal_train/JE4NSmjqTUw.flac,hard_negative,Jingle,-0.13293529932156933
+chunk_017.flac,17,227.25934434368173,237.2343443436821,data/raw/audioset/audio/bal_train/JOGJzYFfKfA.flac,hard_negative,Speech,12.868409559037445
+chunk_017.flac,17,269.7926242625708,279.7876242625716,data/raw/audioset/audio/bal_train/ZctqhSMuA60.flac,hard_negative,Gong,11.81503933515199
+chunk_017.flac,17,333.74842160855405,343.7634216085535,data/raw/audioset/audio/bal_train/_J0wHlXPe34.flac,hard_negative,Music,12.526640456335004
+chunk_017.flac,17,395.81442940331544,397.37942940331595,data/raw/fsd50k/FSD50K.dev_audio/52290.wav,knock,Rattle,12.816086463771704
+chunk_017.flac,17,457.3304511565566,462.3254511565574,data/raw/esc50/ESC-50-master/audio/4-111671-A-42.wav,hard_negative,siren,10.24815865818828
+chunk_017.flac,17,508.9744671763128,517.979467176312,data/raw/audioset/audio/bal_train/5_PvtlfQLOE.flac,hard_negative,Alarm clock,4.0923381395462615
+chunk_017.flac,17,578.8718894469021,588.8668894469029,data/raw/audioset/audio/bal_train/hZr2vG9w2x4.flac,hard_negative,Cowbell,1.8078549609965422
+chunk_018.flac,18,19.578151230212825,29.713151230213043,data/raw/audioset/audio/bal_train/EgBaPSjR28M.flac,hard_negative,Alarm clock,13.264803665419114
+chunk_018.flac,18,62.33824530318452,72.35324530318394,data/raw/fsd50k/FSD50K.dev_audio/207352.wav,hard_negative,Telephone,12.434576900819808
+chunk_018.flac,18,141.47801664494546,151.65301664494473,data/raw/audioset/audio/bal_train/EcW1rRyofmE.flac,hard_negative,Marimba,6.966355400454303
+chunk_018.flac,18,205.57088847064188,214.87588847064217,data/raw/audioset/audio/bal_train/QHNrZvmlB-E.flac,hard_negative,Telephone bell ringing,7.346990379163712
+chunk_018.flac,18,282.4973938163348,292.4923938163356,data/raw/audioset/audio/bal_train/LP-9nsdsT6c.flac,hard_negative,Change ringing (campanology),-1.120739905941588
+chunk_018.flac,18,347.9665917144521,357.9615917144529,data/raw/audioset/audio/bal_train/4PNCyBSsFe0.flac,hard_negative,Music,0.8113872009666174
+chunk_018.flac,18,416.74871321503633,418.69371321503604,data/raw/fsd50k/FSD50K.dev_audio/395282.wav,knock,Knock,14.523128859568175
+chunk_018.flac,18,464.0081334267088,473.3831334267088,data/raw/audioset/audio/bal_train/0H7e3F9KL78.flac,hard_negative,Buzzer,13.385496076238754
+chunk_018.flac,18,508.3429290478034,513.6079290478046,data/raw/audioset/audio/bal_train/1wXZEzLFXCY.flac,hard_negative,Bicycle,10.533642610977823
+chunk_018.flac,18,557.3904742521936,563.1854742521937,data/raw/audioset/audio/bal_train/0F3WEUPxWCM.flac,knock,Door,5.9710685985066645
+chunk_019.flac,19,15.595244065278166,16.95024406527773,data/raw/audioset/audio/bal_train/j2bpPTTUdVw.flac,hard_negative,Beep,6.844538548422079
+chunk_019.flac,19,61.544158757411424,72.87915875741055,data/raw/fsd50k/FSD50K.dev_audio/80558.wav,hard_negative,Car_passing_by,-0.4455452379163547
+chunk_019.flac,19,107.23899004668783,117.23399004668863,data/raw/audioset/audio/bal_train/-z47zN0YyE4.flac,hard_negative,Fire engine,13.20003746853261
+chunk_019.flac,19,154.34225069954664,164.33725069954744,data/raw/audioset/audio/bal_train/JAkBxjmSB2k.flac,hard_negative,Beep,-1.7069399841916542
+chunk_019.flac,19,219.59136174583728,223.07636174583786,data/raw/audioset/audio/bal_train/u8PSTB2D9Ro.flac,hard_negative,Bell,6.403912356950231
+chunk_019.flac,19,291.3484729506763,301.3634729506757,data/raw/audioset/audio/bal_train/gan8BFoL4Mw.flac,hard_negative,Wind chime,6.803457689939796
+chunk_019.flac,19,357.48036286475144,367.47536286475224,data/raw/audioset/audio/bal_train/mYuaLETWuHo.flac,hard_negative,Ding,7.080219517406665
+chunk_019.flac,19,410.54884759211564,411.93384759211585,data/raw/fsd50k/FSD50K.dev_audio/138272.wav,hard_negative,Ringtone,14.1647126318612
+chunk_019.flac,19,453.63668167346805,463.63168167346885,data/raw/audioset/audio/bal_train/2kfHkrqiaKs.flac,hard_negative,Jingle bell,8.975145382779818
+chunk_019.flac,19,510.88769312801196,520.8826931280128,data/raw/audioset/audio/bal_train/ISBJKY8hwnM.flac,hard_negative,Reversing beeps,7.887856557533201
+chunk_019.flac,19,567.7385563605294,577.6135563605294,data/raw/audioset/audio/bal_train/MvvZ2akuEKU.flac,hard_negative,Ambulance (siren),13.675404620239357
+chunk_020.flac,20,42.32346892892747,52.31846892892827,data/raw/audioset/audio/bal_train/sySBWsgVk5Y.flac,hard_negative,Ambulance (siren),8.404801481811555
+chunk_020.flac,20,88.51426421119504,98.50926421119584,data/raw/audioset/audio/bal_train/dzdSgKzQ0k8.flac,hard_negative,Music,10.164719138084328
+chunk_020.flac,20,140.84931860545294,149.81431860545126,data/raw/audioset/audio/bal_train/EHgzJwWi5vg.flac,hard_negative,Alarm,13.422848841926609
+chunk_020.flac,20,182.11666091188272,191.34166091188308,data/raw/audioset/audio/bal_train/MD5-NpSFLas.flac,hard_negative,Speech,-1.6434528605001262
+chunk_020.flac,20,251.1936366383943,261.34863663839496,data/raw/fsd50k/FSD50K.dev_audio/181601.wav,hard_negative,Motor_vehicle_(road),10.574840005786792
+chunk_020.flac,20,314.9053449127805,324.9003449127813,data/raw/audioset/audio/bal_train/2iDA-LG2tKE.flac,hard_negative,Jingle,8.564050262421844
+chunk_020.flac,20,356.7128045354675,357.72780453546693,data/raw/fsd50k/FSD50K.dev_audio/275910.wav,hard_negative,Alarm,9.125572159145532
+chunk_020.flac,20,436.07072335414523,446.06572335414603,data/raw/audioset/audio/bal_train/5fOiSYDYu-Q.flac,hard_negative,Change ringing (campanology),0.3242823547037874
+chunk_020.flac,20,497.48571366906435,507.4407136690643,data/raw/audioset/audio/bal_train/0FQo-2xRJ0E.flac,hard_negative,Reversing beeps,14.630579969987373
+chunk_020.flac,20,541.8903993608292,542.3653993608295,data/raw/fsd50k/FSD50K.dev_audio/2937.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,2.1906246629031187
+chunk_020.flac,20,587.544073360179,592.0290733601796,data/raw/esc50/ESC-50-master/audio/4-151242-A-37.wav,hard_negative,clock_alarm,13.758868093468521
+chunk_021.flac,21,29.636698366692144,39.65169836669156,data/raw/audioset/audio/bal_train/p-M4cpLUoDw.flac,hard_negative,Church bell,12.566540589762162
+chunk_021.flac,21,85.86042881697904,95.70542881697838,data/raw/audioset/audio/bal_train/1WFLYqsLvv0.flac,hard_negative,Smoke detector,11.169634256760366
+chunk_021.flac,21,149.6916960254748,159.6866960254756,data/raw/audioset/audio/bal_train/VB7wFpHHmF8.flac,hard_negative,Wind chime,12.091625007827004
+chunk_021.flac,21,225.19034392097274,229.62534392097223,data/raw/audioset/audio/bal_train/d7OW55QPkOU.flac,hard_negative,Wind chime,11.834338790919505
+chunk_021.flac,21,278.8714425156795,281.7264425156809,data/raw/fsd50k/FSD50K.dev_audio/318614.wav,knock,Knock,6.333201892209484
+chunk_021.flac,21,328.5848748334338,338.5798748334346,data/raw/fsd50k/FSD50K.dev_audio/97758.wav,hard_negative,Conversation,12.705874286082066
+chunk_021.flac,21,397.0990303724102,407.2340303724104,data/raw/audioset/audio/bal_train/mOFyRCMlXIo.flac,hard_negative,Bell,11.262156433334596
+chunk_021.flac,21,454.45923959226457,464.474239592264,data/raw/audioset/audio/bal_train/vsDriIwNAmU.flac,hard_negative,Bell,5.687187060792814
+chunk_021.flac,21,507.67171508903084,508.35671508903033,data/raw/fsd50k/FSD50K.dev_audio/168709.wav,hard_negative,Bicycle_bell,0.5250133311526639
+chunk_021.flac,21,585.9488190386382,595.6438190386398,data/raw/audioset/audio/bal_train/65-IFxqOATo.flac,hard_negative,Coin (dropping),11.420670840379579
+chunk_022.flac,22,32.95568972957881,42.95068972957961,data/raw/audioset/audio/bal_train/6lhRhz7Ki_0.flac,hard_negative,Wind chime,8.405276034001135
+chunk_022.flac,22,78.6429531707945,88.59795317079443,data/raw/audioset/audio/bal_train/eJM8xH6ny28.flac,hard_negative,Buzzer,11.56782877145139
+chunk_022.flac,22,144.8759154977688,154.8709154977696,data/raw/fsd50k/FSD50K.dev_audio/423652.wav,hard_negative,Ringtone,9.802490754463992
+chunk_022.flac,22,189.8176762693729,199.65267626937384,data/raw/audioset/audio/bal_train/8Q4BOBvz4hI.flac,hard_negative,Music,6.151453246235651
+chunk_022.flac,22,229.85898310354605,239.85398310354685,data/raw/audioset/audio/bal_train/QhcCWOVWino.flac,hard_negative,Music,-1.928155567670747
+chunk_022.flac,22,290.95752114540846,291.8025211454078,data/raw/fsd50k/FSD50K.dev_audio/234564.wav,hard_negative,Ringtone,-1.7499306053433834
+chunk_022.flac,22,333.43460156368747,342.92960156368827,data/raw/fsd50k/FSD50K.dev_audio/62878.wav,hard_negative,Motor_vehicle_(road),13.777784594445066
+chunk_022.flac,22,377.89387934309343,387.77887934309365,data/raw/audioset/audio/bal_train/g8wdhSb01RY.flac,hard_negative,Alarm,7.850684758632751
+chunk_022.flac,22,449.1503053670003,459.1853053670002,data/raw/audioset/audio/bal_train/oz9ENig8OPU.flac,hard_negative,Music,2.0196163198703276
+chunk_022.flac,22,518.0446226742715,528.0396226742723,data/raw/audioset/audio/bal_train/clJZQsQzGCA.flac,hard_negative,Church bell,6.179590296709007
+chunk_022.flac,22,573.0088129308369,581.3238129308374,data/raw/audioset/audio/bal_train/-FEPOSP7ay0.flac,hard_negative,Bell,9.833511601303952
+chunk_023.flac,23,33.07157381993602,43.1865738199358,data/raw/audioset/audio/bal_train/C9qQ-2zeX0E.flac,knock,Knock,13.877485684994129
+chunk_023.flac,23,79.33864311994148,89.66364311994221,data/raw/audioset/audio/bal_train/ilynOETO0OA.flac,hard_negative,Ding,4.482698272019197
+chunk_023.flac,23,131.80441762708506,133.74941762708477,data/raw/fsd50k/FSD50K.dev_audio/395282.wav,knock,Knock,4.645424316327842
+chunk_023.flac,23,196.0988046052571,206.0938046052579,data/raw/audioset/audio/bal_train/77DHZFJZnK4.flac,hard_negative,Reversing beeps,3.967262574122821
+chunk_023.flac,23,245.82333428231868,255.67833428231825,data/raw/fsd50k/FSD50K.dev_audio/201591.wav,hard_negative,Typewriter,4.487977732481011
+chunk_023.flac,23,321.0723272628002,331.067327262801,data/raw/audioset/audio/bal_train/EuqI6x0mf6Q.flac,hard_negative,Jingle,7.3827448263354825
+chunk_023.flac,23,361.90750797823057,371.90250797823137,data/raw/audioset/audio/bal_train/0vjJHHSeCqM.flac,hard_negative,Telephone bell ringing,3.96253309398851
+chunk_023.flac,23,432.0937988931255,442.0887988931263,data/raw/audioset/audio/bal_train/aZ0_py3k6AM.flac,hard_negative,Smoke detector,13.152429551110274
+chunk_023.flac,23,493.83642384151244,503.83142384151324,data/raw/audioset/audio/bal_train/aURLQXt_6fE.flac,hard_negative,Orchestra,11.980165999125285
+chunk_023.flac,23,571.3623540995359,581.577354099536,data/raw/audioset/audio/bal_train/aJI_a-SdrhE.flac,hard_negative,Jingle bell,9.243212668277991
+chunk_024.flac,24,31.22007000523081,32.9050700052303,data/raw/audioset/audio/bal_train/LPvP5Cu4FwY.flac,hard_negative,Alarm,0.2770715684046561
+chunk_024.flac,24,85.18130916455812,94.18630916455731,data/raw/audioset/audio/bal_train/IEafMECPYqY.flac,hard_negative,Gong,4.4643849656608925
+chunk_024.flac,24,154.50789600878488,164.50289600878568,data/raw/audioset/audio/bal_train/J9hPHw_EKBU.flac,hard_negative,Siren,6.8280640328373305
+chunk_024.flac,24,222.75320497789107,232.8882049778913,data/raw/audioset/audio/bal_train/KDXBLO8Cb7I.flac,hard_negative,Telephone dialing,1.3507653136907072
+chunk_024.flac,24,298.8359153720303,306.0409153720302,data/raw/audioset/audio/bal_train/weEe4V0Ot2Y.flac,hard_negative,Beep,0.5212891024940247
+chunk_024.flac,24,354.5790199769108,363.67401997691013,data/raw/audioset/audio/bal_train/arA35pnmAnE.flac,hard_negative,Ringtone,4.987610641572374
+chunk_024.flac,24,401.0164700751684,410.6214700751698,data/raw/audioset/audio/bal_train/FHU4R4mbyEE.flac,hard_negative,Alarm clock,14.619678100700781
+chunk_024.flac,24,453.6201408591314,454.6851408591301,data/raw/audioset/audio/bal_train/1rIGVjzpPmU.flac,hard_negative,Ringtone,5.455423954395091
+chunk_024.flac,24,525.5361082455838,535.5311082455846,data/raw/audioset/audio/bal_train/p-M4cpLUoDw.flac,hard_negative,Church bell,14.042700023100764
+chunk_025.flac,25,4.715923282166841,14.710923282167641,data/raw/audioset/audio/bal_train/nmnGSjIZocU.flac,hard_negative,Dial tone,0.8125944092263517
+chunk_025.flac,25,56.71386763820192,57.50886763820017,data/raw/fsd50k/FSD50K.dev_audio/66585.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,0.032571632008817186
+chunk_025.flac,25,102.95191885150234,112.96691885150176,data/raw/audioset/audio/bal_train/swvFoTHcPE4.flac,hard_negative,Cowbell,8.834709176841464
+chunk_025.flac,25,160.71529904702766,170.71029904702846,data/raw/audioset/audio/bal_train/YN_eWjobUjQ.flac,hard_negative,Change ringing (campanology),2.8005456904252366
+chunk_025.flac,25,220.15935240910767,230.15435240910847,data/raw/audioset/audio/bal_train/JHIfkGns06o.flac,hard_negative,Church bell,14.809739135433155
+chunk_025.flac,25,297.94890313050746,299.70390313050666,data/raw/audioset/audio/bal_train/F_o0fdkC3cE.flac,hard_negative,Marimba,12.204274105125107
+chunk_025.flac,25,339.3638657520696,349.3588657520704,data/raw/audioset/audio/bal_train/bPO_7uZfNng.flac,hard_negative,Jingle bell,6.36095850380573
+chunk_025.flac,25,404.05399697921166,413.5789969792113,data/raw/audioset/audio/bal_train/WJcaxEPB3lI.flac,hard_negative,Change ringing (campanology),9.89749247493996
+chunk_025.flac,25,458.0131989006786,468.0581989006787,data/raw/fsd50k/FSD50K.dev_audio/235459.wav,hard_negative,Gong,6.402045947084412
+chunk_025.flac,25,500.04397276493,510.0389727649308,data/raw/audioset/audio/bal_train/i4nAcLHecSM.flac,hard_negative,Beep,7.698145068065086
+chunk_025.flac,25,546.7768597620889,556.4218597620893,data/raw/audioset/audio/bal_train/XiGv27-9itM.flac,hard_negative,Ping,2.893781226244011
+chunk_026.flac,26,1.9463559436317155,11.941355943632516,data/raw/audioset/audio/bal_train/34fXnEXB6V0.flac,hard_negative,Jingle bell,3.280480459832953
+chunk_026.flac,26,68.60181083379393,78.59681083379473,data/raw/audioset/audio/bal_train/_G3lYKAITu8.flac,hard_negative,Bell,9.912466665610207
+chunk_026.flac,26,134.23486145437164,144.3398614543712,data/raw/fsd50k/FSD50K.dev_audio/34952.wav,hard_negative,Motor_vehicle_(road),11.752917404282524
+chunk_026.flac,26,187.21317435431956,197.20817435432036,data/raw/audioset/audio/bal_train/tfZ9DhoR7dA.flac,hard_negative,Vibraphone,11.089130226393904
+chunk_026.flac,26,242.71990799143896,250.5049079914388,data/raw/audioset/audio/bal_train/crUcuDJKePU.flac,hard_negative,Ringtone,7.848091875417245
+chunk_026.flac,26,312.36008234013025,322.35508234013105,data/raw/audioset/audio/bal_train/hki3nWzfRnY.flac,hard_negative,Music,10.033536354328989
+chunk_026.flac,26,379.33944020512536,389.27444020512667,data/raw/audioset/audio/bal_train/ldPcujHM1RQ.flac,hard_negative,Ambulance (siren),2.765890781523961
+chunk_026.flac,26,448.799134279805,458.7941342798058,data/raw/audioset/audio/bal_train/jvjpMV0sxzc.flac,hard_negative,Wind chime,10.530131631398046
+chunk_026.flac,26,502.70541428304205,512.6804142830424,data/raw/audioset/audio/bal_train/ry-udTprO4o.flac,hard_negative,Alarm clock,9.488541572733281
+chunk_026.flac,26,547.4596256705681,557.4546256705689,data/raw/fsd50k/FSD50K.dev_audio/235459.wav,hard_negative,Gong,10.82791740750476
+chunk_027.flac,27,17.8615433003215,26.91654330032179,data/raw/audioset/audio/bal_train/u4VxZR2PSKs.flac,hard_negative,Music,1.6977030819607992
+chunk_027.flac,27,60.86459163578911,70.85959163578991,data/raw/audioset/audio/bal_train/cYdq2fjRhcg.flac,hard_negative,Cowbell,4.13237426594899
+chunk_027.flac,27,136.06980955372273,145.19480955372273,data/raw/audioset/audio/bal_train/xgrpB1GSOeQ.flac,hard_negative,Speech,-1.031685513627246
+chunk_027.flac,27,214.69816883885142,224.41316883885156,data/raw/audioset/audio/bal_train/qvOdAaqot4Q.flac,hard_negative,Car alarm,13.920284093690965
+chunk_027.flac,27,263.88593141837555,273.910931418377,data/raw/audioset/audio/bal_train/XkmjuGkVPfk.flac,hard_negative,Wind chime,10.780169591917058
+chunk_027.flac,27,308.8914542209568,318.8864542209558,data/raw/audioset/audio/bal_train/SQQgQ8wVfF0.flac,hard_negative,Fire alarm,10.687797505381953
+chunk_027.flac,27,387.33786869854157,397.0628686985401,data/raw/audioset/audio/bal_train/ASfZSrB3ttk.flac,hard_negative,Bouncing,13.147288093220526
+chunk_027.flac,27,451.495657806925,461.3806578069234,data/raw/audioset/audio/bal_train/g8wdhSb01RY.flac,hard_negative,Alarm,1.0155173051054565
+chunk_027.flac,27,509.15350789791046,519.1085078979122,data/raw/audioset/audio/bal_train/W2wh7xz-3FM.flac,hard_negative,Alarm clock,7.849618602796703
+chunk_027.flac,27,572.0468204041645,577.3118204041639,data/raw/audioset/audio/bal_train/DITadeFq088.flac,hard_negative,Alarm,14.991579396256085
+chunk_028.flac,28,43.41081410505285,53.42581410505227,data/raw/audioset/audio/bal_train/mcA_nVdrI0A.flac,hard_negative,Car alarm,12.920620950835286
+chunk_028.flac,28,110.63552968898148,112.52052968898352,data/raw/fsd50k/FSD50K.dev_audio/160689.wav,hard_negative,Church_bell,1.3135730640280245
+chunk_028.flac,28,179.86857793588933,180.88357793588875,data/raw/fsd50k/FSD50K.dev_audio/234566.wav,hard_negative,Ringtone,1.2709939474874048
+chunk_028.flac,28,230.323317864415,240.31831786441398,data/raw/audioset/audio/bal_train/VB7wFpHHmF8.flac,hard_negative,Wind chime,6.136488293189968
+chunk_028.flac,28,294.04789591588997,304.0228959158885,data/raw/audioset/audio/bal_train/SkhNjq1bU44.flac,hard_negative,Clock,10.88413022818243
+chunk_028.flac,28,356.40512277895687,360.870122778957,data/raw/fsd50k/FSD50K.dev_audio/110409.wav,hard_negative,Church_bell,9.102906716222437
+chunk_028.flac,28,428.1571459311526,438.292145931151,data/raw/audioset/audio/bal_train/-4RWqM0UCCY.flac,hard_negative,Ambulance (siren),9.998367286090645
+chunk_028.flac,28,504.8756142072234,514.8706142072224,data/raw/audioset/audio/bal_train/Lyu7R0tfZas.flac,hard_negative,Telephone dialing,2.011841420880806
+chunk_028.flac,28,579.7677860124131,589.7627860124121,data/raw/fsd50k/FSD50K.dev_audio/171249.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,-0.6719128218934745
+chunk_029.flac,29,32.81851961136272,42.84351961136417,data/raw/audioset/audio/bal_train/aURLQXt_6fE.flac,hard_negative,Orchestra,13.253356176144708
+chunk_029.flac,29,109.08425733822878,118.77925733822849,data/raw/audioset/audio/bal_train/2W6YgQeEr8U.flac,hard_negative,Ding,5.705076614950568
+chunk_029.flac,29,182.92819982108995,193.10319982108922,data/raw/fsd50k/FSD50K.dev_audio/142903.wav,hard_negative,Telephone,13.134900585447618
+chunk_029.flac,29,233.57109884764577,242.48609884764664,data/raw/fsd50k/FSD50K.dev_audio/70294.wav,hard_negative,Tambourine,13.111441676872541
+chunk_029.flac,29,305.763451638526,315.3984516385244,data/raw/audioset/audio/bal_train/YtYjdkTK5oY.flac,hard_negative,Music,7.976224738208057
+chunk_029.flac,29,379.14825991309044,389.1432599130894,data/raw/audioset/audio/bal_train/pvxx3aokwCU.flac,hard_negative,Music,12.402704052342338
+chunk_029.flac,29,446.37744084927544,455.68244084927574,data/raw/audioset/audio/bal_train/0jsCjvHoCtM.flac,hard_negative,Telephone bell ringing,10.32438759227497
+chunk_029.flac,29,499.67659480861766,509.5815948086165,data/raw/audioset/audio/bal_train/0eAbf3x4foY.flac,hard_negative,Ding,1.2322580769429154
+chunk_029.flac,29,549.1288256868102,559.3038256868094,data/raw/fsd50k/FSD50K.dev_audio/142903.wav,hard_negative,Telephone,10.411716756727964
+chunk_030.flac,30,6.789802236129617,16.684802236130054,data/raw/fsd50k/FSD50K.dev_audio/201589.wav,hard_negative,Typewriter,14.544980562429348
+chunk_030.flac,30,66.12159224797142,76.13659224797084,data/raw/audioset/audio/bal_train/FGdecHU2ms8.flac,hard_negative,Change ringing (campanology),8.750665818015126
+chunk_030.flac,30,142.49915768489882,152.18415768490013,data/raw/audioset/audio/bal_train/zrb76mJOZQQ.flac,hard_negative,Bell,2.0109143387404327
+chunk_030.flac,30,190.08717578220967,190.93217578221083,data/raw/fsd50k/FSD50K.dev_audio/68657.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,13.235499315717895
+chunk_030.flac,30,269.12818784919,278.4631878491891,data/raw/audioset/audio/bal_train/XefOyd1nRUU.flac,hard_negative,Car alarm,2.054297087806466
+chunk_030.flac,30,314.9886458412402,324.9836458412392,data/raw/audioset/audio/bal_train/8StkM09rkCw.flac,hard_negative,Music,13.604359073036447
+chunk_030.flac,30,375.2145758224942,384.53957582249495,data/raw/audioset/audio/bal_train/WWYNTS4vBbc.flac,hard_negative,Busy signal,4.451933893099186
+chunk_030.flac,30,431.8942724603112,441.88927246031017,data/raw/audioset/audio/bal_train/7mDuM87ihdc.flac,hard_negative,Ding,6.02767783898145
+chunk_030.flac,30,496.74038232832027,506.7053823283204,data/raw/audioset/audio/bal_train/oz9ENig8OPU.flac,hard_negative,Music,12.2318285565673
+chunk_030.flac,30,572.1319570192718,582.1269570192708,data/raw/audioset/audio/bal_train/vsDriIwNAmU.flac,hard_negative,Bell,8.139529824112321
+chunk_031.flac,31,35.50691378787451,41.02191378787393,data/raw/fsd50k/FSD50K.dev_audio/350642.wav,hard_negative,Subway_and_metro_and_underground,3.4428865885805946
+chunk_031.flac,31,82.26235480872128,92.25735480872027,data/raw/audioset/audio/bal_train/0dkcl7MGFyA.flac,hard_negative,Bicycle bell,9.913623704620285
+chunk_031.flac,31,128.8394828974051,138.8344828974041,data/raw/audioset/audio/bal_train/LPQJY7u0-q4.flac,hard_negative,Speech,-0.6796565038832352
+chunk_031.flac,31,178.489326283001,187.91432628300026,data/raw/audioset/audio/bal_train/HZiZYd9DE9Q.flac,hard_negative,Speech,11.636796978987165
+chunk_031.flac,31,249.93415879739769,259.92915879739667,data/raw/audioset/audio/bal_train/9HMDV1vwvsA.flac,hard_negative,Music,0.40015347412493707
+chunk_031.flac,31,298.05060153959494,308.24560153959465,data/raw/audioset/audio/bal_train/nmnGSjIZocU.flac,hard_negative,Dial tone,4.732228535210424
+chunk_031.flac,31,338.44395280764,348.15895280764016,data/raw/audioset/audio/bal_train/3rWuqvyN4os.flac,hard_negative,Smoke detector,1.173480575424481
+chunk_031.flac,31,411.08643367841796,421.08143367841694,data/raw/audioset/audio/bal_train/ktY0KVOJAU8.flac,hard_negative,Gong,11.933788888962468
+chunk_031.flac,31,473.2091469315201,482.77414693151877,data/raw/audioset/audio/bal_train/jId8lbfr-kg.flac,hard_negative,Speech,8.053738529166509
+chunk_031.flac,31,535.7511566108442,545.8761566108442,data/raw/audioset/audio/bal_train/7WozCTYbIZs.flac,hard_negative,Jingle bell,10.55032325835692
+chunk_031.flac,31,579.3712744937293,588.4562744937284,data/raw/audioset/audio/bal_train/66IWgU9AAis.flac,hard_negative,Ding,7.619618812761157
+chunk_032.flac,32,40.94067459935468,50.30567459935264,data/raw/audioset/audio/bal_train/MD5-NpSFLas.flac,hard_negative,Speech,0.8482775519507415
+chunk_032.flac,32,92.72625703254744,102.72125703254642,data/raw/audioset/audio/bal_train/iO5-VJGf7wI.flac,hard_negative,Crowd,9.632739485682247
+chunk_032.flac,32,133.90851538119387,144.18351538119532,data/raw/audioset/audio/bal_train/wqoOX8K8DEU.flac,hard_negative,Siren,3.229006964330927
+chunk_032.flac,32,177.31056034209905,187.30556034209803,data/raw/audioset/audio/bal_train/JFbS_nVA-KI.flac,hard_negative,Jingle bell,0.6792717307562883
+chunk_032.flac,32,224.07701286193696,234.07201286193595,data/raw/audioset/audio/bal_train/Do9Dffb6vHA.flac,hard_negative,Siren,3.511486940872717
+chunk_032.flac,32,285.0771565601608,295.0721565601598,data/raw/audioset/audio/bal_train/inua1iZ3BxY.flac,hard_negative,Change ringing (campanology),5.720677999144121
+chunk_032.flac,32,340.3686368508861,350.2536368508845,data/raw/audioset/audio/bal_train/p6qP4VjBT6Y.flac,hard_negative,Emergency vehicle,3.636132719475861
+chunk_032.flac,32,381.3977527865136,391.3927527865126,data/raw/audioset/audio/bal_train/JFbS_nVA-KI.flac,hard_negative,Jingle bell,0.3764338925922912
+chunk_032.flac,32,443.6865005509171,453.4615005509186,data/raw/audioset/audio/bal_train/hqCL8MieXp8.flac,hard_negative,Buzzer,14.911951355592187
+chunk_032.flac,32,498.0032269630101,507.1282269630101,data/raw/audioset/audio/bal_train/Z-4hWL2ceJQ.flac,hard_negative,Tubular bells,9.728288128011675
+chunk_032.flac,32,552.0454968311642,562.0404968311632,data/raw/audioset/audio/bal_train/jH7BDWsU4zI.flac,hard_negative,Laughter,-0.6290467477820663
+chunk_033.flac,33,3.4921822140095173,12.437182214009226,data/raw/audioset/audio/bal_train/-Ypg2o4TqXM.flac,knock,Knock,9.159166452374235
+chunk_033.flac,33,46.82840475307603,56.82340475307501,data/raw/audioset/audio/bal_train/E6cHQmSGeqM.flac,hard_negative,Jingle bell,13.062757901598173
+chunk_033.flac,33,122.94089837249703,132.935898372496,data/raw/audioset/audio/bal_train/GyygYycarL0.flac,hard_negative,Fire alarm,12.147940875386583
+chunk_033.flac,33,169.04270523429295,179.03770523429193,data/raw/audioset/audio/bal_train/OIIZ1XQVa2Q.flac,hard_negative,Music,8.997880689119953
+chunk_033.flac,33,217.54059183104619,223.67559183104458,data/raw/audioset/audio/bal_train/hCunjIRdSTE.flac,hard_negative,Tubular bells,-0.8873763861674653
+chunk_033.flac,33,283.4770018663221,293.13200186632093,data/raw/audioset/audio/bal_train/r6UrMCaZ34A.flac,hard_negative,Beep,6.730436678380837
+chunk_033.flac,33,342.5535749143237,351.9385749143221,data/raw/audioset/audio/bal_train/s4nhamYDOwY.flac,hard_negative,Alarm clock,0.5038284534614932
+chunk_033.flac,33,404.25696828766377,414.25196828766275,data/raw/audioset/audio/bal_train/385OLsVRaAU.flac,hard_negative,Car alarm,9.342473433019892
+chunk_033.flac,33,468.13627022413493,478.1312702241339,data/raw/audioset/audio/bal_train/O5v_nm-Q3Hw.flac,hard_negative,Gong,11.13125607271988
+chunk_033.flac,33,519.730126261049,529.7451262610484,data/raw/audioset/audio/bal_train/5UDUNqwWuNs.flac,hard_negative,Alarm clock,7.134339650271295
+chunk_033.flac,33,571.4847144047781,581.479714404777,data/raw/audioset/audio/bal_train/Uy9EgFy6NBg.flac,hard_negative,Gong,5.359677296807046
+chunk_034.flac,34,33.8352055738942,43.83020557389318,data/raw/audioset/audio/bal_train/1UPlYnBFrI0.flac,hard_negative,Marimba,8.554538611473806
+chunk_034.flac,34,102.09009391148356,111.50509391148444,data/raw/audioset/audio/bal_train/cZrdRxbpezE.flac,hard_negative,Cattle,-0.7632528229126854
+chunk_034.flac,34,175.8845166989995,185.8795166989985,data/raw/audioset/audio/bal_train/49bFuWG2Qxw.flac,hard_negative,Cowbell,3.7024284599876376
+chunk_034.flac,34,216.0807069928851,222.2757069928848,data/raw/esc50/ESC-50-master/audio/4-189332-A-37.wav,hard_negative,clock_alarm,11.847504174743612
+chunk_034.flac,34,256.1714176381174,266.06641763811785,data/raw/audioset/audio/bal_train/0jsCjvHoCtM.flac,hard_negative,Telephone bell ringing,5.923965664607565
+chunk_034.flac,34,333.424194780604,343.01919478060154,data/raw/audioset/audio/bal_train/RZIVGgQzUJU.flac,hard_negative,Ambulance (siren),13.895294078875766
+chunk_034.flac,34,390.7348600203841,400.3298600203816,data/raw/audioset/audio/bal_train/02rLonMSO9k.flac,hard_negative,Smoke detector,0.8185612407490201
+chunk_034.flac,34,437.64869039367477,439.27369039367477,data/raw/fsd50k/FSD50K.dev_audio/386782.wav,hard_negative,Ringtone,0.2052725569681053
+chunk_034.flac,34,482.559035136037,492.65403513603815,data/raw/audioset/audio/bal_train/fnUAeKbm14o.flac,hard_negative,Music,8.798638899179627
+chunk_034.flac,34,562.5070559092092,572.5020559092081,data/raw/fsd50k/FSD50K.dev_audio/405029.wav,hard_negative,Church_bell,0.8062778115609199
+chunk_035.flac,35,26.809951280607493,36.804951280606474,data/raw/audioset/audio/bal_train/3yPDfDpK54o.flac,hard_negative,Steelpan,14.670663792736537
+chunk_035.flac,35,79.79267361646271,90.00767361646285,data/raw/audioset/audio/bal_train/pZebkKZrRXc.flac,hard_negative,Church bell,1.540841652675705
+chunk_035.flac,35,134.36973336972005,144.36473336971903,data/raw/audioset/audio/bal_train/AFY3Mn_j0e8.flac,hard_negative,Car alarm,5.310490355944642
+chunk_035.flac,35,194.6718471607819,204.6668471607809,data/raw/audioset/audio/bal_train/61ZirC2IlLg.flac,hard_negative,Ambulance (siren),8.426131955733133
+chunk_035.flac,35,252.25755477428174,262.2525547742807,data/raw/audioset/audio/bal_train/Axov9pRGK7s.flac,hard_negative,Emergency vehicle,11.067309017727545
+chunk_035.flac,35,302.11951843041606,309.0845184304162,data/raw/audioset/audio/bal_train/bcUe0dvaCMs.flac,hard_negative,Alarm clock,13.101506582623722
+chunk_035.flac,35,364.9014188874935,374.3464188874932,data/raw/audioset/audio/bal_train/8G3BkCpyYLA.flac,hard_negative,Reversing beeps,-0.7519286230545958
+chunk_035.flac,35,438.61249365862386,442.85749365862284,data/raw/fsd50k/FSD50K.dev_audio/110402.wav,hard_negative,Church_bell,10.966597617372953
+chunk_035.flac,35,502.60987383625616,503.52487383625703,data/raw/fsd50k/FSD50K.dev_audio/352666.wav,hard_negative,Ringtone,6.609749695737236
+chunk_035.flac,35,557.4187750604215,567.6137750604212,data/raw/audioset/audio/bal_train/fN2-YyThNEg.flac,hard_negative,Alarm clock,-1.5694243187348347
+chunk_036.flac,36,35.99147356959293,45.98647356959191,data/raw/audioset/audio/bal_train/p_gPhvqCLyw.flac,hard_negative,Jingle,7.518690151961014
+chunk_036.flac,36,100.77002308420197,110.76502308420095,data/raw/fsd50k/FSD50K.dev_audio/344224.wav,hard_negative,Hiss,7.681460483648715
+chunk_036.flac,36,171.646078550144,181.641078550143,data/raw/audioset/audio/bal_train/PI-cS-vqaT0.flac,hard_negative,Music,8.985551702218173
+chunk_036.flac,36,222.4440591102575,232.4390591102565,data/raw/audioset/audio/bal_train/PCsQ3zgL3CU.flac,hard_negative,Alarm,7.245351586505864
+chunk_036.flac,36,280.0119957593197,289.79699575931954,data/raw/audioset/audio/bal_train/6dhpe65QOcc.flac,hard_negative,Ambulance (siren),7.489894320783195
+chunk_036.flac,36,341.20529409283336,351.20029409283234,data/raw/audioset/audio/bal_train/WKDgLWhb0ro.flac,hard_negative,Siren,14.142266056473176
+chunk_036.flac,36,409.76291463584494,419.7579146358439,data/raw/audioset/audio/bal_train/A5HWgcz4RaA.flac,hard_negative,Jingle bell,13.685499645571198
+chunk_036.flac,36,461.0430744058358,466.8680744058365,data/raw/audioset/audio/bal_train/a-0aq-U69tk.flac,hard_negative,Ringtone,14.572069324478903
+chunk_036.flac,36,501.4953835935303,511.7203835935288,data/raw/audioset/audio/bal_train/TgZF6KBiBcQ.flac,hard_negative,Change ringing (campanology),3.661191185319841
+chunk_036.flac,36,566.7813919519103,576.9663919519116,data/raw/audioset/audio/bal_train/UjeIO8iXcYI.flac,hard_negative,Tubular bells,7.192892631416971
+chunk_037.flac,37,30.77753467279763,40.96253467279894,data/raw/audioset/audio/bal_train/81-uERZml1w.flac,hard_negative,Fire engine,-0.36196013283944906
+chunk_037.flac,37,89.5091214775639,99.76412147756491,data/raw/audioset/audio/bal_train/qNaBj5cNMng.flac,hard_negative,Music,-0.46901222182268487
+chunk_037.flac,37,141.1675316420842,145.17253164208523,data/raw/esc50/ESC-50-master/audio/4-67358-A-42.wav,hard_negative,siren,4.108968453607431
+chunk_037.flac,37,202.17322084429543,204.2582208442982,data/raw/audioset/audio/bal_train/Iqloknh8ueA.flac,knock,Knock,10.329524532503218
+chunk_037.flac,37,281.36426462019153,291.29926462019284,data/raw/audioset/audio/bal_train/yclPGOGDGFU.flac,hard_negative,Smoke detector,2.4898478848518737
+chunk_037.flac,37,327.06214454769724,336.65714454769477,data/raw/audioset/audio/bal_train/RZIVGgQzUJU.flac,hard_negative,Ambulance (siren),-0.7110947912430503
+chunk_037.flac,37,379.7610356091718,389.40603560917225,data/raw/audioset/audio/bal_train/XiGv27-9itM.flac,hard_negative,Ping,9.722928825529213
+chunk_037.flac,37,458.9779493784263,468.8729493784267,data/raw/fsd50k/FSD50K.dev_audio/188878.wav,knock,Knock,5.04037755786669
+chunk_037.flac,37,535.4309877013184,545.4259877013174,data/raw/audioset/audio/bal_train/5tRNPTLRZqI.flac,hard_negative,Music,3.181018657225243
+chunk_037.flac,37,582.8817969056072,592.8767969056062,data/raw/audioset/audio/bal_train/RF6Wn4iX6v8.flac,hard_negative,Jingle bell,5.164091760173248
+chunk_038.flac,38,61.94358444108366,71.93858444108264,data/raw/audioset/audio/bal_train/Npbs_4DZgEQ.flac,hard_negative,Bell,1.1686838190728843
+chunk_038.flac,38,139.18254572526348,149.17754572526246,data/raw/audioset/audio/bal_train/JHIfkGns06o.flac,hard_negative,Church bell,7.775225194192659
+chunk_038.flac,38,190.32919920775385,197.47419920775428,data/raw/fsd50k/FSD50K.dev_audio/367006.wav,hard_negative,Mallet_percussion,7.128124531311929
+chunk_038.flac,38,263.8290371132316,272.8140371132322,data/raw/audioset/audio/bal_train/HPcTJHWjOq8.flac,hard_negative,Bicycle bell,3.494333887900952
+chunk_038.flac,38,309.0970408141184,317.2520408141172,data/raw/audioset/audio/bal_train/0ng703aLhXs.flac,hard_negative,Alarm,7.085058694082546
+chunk_038.flac,38,376.0103199082696,385.96531990827134,data/raw/audioset/audio/bal_train/ThYnNuVDTTk.flac,hard_negative,Smoke detector,7.782879207892854
+chunk_038.flac,38,435.0351967722163,445.94019677221877,data/raw/audioset/audio/bal_train/ilynOETO0OA.flac,hard_negative,Ding,6.3446036470313345
+chunk_038.flac,38,503.5461919812078,507.8411919812097,data/raw/fsd50k/FSD50K.dev_audio/166356.wav,hard_negative,Alarm,1.8336794531664196
+chunk_038.flac,38,581.8301289439005,591.9551289439005,data/raw/audioset/audio/bal_train/UQD2Tbcr4QA.flac,hard_negative,Music,14.238416866310349
+chunk_039.flac,39,35.04144692056798,45.03644692056696,data/raw/audioset/audio/bal_train/FwxKNoQ0kbE.flac,hard_negative,Music,12.296166944782897
+chunk_039.flac,39,102.56736782427106,112.56236782427004,data/raw/audioset/audio/bal_train/3cbVjljyglU.flac,hard_negative,Ringtone,2.8184805477512267
+chunk_039.flac,39,142.9699698022232,152.96496980222219,data/raw/audioset/audio/bal_train/m8qlGtuazZM.flac,hard_negative,Cowbell,1.9262978313755337
+chunk_039.flac,39,189.63755663361007,198.64255663360746,data/raw/audioset/audio/bal_train/Bc62sOnGG3Q.flac,knock,Knock,8.59827484445332
+chunk_039.flac,39,251.2738471536104,258.72884715361215,data/raw/fsd50k/FSD50K.dev_audio/235465.wav,hard_negative,Bell,11.27181920781411
+chunk_039.flac,39,298.36037962113915,307.98537962113915,data/raw/audioset/audio/bal_train/qwmcAKJ_Cew.flac,hard_negative,Car alarm,10.115952210571452
+chunk_039.flac,39,377.4342052142201,382.43920521422115,data/raw/audioset/audio/bal_train/01k1v-NgjWs.flac,hard_negative,Ding,8.456242231907396
+chunk_039.flac,39,439.3326348607152,449.487634860714,data/raw/audioset/audio/bal_train/bBxTn25o-LQ.flac,hard_negative,Music,1.7136820511245343
+chunk_039.flac,39,485.9552587356884,495.9502587356874,data/raw/audioset/audio/bal_train/3FLt0ldJWAc.flac,hard_negative,Jingle bell,14.191727120430734
+chunk_039.flac,39,557.2722084977795,567.297208497781,data/raw/audioset/audio/bal_train/FN_aI9tqe1s.flac,hard_negative,Wind chime,11.253407786520663
+chunk_040.flac,40,2.971608081708837,12.966608081707818,data/raw/audioset/audio/bal_train/E_GwHraQ-L4.flac,hard_negative,Emergency vehicle,7.946742851101488
+chunk_040.flac,40,76.65538204200129,86.79038204199969,data/raw/audioset/audio/bal_train/6lhRhz7Ki_0.flac,hard_negative,Wind chime,14.081426486727025
+chunk_040.flac,40,151.82115613082715,161.81615613082613,data/raw/audioset/audio/bal_train/nEgaxoH97kI.flac,hard_negative,Music,-0.4662621173791037
+chunk_040.flac,40,219.37348245008616,229.3984824500876,data/raw/audioset/audio/bal_train/CHBhh3ASk5Q.flac,hard_negative,Emergency vehicle,7.714123671632901
+chunk_040.flac,40,277.9860414154282,279.0510414154305,data/raw/audioset/audio/bal_train/1rIGVjzpPmU.flac,hard_negative,Ringtone,2.5434045024745693
+chunk_040.flac,40,350.8128698112632,360.39786981126235,data/raw/fsd50k/FSD50K.dev_audio/234268.wav,hard_negative,Tick-tock,8.932012776990812
+chunk_040.flac,40,420.3686034020575,430.10360340205807,data/raw/audioset/audio/bal_train/qvOdAaqot4Q.flac,hard_negative,Car alarm,4.465883119353224
+chunk_040.flac,40,491.65735457519986,492.5123545751994,data/raw/audioset/audio/bal_train/qfx6yf8pux4.flac,hard_negative,Ding,2.1714869012141165
+chunk_040.flac,40,568.5106812699814,578.4456812699791,data/raw/audioset/audio/bal_train/JBgtz6f5jc8.flac,hard_negative,Beep,-0.021558113368969956
+chunk_041.flac,41,14.6287311584274,16.783731158426235,data/raw/audioset/audio/bal_train/Zq5Mc9aN4rg.flac,hard_negative,Buzzer,7.140414936044342
+chunk_041.flac,41,59.64021770462932,64.50521770463092,data/raw/fsd50k/FSD50K.dev_audio/168588.wav,hard_negative,Ringtone,-1.053110422365351
+chunk_041.flac,41,112.95560333843241,114.29060333843154,data/raw/audioset/audio/bal_train/j2bpPTTUdVw.flac,hard_negative,Beep,13.455409114748782
+chunk_041.flac,41,166.07590235207317,176.25090235207244,data/raw/audioset/audio/bal_train/Npbs_4DZgEQ.flac,hard_negative,Bell,7.037544452851467
+chunk_041.flac,41,244.13318274740595,254.21818274740508,data/raw/audioset/audio/bal_train/OLVYyUZrDdE.flac,hard_negative,Fire engine,12.850631767349254
+chunk_041.flac,41,306.57647840781283,316.5714784078118,data/raw/audioset/audio/bal_train/YVjc-rXxA8E.flac,hard_negative,Telephone,7.128853214218481
+chunk_041.flac,41,358.5476833081848,368.54268330818377,data/raw/audioset/audio/bal_train/7IqsqI5clho.flac,hard_negative,Jingle bell,14.182162060012818
+chunk_041.flac,41,417.1929049583814,427.1879049583804,data/raw/audioset/audio/bal_train/i93peRheUSc.flac,hard_negative,Vibraphone,14.465203892616117
+chunk_041.flac,41,472.20499158144594,480.2999915814471,data/raw/audioset/audio/bal_train/D14QMp6dz0U.flac,hard_negative,Beep,6.186818063950609
+chunk_041.flac,41,526.2252848122116,536.2202848122106,data/raw/audioset/audio/bal_train/Axov9pRGK7s.flac,hard_negative,Emergency vehicle,1.885899390464087
+chunk_041.flac,41,587.6301968600128,597.5751968600125,data/raw/audioset/audio/bal_train/EviorW0wbVo.flac,hard_negative,Smoke detector,5.283163268094574
+chunk_042.flac,42,28.86888368547443,37.91388368547268,data/raw/audioset/audio/bal_train/obGk74Znhbw.flac,hard_negative,Smoke detector,8.722432663717495
+chunk_042.flac,42,92.4684151754409,102.46341517543988,data/raw/audioset/audio/bal_train/i4nAcLHecSM.flac,hard_negative,Beep,-0.7128644489085234
+chunk_042.flac,42,163.0226633960301,172.93766339602735,data/raw/audioset/audio/bal_train/g9C5ZNz7ERE.flac,hard_negative,Dial tone,6.452591025283816
+chunk_042.flac,42,217.3447315922749,227.25973159227215,data/raw/fsd50k/FSD50K.dev_audio/389526.wav,hard_negative,Ringtone,1.7636860258871474
+chunk_042.flac,42,281.46687742674476,285.83187742674636,data/raw/fsd50k/FSD50K.dev_audio/117165.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,0.024603383610555696
+chunk_042.flac,42,342.6893425019225,352.6843425019215,data/raw/audioset/audio/bal_train/Y9ys-Yx5_j0.flac,hard_negative,Ambulance (siren),8.911127890109872
+chunk_042.flac,42,406.4919588403609,413.7269588403615,data/raw/audioset/audio/bal_train/2n13-18I_nM.flac,knock,Knock,6.529401169020646
+chunk_042.flac,42,455.5047571807845,465.3497571807857,data/raw/audioset/audio/bal_train/1WFLYqsLvv0.flac,hard_negative,Smoke detector,9.555358826641733
+chunk_042.flac,42,505.5087860827407,515.5037860827397,data/raw/audioset/audio/bal_train/CrFpUNhb8Eo.flac,hard_negative,Music,1.9767258554281528
+chunk_042.flac,42,562.5136138999806,572.5086138999795,data/raw/audioset/audio/bal_train/VzGHr0aV220.flac,hard_negative,Bell,9.473282158162217
+chunk_043.flac,43,7.329369932260306,17.35436993226176,data/raw/audioset/audio/bal_train/2dg-FzsutXw.flac,hard_negative,Change ringing (campanology),8.572006156383596
+chunk_043.flac,43,82.866240391053,92.86124039105198,data/raw/audioset/audio/bal_train/TTrVQKrZrQg.flac,hard_negative,Jingle bell,3.2643687146265083
+chunk_043.flac,43,129.30646553375118,134.29146553375176,data/raw/esc50/ESC-50-master/audio/4-80761-A-42.wav,hard_negative,siren,13.295539735782338
+chunk_043.flac,43,192.76268313264154,202.02768313264096,data/raw/audioset/audio/bal_train/6gELF9ByMCc.flac,hard_negative,Buzzer,1.1590227688310164
+chunk_043.flac,43,242.51050203750492,245.4955020375055,data/raw/fsd50k/FSD50K.dev_audio/324275.wav,hard_negative,Siren,3.0528067182199576
+chunk_043.flac,43,321.7676474957807,329.7826474957801,data/raw/audioset/audio/bal_train/Q5rKJYBZJKk.flac,hard_negative,Music,13.520615746799534
+chunk_043.flac,43,387.54144586224356,397.4864458622433,data/raw/audioset/audio/bal_train/5UDUNqwWuNs.flac,hard_negative,Alarm clock,1.8138705911954776
+chunk_043.flac,43,454.88731246884345,459.4723124688426,data/raw/esc50/ESC-50-master/audio/4-209536-A-37.wav,hard_negative,clock_alarm,2.238766428463804
+chunk_043.flac,43,497.3212022694497,498.0162022694494,data/raw/audioset/audio/bal_train/lMYK91KmQ6g.flac,hard_negative,Buzzer,10.146484936727052
+chunk_043.flac,43,551.5873932957184,561.5823932957173,data/raw/audioset/audio/bal_train/ammKLbpCiwU.flac,hard_negative,Church bell,5.6530970406564
+chunk_044.flac,44,18.0296184901199,25.774618490118883,data/raw/audioset/audio/bal_train/bEBECtCoLTI.flac,hard_negative,Speech,13.612189024596404
+chunk_044.flac,44,81.02298030401289,82.00798030401347,data/raw/fsd50k/FSD50K.dev_audio/234565.wav,hard_negative,Ringtone,6.978008654784704
+chunk_044.flac,44,125.37905258954561,134.37405258954823,data/raw/fsd50k/FSD50K.dev_audio/389526.wav,hard_negative,Ringtone,4.514347858753985
+chunk_044.flac,44,185.94972794379646,195.58472794379486,data/raw/audioset/audio/bal_train/MV4tgzc9X6s.flac,hard_negative,Cowbell,3.889737290668501
+chunk_044.flac,44,255.54405355132621,259.9790535513275,data/raw/audioset/audio/bal_train/d7OW55QPkOU.flac,hard_negative,Wind chime,12.754307546795944
+chunk_044.flac,44,327.96379346957474,337.6187934695736,data/raw/audioset/audio/bal_train/Ln-XrbuS4ok.flac,hard_negative,Dial tone,-0.7653226093310801
+chunk_044.flac,44,401.7301167555779,409.8551167555779,data/raw/fsd50k/FSD50K.dev_audio/372917.wav,knock,Knock,14.140978027496327
+chunk_044.flac,44,480.5698293035857,490.5648293035847,data/raw/audioset/audio/bal_train/Cwf2_jLSkSE.flac,hard_negative,Tubular bells,13.040412758378144
+chunk_044.flac,44,551.5636505180628,561.5586505180618,data/raw/audioset/audio/bal_train/-Y1qiiugnk8.flac,hard_negative,Ambulance (siren),11.584919634173152
+chunk_045.flac,45,8.140736975619802,18.045736975618638,data/raw/audioset/audio/bal_train/j1ZsdThRfGQ.flac,hard_negative,Marimba,-1.0064526294665
+chunk_045.flac,45,62.15464412392976,71.89964412392874,data/raw/audioset/audio/bal_train/ysNK5RVF3Zw.flac,hard_negative,Ambulance (siren),14.822343978540193
+chunk_045.flac,45,138.63852685694656,148.69352685694685,data/raw/audioset/audio/bal_train/BJiPVGwmnU8.flac,hard_negative,Music,1.8398632198999172
+chunk_045.flac,45,200.55302275029317,210.54802275029215,data/raw/audioset/audio/bal_train/EJA70LFhuKY.flac,hard_negative,Microwave oven,0.09893475316014566
+chunk_045.flac,45,270.5329383331955,280.52793833319447,data/raw/audioset/audio/bal_train/aJI_a-SdrhE.flac,hard_negative,Jingle bell,7.458022564486379
+chunk_045.flac,45,350.0565971388278,360.01159713882953,data/raw/audioset/audio/bal_train/eJM8xH6ny28.flac,hard_negative,Buzzer,9.016839574543374
+chunk_045.flac,45,390.31074612741213,391.7757461274123,data/raw/audioset/audio/bal_train/1WFBllfIMPA.flac,knock,Knock,7.900707266090828
+chunk_045.flac,45,456.54341297454084,466.5384129745398,data/raw/audioset/audio/bal_train/gGyO6Isb6U4.flac,hard_negative,Music,6.2971522945444125
+chunk_045.flac,45,523.8385742086903,525.6435742086906,data/raw/fsd50k/FSD50K.dev_audio/160689.wav,hard_negative,Church_bell,1.0565825604941432
+chunk_045.flac,45,572.6851775618779,582.6301775618776,data/raw/audioset/audio/bal_train/i4t_TcTn9nI.flac,hard_negative,Tubular bells,13.950670446055744
+chunk_046.flac,46,25.384493375626334,35.379493375625316,data/raw/fsd50k/FSD50K.dev_audio/34952.wav,hard_negative,Motor_vehicle_(road),8.643810556021284
+chunk_046.flac,46,102.08815951251745,112.08315951251643,data/raw/audioset/audio/bal_train/bEeVH8K8k4s.flac,hard_negative,Jingle bell,0.13348593507185935
+chunk_046.flac,46,166.15432405619867,175.95932405619897,data/raw/fsd50k/FSD50K.dev_audio/27367.wav,hard_negative,Microwave_oven,-0.02053758061737332
+chunk_046.flac,46,208.02277442769628,212.86777442769744,data/raw/audioset/audio/bal_train/eZvYi9PsAm8.flac,hard_negative,Alarm clock,1.2595802401474612
+chunk_046.flac,46,272.49104358351906,282.47604358351964,data/raw/audioset/audio/bal_train/NGH5Gi_6pIE.flac,hard_negative,Wind chime,0.37430594884891866
+chunk_046.flac,46,324.3623150278472,333.40731502784547,data/raw/audioset/audio/bal_train/9L3EMXLufVg.flac,hard_negative,Music,4.103740081283923
+chunk_046.flac,46,396.02737401704144,403.9423740170387,data/raw/audioset/audio/bal_train/yibeLZXOHiU.flac,hard_negative,Ringtone,3.599265908205936
+chunk_046.flac,46,449.6183524573353,458.5133524573357,data/raw/audioset/audio/bal_train/i8YLqEPooik.flac,hard_negative,Buzzer,9.747795929742246
+chunk_046.flac,46,494.6039881248762,504.5989881248752,data/raw/audioset/audio/bal_train/fFzUndjB_bU.flac,hard_negative,Ambulance (siren),13.304312384024456
+chunk_046.flac,46,557.3764471282884,567.3714471282874,data/raw/audioset/audio/bal_train/CU_l9xDeKsg.flac,hard_negative,Music,4.399430019640946
+chunk_047.flac,47,20.36116649016185,25.35616649016083,data/raw/esc50/ESC-50-master/audio/4-111671-B-42.wav,hard_negative,siren,13.378023238197015
+chunk_047.flac,47,63.87607493397081,73.76107493396921,data/raw/audioset/audio/bal_train/yclPGOGDGFU.flac,hard_negative,Smoke detector,5.682231476678155
+chunk_047.flac,47,127.56704988170532,137.5620498817043,data/raw/fsd50k/FSD50K.dev_audio/34952.wav,hard_negative,Motor_vehicle_(road),10.527818379628597
+chunk_047.flac,47,171.36668291489332,181.3616829148923,data/raw/audioset/audio/bal_train/zrOLxh8GuCU.flac,hard_negative,Smoke detector,1.9570573813748222
+chunk_047.flac,47,240.92747240085373,251.15247240085228,data/raw/audioset/audio/bal_train/YN_eWjobUjQ.flac,hard_negative,Change ringing (campanology),5.796138132302638
+chunk_047.flac,47,295.7995391491677,303.34453914916594,data/raw/audioset/audio/bal_train/aScgOtm4BDM.flac,hard_negative,Dial tone,-0.3378114853006049
+chunk_047.flac,47,336.68475110917643,343.11975110917774,data/raw/audioset/audio/bal_train/qMfUjwlKKH0.flac,hard_negative,Cowbell,12.357087260903787
+chunk_047.flac,47,402.0729124394784,411.57791243947577,data/raw/audioset/audio/bal_train/WlSHKXsyEOU.flac,hard_negative,Fire alarm,-1.981103562147979
+chunk_047.flac,47,469.4350862897045,479.40008628970463,data/raw/audioset/audio/bal_train/eJM8xH6ny28.flac,hard_negative,Buzzer,10.628529570297315
+chunk_047.flac,47,535.8412728526382,545.6762728526373,data/raw/audioset/audio/bal_train/TdMn-iVWc40.flac,hard_negative,Music,0.14270874067673
+chunk_048.flac,48,2.240134456955275,12.235134456954256,data/raw/audioset/audio/bal_train/-_dElQcyJnA.flac,hard_negative,Ambulance (siren),-0.7029768529831193
+chunk_048.flac,48,79.30108662430939,89.02608662430794,data/raw/audioset/audio/bal_train/ASfZSrB3ttk.flac,hard_negative,Bouncing,-1.4244548464022375
+chunk_048.flac,48,145.90260899573695,155.5576089957358,data/raw/audioset/audio/bal_train/Ln-XrbuS4ok.flac,hard_negative,Dial tone,3.417100919312089
+chunk_048.flac,48,224.065299392194,234.06029939219297,data/raw/fsd50k/FSD50K.dev_audio/235459.wav,hard_negative,Gong,10.542227984542134
+chunk_048.flac,48,269.8185661373027,278.8235661373037,data/raw/audioset/audio/bal_train/IEafMECPYqY.flac,hard_negative,Gong,13.475369768162912
+chunk_048.flac,48,336.1148421223079,345.0998421223085,data/raw/audioset/audio/bal_train/HPcTJHWjOq8.flac,hard_negative,Bicycle bell,9.082621367947633
+chunk_048.flac,48,405.0285928381418,415.02359283814076,data/raw/audioset/audio/bal_train/9GKalHsMARA.flac,hard_negative,Fire engine,3.9944405000190972
+chunk_048.flac,48,452.31630345233134,462.33130345233076,data/raw/audioset/audio/bal_train/nL-4SFTB810.flac,hard_negative,Vibraphone,-0.5434482944901626
+chunk_048.flac,48,509.10252637099984,519.0875263710004,data/raw/fsd50k/FSD50K.dev_audio/198496.wav,hard_negative,Thunder,-0.03434525221131368
+chunk_048.flac,48,561.1666039861302,562.2416039861309,data/raw/fsd50k/FSD50K.dev_audio/254678.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,2.82996034505603
+chunk_049.flac,49,31.2535433688754,41.24854336887438,data/raw/audioset/audio/bal_train/YGNBzNCHsd0.flac,hard_negative,Music,-1.486864891818442
+chunk_049.flac,49,72.07297447150631,82.0679744715053,data/raw/audioset/audio/bal_train/3cbVjljyglU.flac,hard_negative,Ringtone,6.860014050987759
+chunk_049.flac,49,136.59693739814247,146.59193739814145,data/raw/audioset/audio/bal_train/RFNRR78dh-8.flac,hard_negative,Musical instrument,6.1810962016519735
+chunk_049.flac,49,211.46574400197278,220.7307440019722,data/raw/audioset/audio/bal_train/6gELF9ByMCc.flac,hard_negative,Buzzer,5.608121758481773
+chunk_049.flac,49,252.14781656664127,262.092816566641,data/raw/audioset/audio/bal_train/jX1_DS7ep5A.flac,hard_negative,Marimba,1.2373388458861259
+chunk_049.flac,49,310.9231709213309,317.878170921329,data/raw/audioset/audio/bal_train/0HqSxnJEXxA.flac,hard_negative,Bicycle bell,-0.16795289380086675
+chunk_049.flac,49,368.50542946270434,370.96042946270245,data/raw/fsd50k/FSD50K.dev_audio/265968.wav,knock,Knock,-1.2558648109502828
+chunk_049.flac,49,422.56767823057453,432.4926782305738,data/raw/audioset/audio/bal_train/t05lg7ASVYg.flac,hard_negative,Alarm clock,1.4671070018479475
+chunk_049.flac,49,475.2923780979545,484.89737809795406,data/raw/audioset/audio/bal_train/eh3tLj91K70.flac,hard_negative,Marimba,4.431740269405958
+chunk_049.flac,49,553.0100732722276,563.0950732722267,data/raw/audioset/audio/bal_train/0vjJHHSeCqM.flac,hard_negative,Telephone bell ringing,10.761654168971955
+chunk_050.flac,50,6.1932292377750855,10.048229237774649,data/raw/fsd50k/FSD50K.dev_audio/110410.wav,hard_negative,Church_bell,0.20193298401617454
+chunk_050.flac,50,74.11652652299017,84.0315265229874,data/raw/audioset/audio/bal_train/swvFoTHcPE4.flac,hard_negative,Cowbell,8.62760935239579
+chunk_050.flac,50,135.5230920031354,145.51809200313437,data/raw/audioset/audio/bal_train/efNuSjIANlc.flac,hard_negative,Ringtone,-1.1499917153179688
+chunk_050.flac,50,189.4211781881968,199.58617818819766,data/raw/audioset/audio/bal_train/D0MtSXYS1kY.flac,hard_negative,Ambulance (siren),13.104457444813823
+chunk_050.flac,50,234.6816719446797,244.67667194467867,data/raw/audioset/audio/bal_train/IMwnzPo49IQ.flac,hard_negative,Buzzer,4.788371798461006
+chunk_050.flac,50,297.1518451343145,297.8968451343171,data/raw/esc50/ESC-50-master/audio/4-188878-A-30.wav,knock,door_wood_knock,9.045404446922074
+chunk_050.flac,50,340.123041103132,345.11804110313096,data/raw/esc50/ESC-50-master/audio/4-150364-A-46.wav,hard_negative,church_bells,14.52601062174174
+chunk_050.flac,50,411.01385740207115,421.00885740207013,data/raw/fsd50k/FSD50K.dev_audio/70289.wav,hard_negative,Alarm,13.111813029614542
+chunk_050.flac,50,475.204255802837,485.199255802836,data/raw/audioset/audio/bal_train/A5HWgcz4RaA.flac,hard_negative,Jingle bell,-0.7679892139597024
+chunk_050.flac,50,546.9173165021166,548.4123165021156,data/raw/esc50/ESC-50-master/audio/4-187284-A-30.wav,knock,door_wood_knock,2.7977251506650616
+chunk_051.flac,51,8.758440491532383,18.753440491531364,data/raw/audioset/audio/bal_train/IYrVF4tHN08.flac,hard_negative,Alarm,2.07716821103224
+chunk_051.flac,51,53.16033671376863,63.15533671376761,data/raw/audioset/audio/bal_train/1A9-sgX7qMg.flac,hard_negative,Ringtone,0.5606068394627974
+chunk_051.flac,51,123.13822938885278,133.03322938885321,data/raw/audioset/audio/bal_train/bKWc8u79cfg.flac,hard_negative,Cattle,11.502689116533247
+chunk_051.flac,51,174.6004392926552,184.37543929265667,data/raw/audioset/audio/bal_train/UhYnPJw1oT8.flac,hard_negative,Smoke detector,2.0062989807327787
+chunk_051.flac,51,223.95902852206927,227.82402852206724,data/raw/audioset/audio/bal_train/5AjGNbvvf6E.flac,hard_negative,Jingle bell,-1.5185052218364825
+chunk_051.flac,51,265.5613271596558,275.58632715965723,data/raw/audioset/audio/bal_train/nB2Lf5TTmBs.flac,hard_negative,Bell,2.768339909748505
+chunk_051.flac,51,305.5877241815433,313.3527241815427,data/raw/audioset/audio/bal_train/TlZINTHudT0.flac,knock,Knock,-1.81867174480305
+chunk_051.flac,51,353.5140849648815,363.50908496488046,data/raw/audioset/audio/bal_train/QNcSk5e-FII.flac,hard_negative,Reversing beeps,2.6055591660523554
+chunk_051.flac,51,402.9566928606073,412.9516928606063,data/raw/audioset/audio/bal_train/oufuexSMM-s.flac,hard_negative,Change ringing (campanology),-0.9488641451439495
+chunk_051.flac,51,477.43509863000145,487.0800986300019,data/raw/audioset/audio/bal_train/XiGv27-9itM.flac,hard_negative,Ping,14.112171478379274
+chunk_051.flac,51,539.9457820713978,549.6507820713996,data/raw/audioset/audio/bal_train/LA5TekLaIPI.flac,hard_negative,Reversing beeps,4.874341243691628
+chunk_052.flac,52,16.039561751229485,26.034561751228466,data/raw/audioset/audio/bal_train/IYrVF4tHN08.flac,hard_negative,Alarm,2.6103271313225616
+chunk_052.flac,52,68.31033280092015,78.30533280091913,data/raw/audioset/audio/bal_train/PI-cS-vqaT0.flac,hard_negative,Music,1.6871914867421602
+chunk_052.flac,52,117.62109101556052,127.14609101556198,data/raw/audioset/audio/bal_train/WJcaxEPB3lI.flac,hard_negative,Change ringing (campanology),9.220603954946867
+chunk_052.flac,52,160.82940840200172,170.28440840200346,data/raw/audioset/audio/bal_train/DX05CfULHGA.flac,hard_negative,Siren,6.498917712678187
+chunk_052.flac,52,203.44315153187563,207.84815153187446,data/raw/fsd50k/FSD50K.dev_audio/110406.wav,hard_negative,Church_bell,3.702872985750578
+chunk_052.flac,52,258.5912648439953,268.55626484399545,data/raw/audioset/audio/bal_train/tRtcB-iJSeU.flac,hard_negative,Marimba,5.792132481936204
+chunk_052.flac,52,306.32134676422356,316.44634676422356,data/raw/audioset/audio/bal_train/YnpGmd_npAw.flac,hard_negative,Marimba,-1.9612040437049356
+chunk_052.flac,52,373.7724416740166,383.7174416740163,data/raw/audioset/audio/bal_train/NuZqqcO2_Ok.flac,hard_negative,Ambulance (siren),11.284169775018704
+chunk_052.flac,52,435.52233427855754,445.47733427855565,data/raw/audioset/audio/bal_train/1X6tPB4aoE0.flac,hard_negative,Tubular bells,10.801932994923346
+chunk_052.flac,52,482.8169699440259,492.8119699440249,data/raw/audioset/audio/bal_train/bEeVH8K8k4s.flac,hard_negative,Jingle bell,6.970837337993343
+chunk_052.flac,52,538.5665822819319,548.5815822819313,data/raw/audioset/audio/bal_train/0eAbf3x4foY.flac,hard_negative,Ding,-1.7631618183867228
+chunk_053.flac,53,1.61031511182955,11.67531511182824,data/raw/audioset/audio/bal_train/RFNRR78dh-8.flac,hard_negative,Musical instrument,10.813931369613503
+chunk_053.flac,53,79.15643737474238,89.15143737474136,data/raw/audioset/audio/bal_train/mYuaLETWuHo.flac,hard_negative,Ding,9.776078737150797
+chunk_053.flac,53,154.36852959504904,164.36352959504802,data/raw/audioset/audio/bal_train/-5S70zOSw30.flac,hard_negative,Buzzer,14.552630204246032
+chunk_053.flac,53,227.10388135756148,235.73888135755988,data/raw/audioset/audio/bal_train/8guASCeupec.flac,hard_negative,Smoke detector,13.201878417235097
+chunk_053.flac,53,293.3885234886766,302.24352348867615,data/raw/audioset/audio/bal_train/ZRJhu8MaDpA.flac,hard_negative,Smoke detector,7.361563389393089
+chunk_053.flac,53,341.44864433919065,346.71364433919007,data/raw/audioset/audio/bal_train/1wXZEzLFXCY.flac,hard_negative,Bicycle,-0.45634372862351036
+chunk_053.flac,53,393.5201222191172,403.73512221911733,data/raw/audioset/audio/bal_train/mcA_nVdrI0A.flac,hard_negative,Car alarm,-0.5349214076525295
+chunk_053.flac,53,470.5896550608777,480.7246550608761,data/raw/audioset/audio/bal_train/m8qlGtuazZM.flac,hard_negative,Cowbell,-1.969672501930026
+chunk_053.flac,53,515.8905908373781,525.8855908373771,data/raw/audioset/audio/bal_train/nrSXm2jPiAg.flac,hard_negative,Cowbell,10.965250047732468
+chunk_053.flac,53,582.9466733327281,590.2816733327272,data/raw/audioset/audio/bal_train/crUcuDJKePU.flac,hard_negative,Ringtone,13.125345648265542
+chunk_054.flac,54,60.92977042822895,71.10477042822822,data/raw/audioset/audio/bal_train/NnmJ1UHWlas.flac,hard_negative,Electric piano,6.417563979854707
+chunk_054.flac,54,111.18088763209016,120.89588763209031,data/raw/audioset/audio/bal_train/2QcOD8uCu0E.flac,hard_negative,Telephone bell ringing,5.142106739855358
+chunk_054.flac,54,172.38224500284196,182.39724500284137,data/raw/audioset/audio/bal_train/pcRhhSdpbqg.flac,hard_negative,Smoke detector,2.252999105700054
+chunk_054.flac,54,243.648484617559,253.643484617558,data/raw/audioset/audio/bal_train/3yPDfDpK54o.flac,hard_negative,Steelpan,-0.3802749878534355
+chunk_054.flac,54,321.2459073362479,331.1809073362456,data/raw/audioset/audio/bal_train/JBgtz6f5jc8.flac,hard_negative,Beep,8.31170916909019
+chunk_054.flac,54,368.8614374623212,378.8664374623186,data/raw/audioset/audio/bal_train/VM253XTE7L4.flac,hard_negative,Tubular bells,13.895661673830304
+chunk_054.flac,54,431.0789223412212,441.10392234122264,data/raw/audioset/audio/bal_train/QwlL3d075_E.flac,hard_negative,Siren,2.949086198975058
+chunk_054.flac,54,498.07387372136145,507.54887372136,data/raw/fsd50k/FSD50K.dev_audio/268015.wav,hard_negative,Male_speech_and_man_speaking,4.143479318239389
+chunk_054.flac,54,548.4360958780017,549.4510958780011,data/raw/fsd50k/FSD50K.dev_audio/275910.wav,hard_negative,Alarm,9.755126839659537
+chunk_054.flac,54,588.9887599584836,589.753759958483,data/raw/fsd50k/FSD50K.dev_audio/151088.wav,knock,Knock,2.556180193298167
+chunk_055.flac,55,48.893833197973436,58.908833197972854,data/raw/audioset/audio/bal_train/A5HWgcz4RaA.flac,hard_negative,Jingle bell,-0.3600561171782579
+chunk_055.flac,55,125.95231380554469,135.9473138055473,data/raw/audioset/audio/bal_train/AI1RzsszvGM.flac,hard_negative,Gong,3.5829534604206863
+chunk_055.flac,55,175.55900757014024,185.55400757014286,data/raw/audioset/audio/bal_train/1aLTEOXlRzU.flac,hard_negative,Marimba,1.5257053228368433
+chunk_055.flac,55,221.50637420848216,231.88137420848216,data/raw/audioset/audio/bal_train/0QKet-tdquc.flac,hard_negative,Reversing beeps,7.0830064550783955
+chunk_055.flac,55,274.1349293707026,284.1299293707052,data/raw/audioset/audio/bal_train/dzdSgKzQ0k8.flac,hard_negative,Music,5.702812070558452
+chunk_055.flac,55,352.97644855181716,362.92144855181687,data/raw/audioset/audio/bal_train/5UDUNqwWuNs.flac,hard_negative,Alarm clock,12.991117395417128
+chunk_055.flac,55,424.7697330137671,434.7647330137697,data/raw/audioset/audio/bal_train/CU_l9xDeKsg.flac,hard_negative,Music,-0.6215033708853888
+chunk_055.flac,55,486.773923019995,492.0789230199953,data/raw/esc50/ESC-50-master/audio/4-147658-A-46.wav,hard_negative,church_bells,14.309480837488607
+chunk_055.flac,55,531.7300267441606,541.7250267441632,data/raw/audioset/audio/bal_train/J9hPHw_EKBU.flac,hard_negative,Siren,11.859979116798948
+chunk_055.flac,55,593.0240566306093,598.0490566306107,data/raw/esc50/ESC-50-master/audio/4-156827-A-46.wav,hard_negative,church_bells,5.8902634614459615
+chunk_056.flac,56,67.07692986963957,77.07192986964219,data/raw/audioset/audio/bal_train/EuqI6x0mf6Q.flac,hard_negative,Jingle,7.285685148219445
+chunk_056.flac,56,128.26882670844498,138.2638267084476,data/raw/audioset/audio/bal_train/XT7uJhsKW8U.flac,hard_negative,Music,9.444133098003173
+chunk_056.flac,56,198.95905684694299,208.9540568469456,data/raw/audioset/audio/bal_train/sySBWsgVk5Y.flac,hard_negative,Ambulance (siren),10.36794283938034
+chunk_056.flac,56,253.76891601165698,255.29391601165116,data/raw/fsd50k/FSD50K.dev_audio/386782.wav,hard_negative,Ringtone,-0.979047664931084
+chunk_056.flac,56,295.34026452724356,302.09526452724094,data/raw/audioset/audio/bal_train/NTlmd-HY3Jw.flac,hard_negative,Tubular bells,4.38130665096755
+chunk_056.flac,56,341.5176512674443,351.5026512674449,data/raw/fsd50k/FSD50K.dev_audio/198496.wav,hard_negative,Thunder,10.669093517250431
+chunk_056.flac,56,409.9765077847551,419.9915077847545,data/raw/audioset/audio/bal_train/Gpk-aZXZN10.flac,hard_negative,Alarm,10.593845309838448
+chunk_056.flac,56,476.43946881135344,486.43446881135606,data/raw/audioset/audio/bal_train/4q-bJgKlVI0.flac,hard_negative,Speech,11.588455689437781
+chunk_056.flac,56,550.2875916413395,554.4025916413448,data/raw/fsd50k/FSD50K.dev_audio/47275.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,12.160961818593188
+chunk_057.flac,57,12.507116378139472,22.50211637814209,data/raw/audioset/audio/bal_train/xf0s8sYidso.flac,hard_negative,Ambulance (siren),14.20347100602315
+chunk_057.flac,57,80.60032958671945,84.21532958671742,data/raw/fsd50k/FSD50K.dev_audio/21687.wav,hard_negative,Vehicle_horn_and_car_horn_and_honking,4.09987702935236
+chunk_057.flac,57,124.73881027108291,134.73381027108553,data/raw/audioset/audio/bal_train/NnmJ1UHWlas.flac,hard_negative,Electric piano,8.724492488257715
+chunk_057.flac,57,181.3634606304986,191.3584606305012,data/raw/audioset/audio/bal_train/9fHjaYUXAXY.flac,hard_negative,Jingle,-1.7466294305134125
+chunk_057.flac,57,225.65004341106396,226.22504341106105,data/raw/fsd50k/FSD50K.dev_audio/186628.wav,hard_negative,Bell,13.75774797868381
+chunk_057.flac,57,303.49207798314455,313.3170779831489,data/raw/audioset/audio/bal_train/AMd1WyLu_XU.flac,hard_negative,Ringtone,-1.8890091026863263
+chunk_057.flac,57,367.51242642501165,369.63742642501165,data/raw/fsd50k/FSD50K.dev_audio/362633.wav,knock,Knock,1.9556615470006453
+chunk_057.flac,57,421.13817760739767,431.1331776074003,data/raw/audioset/audio/bal_train/cMatnDQqzjw.flac,hard_negative,Car alarm,10.202427996756331
+chunk_057.flac,57,494.30426824828464,496.58926824828814,data/raw/fsd50k/FSD50K.dev_audio/265968.wav,knock,Knock,12.761839558841235
+chunk_057.flac,57,538.9727587228772,548.9677587228798,data/raw/audioset/audio/bal_train/1UPlYnBFrI0.flac,hard_negative,Marimba,5.222014405512249
+chunk_057.flac,57,579.0067438807746,588.9717438807711,data/raw/audioset/audio/bal_train/ZZqAZTti_hI.flac,hard_negative,Marimba,5.140623138775711
+chunk_058.flac,58,39.80590477411897,44.8709047741213,data/raw/audioset/audio/bal_train/FSAwLKWs5Ow.flac,hard_negative,Music,6.137304413715649
+chunk_058.flac,58,80.83650325117196,90.4515032511772,data/raw/audioset/audio/bal_train/2QcOD8uCu0E.flac,hard_negative,Telephone bell ringing,2.9039677516230773
+chunk_058.flac,58,142.4403587962588,152.53535879625997,data/raw/audioset/audio/bal_train/6bW8Y0nSc0g.flac,hard_negative,Music,11.678739084922306
+chunk_058.flac,58,220.24475319628982,230.23975319629244,data/raw/audioset/audio/bal_train/cJAUxSkPlQE.flac,hard_negative,Music,10.237527514281938
+chunk_058.flac,58,266.8775972538715,276.8725972538741,data/raw/audioset/audio/bal_train/vmD-9_ZifB8.flac,hard_negative,Marimba,10.94908903995889
+chunk_058.flac,58,342.6478257317358,352.6428257317384,data/raw/audioset/audio/bal_train/gjUvIrBXiT0.flac,hard_negative,Telephone bell ringing,0.2370485946631007
+chunk_058.flac,58,412.37141834391514,422.536418343916,data/raw/audioset/audio/bal_train/maZ3b5w6xVI.flac,hard_negative,Bell,-0.4481511333491488
+chunk_058.flac,58,480.3372466586952,490.4122466586923,data/raw/audioset/audio/bal_train/x2DTHPF2VmM.flac,hard_negative,Tubular bells,5.6654303305223035
+chunk_058.flac,58,556.7723226793314,556.8973226793314,data/raw/fsd50k/FSD50K.dev_audio/179173.wav,hard_negative,Dishes_and_pots_and_pans,4.426611550229622
+chunk_059.flac,59,28.689899448043434,38.194899448040815,data/raw/audioset/audio/bal_train/0JKcTVpby0I.flac,hard_negative,Siren,14.683813726801379
+chunk_059.flac,59,97.47243983064982,98.50743983065331,data/raw/fsd50k/FSD50K.dev_audio/112211.wav,hard_negative,Ringtone,14.75908949401789
+chunk_059.flac,59,172.08458584418258,180.09958584418928,data/raw/audioset/audio/bal_train/Q5rKJYBZJKk.flac,hard_negative,Music,14.324134062477505
+chunk_059.flac,59,238.8098665741927,248.44486657419475,data/raw/audioset/audio/bal_train/MV4tgzc9X6s.flac,hard_negative,Cowbell,8.383005782865249
+chunk_059.flac,59,304.397275585281,313.3122755852819,data/raw/fsd50k/FSD50K.dev_audio/70294.wav,hard_negative,Tambourine,5.751357114185366
+chunk_059.flac,59,374.039418355067,377.5244183550676,data/raw/audioset/audio/bal_train/u8PSTB2D9Ro.flac,hard_negative,Bell,11.554238333145456
+chunk_059.flac,59,420.82394544317503,431.0089454431727,data/raw/audioset/audio/bal_train/34fXnEXB6V0.flac,hard_negative,Jingle bell,12.698654737899588
+chunk_059.flac,59,498.84723554980155,508.8422355498042,data/raw/audioset/audio/bal_train/34fXnEXB6V0.flac,hard_negative,Jingle bell,7.105125594622672
+chunk_059.flac,59,560.320914199343,570.5059141993479,data/raw/audioset/audio/bal_train/jdEbwMS9xqo.flac,hard_negative,Cowbell,9.283369073586769
+chunk_060.flac,60,26.87279354508064,36.86779354508326,data/raw/audioset/audio/bal_train/KHapBfftSoE.flac,hard_negative,Change ringing (campanology),1.1074929552704535
+chunk_060.flac,60,91.0911278969943,97.80612789699808,data/raw/fsd50k/FSD50K.dev_audio/77929.wav,hard_negative,Ringtone,-1.990818718130431
+chunk_060.flac,60,168.951185570113,178.94618557011563,data/raw/audioset/audio/bal_train/LJMTI-D9gak.flac,hard_negative,Siren,10.325551566889406
+chunk_060.flac,60,228.8328494179077,230.39784941791004,data/raw/fsd50k/FSD50K.dev_audio/52290.wav,knock,Rattle,13.816288740950203
+chunk_060.flac,60,273.0709229007116,282.335922900711,data/raw/audioset/audio/bal_train/EX-5P7YdWsc.flac,hard_negative,Alarm,9.66762812403095
+chunk_060.flac,60,319.14357444438065,329.13857444438327,data/raw/audioset/audio/bal_train/aNjtfIoVzas.flac,hard_negative,Bell,3.965690078251013
+chunk_060.flac,60,397.02140448569844,406.0664044856967,data/raw/audioset/audio/bal_train/Q_iWZINwLks.flac,hard_negative,Beep,12.260623262651631
+chunk_060.flac,60,476.53663725504884,486.7016372550497,data/raw/audioset/audio/bal_train/0amHVSbkaX8.flac,hard_negative,Alarm,13.287363917207404
+chunk_060.flac,60,546.0587958590841,549.2237958590849,data/raw/audioset/audio/bal_train/lLw61W-Pkeo.flac,hard_negative,Ringtone,6.555915066568277
+chunk_061.flac,61,18.522264304949204,28.517264304951823,data/raw/fsd50k/FSD50K.dev_audio/138465.wav,hard_negative,Traffic_noise_and_roadway_noise,-1.3567836858172033
+chunk_061.flac,61,95.42373854181642,105.41873854181904,data/raw/audioset/audio/bal_train/3yPDfDpK54o.flac,hard_negative,Steelpan,10.561031521998204
+chunk_061.flac,61,142.23860058309947,148.99360058309685,data/raw/audioset/audio/bal_train/NTlmd-HY3Jw.flac,hard_negative,Tubular bells,8.565362292949212
+chunk_061.flac,61,183.31251700231223,184.43751700231223,data/raw/fsd50k/FSD50K.dev_audio/352665.wav,hard_negative,Ringtone,14.294972320432631
+chunk_061.flac,61,246.4140544706679,256.5990544706656,data/raw/audioset/audio/bal_train/SUGR3t9W73o.flac,hard_negative,Speech,3.580355407351049
+chunk_061.flac,61,305.2614065017915,306.7664065017889,data/raw/fsd50k/FSD50K.dev_audio/316843.wav,hard_negative,Alarm,9.269154635020392
+chunk_061.flac,61,373.36598901320394,378.49098901320394,data/raw/esc50/ESC-50-master/audio/4-150364-B-46.wav,hard_negative,church_bells,4.60716732163253
+chunk_061.flac,61,443.95861195882753,448.95361195883015,data/raw/esc50/ESC-50-master/audio/4-150364-A-46.wav,hard_negative,church_bells,6.359443644476576
+chunk_061.flac,61,513.0144999645199,517.9994999645205,data/raw/esc50/ESC-50-master/audio/4-80761-A-42.wav,hard_negative,siren,2.7462536668372968
+chunk_061.flac,61,580.8214271117467,590.3964271117511,data/raw/audioset/audio/bal_train/soGZpMrsOLQ.flac,knock,Music,13.67031312798439
+chunk_062.flac,62,26.346271378264646,34.30127137826639,data/raw/audioset/audio/bal_train/XrQPypntFO0.flac,hard_negative,Gong,12.536684379396464
+chunk_062.flac,62,71.23341508156591,76.22841508156853,data/raw/esc50/ESC-50-master/audio/4-172366-A-37.wav,hard_negative,clock_alarm,7.7790582997456355
+chunk_062.flac,62,147.1218456074057,156.1568456074092,data/raw/audioset/audio/bal_train/obGk74Znhbw.flac,hard_negative,Smoke detector,-1.2082565588323972
+chunk_062.flac,62,194.98265491122584,200.17765491122555,data/raw/audioset/audio/bal_train/Sdnv8043mdk.flac,hard_negative,Bell,14.532265501782788
+chunk_062.flac,62,268.6025526594749,278.5975526594775,data/raw/audioset/audio/bal_train/VYu0OLR-eVM.flac,hard_negative,Music,8.915930215486512
+chunk_062.flac,62,329.77641333972133,330.5114133397219,data/raw/fsd50k/FSD50K.dev_audio/268221.wav,hard_negative,Motor_vehicle_(road),13.813501788746741
+chunk_062.flac,62,395.6328261839444,405.62782618394704,data/raw/audioset/audio/bal_train/twHoHA1a6x8.flac,hard_negative,Telephone,8.594231387687325
+chunk_062.flac,62,445.02950159001193,455.0145015900125,data/raw/audioset/audio/bal_train/ca4mVsLKFi0.flac,hard_negative,Bicycle bell,0.18438260883140778
+chunk_062.flac,62,511.25705152150476,520.3020515215103,data/raw/audioset/audio/bal_train/9L3EMXLufVg.flac,hard_negative,Music,14.090489764539637
+chunk_062.flac,62,581.018756363992,581.2637563639946,data/raw/fsd50k/FSD50K.dev_audio/179177.wav,hard_negative,Dishes_and_pots_and_pans,12.76612626344112
+chunk_063.flac,63,48.14656857713271,55.15156857713009,data/raw/audioset/audio/bal_train/fKuBzxi548k.flac,hard_negative,Jingle,1.7402405872429414
+chunk_063.flac,63,122.24299718906695,128.33799718906812,data/raw/fsd50k/FSD50K.dev_audio/256513.wav,knock,Knock,7.441159792027662
+chunk_063.flac,63,168.54330512019806,178.62830512019718,data/raw/audioset/audio/bal_train/QFnhncn7j44.flac,hard_negative,Ding,0.20447790858478765
+chunk_063.flac,63,219.13077428613178,228.10577428613033,data/raw/audioset/audio/bal_train/Ci5P7PUGPBE.flac,hard_negative,Busy signal,0.41160375532347926
+chunk_063.flac,63,280.7466022090084,290.9416022090081,data/raw/fsd50k/FSD50K.dev_audio/181601.wav,hard_negative,Motor_vehicle_(road),12.576671292064812
+chunk_063.flac,63,352.05813744469924,355.7231374447001,data/raw/audioset/audio/bal_train/FGCiI2ULAjU.flac,knock,Knock,3.9762286928925565
+chunk_063.flac,63,392.7484044624216,401.79340446242713,data/raw/audioset/audio/bal_train/obGk74Znhbw.flac,hard_negative,Smoke detector,0.7268627437986588
+chunk_063.flac,63,454.4208681195305,464.1358681195343,data/raw/fsd50k/FSD50K.dev_audio/378742.wav,knock,Knock,0.3114410670233472
+chunk_063.flac,63,524.5183606429782,534.3533606429773,data/raw/audioset/audio/bal_train/JFyxt67x9Bo.flac,hard_negative,Alarm clock,9.1724969090282
+chunk_063.flac,63,580.0913207047051,589.8063207047016,data/raw/audioset/audio/bal_train/3rWuqvyN4os.flac,hard_negative,Smoke detector,11.785259953895439
+chunk_064.flac,64,25.37904851543135,27.064048515429022,data/raw/audioset/audio/bal_train/LPvP5Cu4FwY.flac,hard_negative,Alarm,13.134681434689035
+chunk_064.flac,64,102.07454952247645,112.06954952247906,data/raw/audioset/audio/bal_train/Cwf2_jLSkSE.flac,hard_negative,Tubular bells,5.218662758400006
+chunk_064.flac,64,144.79866938146733,154.10366938146763,data/raw/audioset/audio/bal_train/ASfZSrB3ttk.flac,hard_negative,Bouncing,-1.7669150788257335
+chunk_064.flac,64,204.7295064344362,213.77450643443444,data/raw/audioset/audio/bal_train/nix2u7ZyLtA.flac,hard_negative,Gong,7.797570612902154
+chunk_064.flac,64,280.1171558625647,289.9521558625638,data/raw/audioset/audio/bal_train/JFyxt67x9Bo.flac,hard_negative,Alarm clock,-0.5216825016125615
+chunk_064.flac,64,328.6941313095522,338.1691313095507,data/raw/fsd50k/FSD50K.dev_audio/268015.wav,hard_negative,Male_speech_and_man_speaking,14.237735226733399
+chunk_064.flac,64,404.0581113709777,412.71311137097655,data/raw/audioset/audio/bal_train/nix2u7ZyLtA.flac,hard_negative,Gong,1.3316936806828066
+chunk_064.flac,64,449.83838825258135,454.9733882525761,data/raw/audioset/audio/bal_train/01k1v-NgjWs.flac,hard_negative,Ding,12.584348978371771
+chunk_064.flac,64,509.67700561172387,519.6720056117265,data/raw/audioset/audio/bal_train/bDNz4NDWzaM.flac,hard_negative,Fire engine,6.592986645831207
+chunk_064.flac,64,566.9847128330293,576.979712833032,data/raw/audioset/audio/bal_train/SJZv8sIIZpc.flac,hard_negative,Music,12.762047417299984
+chunk_065.flac,65,41.29117953255627,51.28617953255889,data/raw/audioset/audio/bal_train/EfYVYwrc9P4.flac,hard_negative,Wind chime,3.6495188435621007
+chunk_065.flac,65,84.83289189780044,93.70789189780044,data/raw/audioset/audio/bal_train/tPIKdnubhoY.flac,hard_negative,Jingle bell,-0.46052511383308437
+chunk_065.flac,65,159.46337083318213,159.92837083317863,data/raw/fsd50k/FSD50K.dev_audio/179177.wav,hard_negative,Dishes_and_pots_and_pans,12.686392913163424
+chunk_065.flac,65,225.22126606730308,235.45626606730366,data/raw/audioset/audio/bal_train/-B3_mFE3pog.flac,hard_negative,Jingle,3.9435519805545294
+chunk_065.flac,65,286.38094765708956,290.8059476570852,data/raw/esc50/ESC-50-master/audio/4-186518-A-30.wav,knock,door_wood_knock,13.114085337632494
+chunk_065.flac,65,336.233532885155,345.2385328851524,data/raw/audioset/audio/bal_train/1GG3QoDNLFM.flac,hard_negative,Speech,4.7079820453776895
+chunk_065.flac,65,398.3408176314988,404.76581763149443,data/raw/fsd50k/FSD50K.dev_audio/253336.wav,hard_negative,Microwave_oven,0.9653383290998532
+chunk_065.flac,65,459.2407760061469,469.23577600614954,data/raw/audioset/audio/bal_train/P2k_Tf4tXWQ.flac,hard_negative,Jingle,4.839000106875756
+chunk_065.flac,65,516.4435961487034,526.438596148706,data/raw/audioset/audio/bal_train/t_xkqp_oROY.flac,hard_negative,Change ringing (campanology),-0.6262600451169948
+chunk_066.flac,66,2.403257596793992,10.718257596789044,data/raw/audioset/audio/bal_train/-FEPOSP7ay0.flac,hard_negative,Bell,-1.3947673031331371
+chunk_066.flac,66,78.30992769227305,88.30492769227567,data/raw/audioset/audio/bal_train/loyHHBilYPM.flac,hard_negative,Drum,12.891990185499548
+chunk_066.flac,66,154.14078696697106,155.65578696697048,data/raw/fsd50k/FSD50K.dev_audio/249150.wav,hard_negative,Alarm,-1.7420418094876187
+chunk_066.flac,66,226.10656728879258,236.47156728879054,data/raw/fsd50k/FSD50K.dev_audio/177006.wav,hard_negative,Bell,3.7007393009215814
+chunk_066.flac,66,302.45144937717123,312.44644937717385,data/raw/audioset/audio/bal_train/AFY3Mn_j0e8.flac,hard_negative,Car alarm,9.207176128697386
+chunk_066.flac,66,362.78770495531353,372.78270495531615,data/raw/audioset/audio/bal_train/5fOiSYDYu-Q.flac,hard_negative,Change ringing (campanology),-1.3801962614189411
+chunk_066.flac,66,419.6156646248346,429.6106646248372,data/raw/audioset/audio/bal_train/XkmjuGkVPfk.flac,hard_negative,Wind chime,8.704927345008896
+chunk_066.flac,66,495.74758170074347,505.2525817007481,data/raw/audioset/audio/bal_train/WlSHKXsyEOU.flac,hard_negative,Fire alarm,5.585180401780025
+chunk_066.flac,66,548.3353203397637,558.3503203397631,data/raw/audioset/audio/bal_train/--cB2ZVjpnA.flac,hard_negative,Smoke detector,10.469518370719843
+chunk_067.flac,67,4.021826808231708,13.92682680823782,data/raw/audioset/audio/bal_train/0eAbf3x4foY.flac,hard_negative,Ding,3.4447152804176815
+chunk_067.flac,67,46.27123983142519,51.30623983142141,data/raw/esc50/ESC-50-master/audio/4-121532-A-42.wav,hard_negative,siren,13.49948117063424
+chunk_067.flac,67,100.16323561925674,110.15823561925936,data/raw/audioset/audio/bal_train/TTrVQKrZrQg.flac,hard_negative,Jingle bell,10.535840788901647
+chunk_067.flac,67,164.35251243321545,173.88751243321894,data/raw/audioset/audio/bal_train/WlSHKXsyEOU.flac,hard_negative,Fire alarm,14.347974434776557
+chunk_067.flac,67,225.49419824293,234.6691982429329,data/raw/audioset/audio/bal_train/OFEhxNNhVKo.flac,hard_negative,Jingle bell,13.346482726195486
+chunk_067.flac,67,301.4072508862155,311.4022508862181,data/raw/audioset/audio/bal_train/EpR-CVk7xPU.flac,hard_negative,Marimba,-0.6067849741422913
+chunk_067.flac,67,350.20183562090097,360.1968356209036,data/raw/audioset/audio/bal_train/l5zTlQmj5R4.flac,hard_negative,Music,4.921011991457569
+chunk_067.flac,67,428.17892210361606,438.03392210361926,data/raw/fsd50k/FSD50K.dev_audio/201591.wav,hard_negative,Typewriter,9.346649361092686
+chunk_067.flac,67,481.45467127410666,489.40967127410113,data/raw/fsd50k/FSD50K.dev_audio/235460.wav,hard_negative,Wind_chime,3.8196668659172834
+chunk_067.flac,67,536.8357116317493,546.8307116317519,data/raw/audioset/audio/bal_train/hki3nWzfRnY.flac,hard_negative,Music,0.869919773671477
+chunk_067.flac,67,593.975145842247,598.4101458422447,data/raw/esc50/ESC-50-master/audio/4-186518-A-30.wav,knock,door_wood_knock,7.141553469333283
+chunk_068.flac,68,61.196025312259735,71.14102531225944,data/raw/audioset/audio/bal_train/i4t_TcTn9nI.flac,hard_negative,Tubular bells,9.637616992280488
+chunk_068.flac,68,122.31028869238071,132.30528869238333,data/raw/audioset/audio/bal_train/Nb8Myd9Y4AA.flac,hard_negative,Jingle bell,11.61283144470986
+chunk_068.flac,68,185.36462260628468,192.82962260628847,data/raw/audioset/audio/bal_train/A_WqrhcgNMM.flac,hard_negative,Beep,13.041502510031926
+chunk_068.flac,68,262.9491970675881,272.9441970675907,data/raw/fsd50k/FSD50K.dev_audio/151359.wav,hard_negative,Traffic_noise_and_roadway_noise,5.598825618701725
+chunk_068.flac,68,312.9213621190793,321.69636211908073,data/raw/audioset/audio/bal_train/SLcNr7mG044.flac,hard_negative,Buzzer,9.170573025337546
+chunk_068.flac,68,388.69966276278865,398.69466276279127,data/raw/fsd50k/FSD50K.dev_audio/425195.wav,hard_negative,Church_bell,-1.2656425605422006
+chunk_068.flac,68,434.6365233414617,444.22152334146085,data/raw/fsd50k/FSD50K.dev_audio/234268.wav,hard_negative,Tick-tock,8.439996910710832
+chunk_068.flac,68,497.27389494636736,507.1988949463703,data/raw/audioset/audio/bal_train/KNqoXUYBxZ0.flac,hard_negative,Car alarm,14.69821512694444
+chunk_068.flac,68,538.3779186817555,539.4429186817579,data/raw/fsd50k/FSD50K.dev_audio/352658.wav,hard_negative,Ringtone,9.106379611308252
+chunk_069.flac,69,1.8442170181224355,11.839217018125055,data/raw/audioset/audio/bal_train/efNuSjIANlc.flac,hard_negative,Ringtone,10.063524772585406
+chunk_069.flac,69,52.628929347294616,55.6139293472952,data/raw/fsd50k/FSD50K.dev_audio/382620.wav,hard_negative,Siren,-1.8176483834546278
+chunk_069.flac,69,92.75147505162022,102.16647505162109,data/raw/audioset/audio/bal_train/cZrdRxbpezE.flac,hard_negative,Cattle,9.08252876039269
+chunk_069.flac,69,163.13686361482542,173.33186361482512,data/raw/audioset/audio/bal_train/hIkcCvRGqjs.flac,hard_negative,Ringtone,6.6901665067020755
+chunk_069.flac,69,224.32179060945055,227.30679060945113,data/raw/fsd50k/FSD50K.dev_audio/382620.wav,hard_negative,Siren,1.5878172331595621
+chunk_069.flac,69,273.89038782395073,283.8053878239516,data/raw/audioset/audio/bal_train/-nf_tbb2ixE.flac,hard_negative,Telephone dialing,13.899392249867958
+chunk_069.flac,69,353.18255591907655,363.3475559190774,data/raw/audioset/audio/bal_train/YnpGmd_npAw.flac,hard_negative,Marimba,9.138041077735595
+chunk_069.flac,69,422.74128970728634,432.88628970728314,data/raw/audioset/audio/bal_train/LTebtHsTy7A.flac,hard_negative,Beep,7.603378377757192
+chunk_069.flac,69,488.6565680202475,498.5515680202516,data/raw/audioset/audio/bal_train/6scK5HLdh1o.flac,hard_negative,Jingle bell,13.465355324945357
+chunk_069.flac,69,547.9312544630448,557.9262544630474,data/raw/audioset/audio/bal_train/qb8dYOgk2Mc.flac,hard_negative,Alarm,6.547320468010154
+chunk_070.flac,70,16.78684520139359,19.071845201397082,data/raw/fsd50k/FSD50K.dev_audio/265968.wav,knock,Knock,3.53412830804102
+chunk_070.flac,70,75.8303103800863,85.25531038008921,data/raw/audioset/audio/bal_train/HZiZYd9DE9Q.flac,hard_negative,Speech,9.94700460759955
+chunk_070.flac,70,142.1847631490964,146.0097631490935,data/raw/fsd50k/FSD50K.dev_audio/418898.wav,hard_negative,Alarm,5.355764256601681
+chunk_070.flac,70,186.03167057333485,194.84667057333718,data/raw/audioset/audio/bal_train/EJEkxlF581w.flac,hard_negative,Telephone bell ringing,0.3786574935870113
+chunk_070.flac,70,231.80373968234198,241.7987396823446,data/raw/audioset/audio/bal_train/vsDriIwNAmU.flac,hard_negative,Bell,11.077612641309532
+chunk_070.flac,70,274.63568803382077,276.32068803381844,data/raw/audioset/audio/bal_train/LPvP5Cu4FwY.flac,hard_negative,Alarm,-0.5640472759757911
+chunk_070.flac,70,326.5192326504912,335.32423265049147,data/raw/audioset/audio/bal_train/OFEhxNNhVKo.flac,hard_negative,Jingle bell,1.66922877518933
+chunk_070.flac,70,372.2608839769091,382.2558839769117,data/raw/fsd50k/FSD50K.dev_audio/182857.wav,hard_negative,Telephone,8.918311872884063
+chunk_070.flac,70,413.50254609088734,417.1375460908894,data/raw/fsd50k/FSD50K.dev_audio/110413.wav,hard_negative,Church_bell,5.426779980944355
+chunk_070.flac,70,484.2860911046155,495.321091104619,data/raw/audioset/audio/bal_train/trbpsrMA3O8.flac,hard_negative,Ding,1.3490476023401583
+chunk_070.flac,70,536.2957525828169,545.700752582823,data/raw/audioset/audio/bal_train/-oSw8wNpLcY.flac,hard_negative,Buzzer,7.844475336120068
+chunk_071.flac,71,14.643499795216485,24.638499795219104,data/raw/audioset/audio/bal_train/KdGHXLe3C9E.flac,hard_negative,Fire engine,-1.335215775433853
+chunk_071.flac,71,91.4529265513338,93.0079265513341,data/raw/fsd50k/FSD50K.dev_audio/234563.wav,hard_negative,Ringtone,13.481139208518773
+chunk_071.flac,71,154.27958889916772,164.27458889917034,data/raw/audioset/audio/bal_train/Yp7E3t7_nTc.flac,hard_negative,Change ringing (campanology),7.889358587537501
+chunk_071.flac,71,200.56965513148316,209.44465513148316,data/raw/audioset/audio/bal_train/tPIKdnubhoY.flac,hard_negative,Jingle bell,2.109775218973817
+chunk_071.flac,71,272.387478780307,282.50247878030495,data/raw/audioset/audio/bal_train/wlkSmyEWNX0.flac,hard_negative,Church bell,0.044358040632097584
+chunk_071.flac,71,338.84920656643226,347.85420656642964,data/raw/audioset/audio/bal_train/5_PvtlfQLOE.flac,hard_negative,Alarm clock,12.515286705717822
+chunk_071.flac,71,388.3019791954139,398.10697919541417,data/raw/audioset/audio/bal_train/twhC-FhqnkU.flac,hard_negative,Wind chime,-1.6380260095071044
+chunk_071.flac,71,457.1414171565193,467.13641715652193,data/raw/audioset/audio/bal_train/jYxjzM30I-Y.flac,hard_negative,Change ringing (campanology),14.570619269802872
+chunk_071.flac,71,526.9815831193191,536.9765831193217,data/raw/audioset/audio/bal_train/RFNRR78dh-8.flac,hard_negative,Musical instrument,2.4619469095879216

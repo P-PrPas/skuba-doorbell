@@ -1,2 +1,5 @@
 *.onnx filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
+data/inventory/fsd50k.csv filter=lfs diff=lfs merge=lfs -text
+data/inventory/rirs_noises.csv filter=lfs diff=lfs merge=lfs -text
+data/splits/split_assignment.csv filter=lfs diff=lfs merge=lfs -text

@@ -1,4 +1,17 @@
-data/
+# data/: only small manifests are tracked (see data/README.md); audio, caches and checkpoints stay local
+/data/**
+!/data/**/
+!/data/README.md
+!/data/inventory/*.csv
+!/data/inventory/SUMMARY.md
+!/data/splits/*.csv
+!/data/splits/SPLITS.md
+!/data/bench_v2/CHECKSUMS.txt
+!/data/bench_v2/positives*.csv
+!/data/bench_v2/*/manifest.csv
+!/data/bench_v2/*/synth_manifest.csv
+!/data/bench_v2/*/stream/*.csv
+!/data/raw/freesound/freesound_*.csv
 .venv/
 __pycache__/
 *.pyc
